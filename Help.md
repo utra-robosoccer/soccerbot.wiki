@@ -6,4 +6,4 @@ sudo apt update
 ```
 
 ## Clion Setup
-https://robotics.stackexchange.com/questions/12851/how-to-setup-clion-for-ros
+https://github.com/ethz-asl/programming_guidelines/wiki/CLion
