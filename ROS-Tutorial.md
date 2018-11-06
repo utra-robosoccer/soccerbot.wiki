@@ -120,6 +120,22 @@ To launch a roslaunch file, make sure you sourced your workspace (see above in c
 roslaunch packagename launchfilename.launch
 ```
 
+### ROS Tools
+##### rqt
+Just type in rqt into the command line, you can use the plugins tools above to be able to conveniently
+- Publish messages
+- Publish services
+- View the TF tree (which tells you the network of frames of references)
+- View the ROS log console (Which outputs things that are printed using ROS_INFO_STREAM, ROS_WARN_STREAM in the individual ROS nodes
+
+##### rviz
+Very useful tool in visualizing what the robot is seeing, Either put in into your launch file or just type rviz
+- View Camera input
+- View World objects
+- View the TF Tree and it in 3D
+- View Computer Vision Scans and Maps
+- View other robots (in the future)
+
 ### ROS Network
 - $ROS_IP is an environmental variable that tells the $ROS_MASTER_URI what is the IP of the device connecting to the $ROS_MASTER_URI
 - $ROS_MASTER_URI tells you which device that has the roscore running for all the ros commands to connect to
