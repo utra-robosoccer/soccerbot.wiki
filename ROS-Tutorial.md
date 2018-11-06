@@ -29,7 +29,8 @@ source devel/setup.bash # Adds all the packages that you built before using catk
 To make sure all your packages and package dependencies are in order
 ```bash
 cd ~/catkin_ws
-rosdep install --from-paths src --ignore-src -r -y
+rosdep install --from-paths src --ignore-src -r -y 
+# This will install all extra dependencies into the $ROS_PACKAGE_PATH (/opt/ros/kinetic/) and system dependencies using apt
 ```
 
 ### CMakeList.txt tutorial
@@ -118,3 +119,9 @@ To launch a roslaunch file, make sure you sourced your workspace (see above in c
 ```bash
 roslaunch packagename launchfilename.launch
 ```
+
+### ROS Network
+- $ROS_IP is an environmental variable that tells the $ROS_MASTER_URI what is the IP of the device connecting to the $ROS_MASTER_URI
+- $ROS_MASTER_URI tells you which device that has the roscore running for all the ros commands to connect to
+
+These need to be put into your .bashrc file to tell the system what are you connecting to
