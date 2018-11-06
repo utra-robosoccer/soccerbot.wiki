@@ -8,7 +8,7 @@ catkin_ws/
   log/    # Not used
 ```
 
-### Catkin Tutorial
+### Catkin Tutorial (Used for building the project)
 You need python-catkin-tools, you can install it using sudo apt-get install python-catkin-tools
 ```bash
 catkin build # Builds all the packages in the src/ folder
@@ -19,7 +19,7 @@ catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release # Builds all the source co
 source devel/setup.bash # Adds all the packages that you built before using catkin build to your $PATH you can can run things
 ```
 
-### package.xml tutorial
+### package.xml tutorial (Used for specifying dependencies)
 - Inside the package.xml, there are multiple tags, all of them are not relevant and only provide information about the package. But please edit the file
 - Ensure that the name ```<name>soccer_communication</name>``` is correct
 - Ensure that ```<package format="2">``` is format 2
@@ -33,7 +33,7 @@ rosdep install --from-paths src --ignore-src -r -y
 # This will install all extra dependencies into the $ROS_PACKAGE_PATH (/opt/ros/kinetic/) and system dependencies using apt
 ```
 
-### CMakeList.txt tutorial
+### CMakeList.txt tutorial (Used for specifying what to build)
 ```make
 cmake_minimum_required(VERSION 2.8.3)   # Required
 project(soccer_transforms)              # The name of the package, must be the same as package.xml <name> property
@@ -62,7 +62,7 @@ install(PROGRAMS
 )
 ```
 
-### ROS Execution Environment
+### ROS Runtime Environment (While the robot is running)
 ```bash
 ROS Workspace (catkin_ws)
    ROS Package 1 (soccer-control)
@@ -92,7 +92,7 @@ rostopic info topicname  # Gets information about topic name
 rosmsg info msgname      # Gets information about message name
 ```
 
-### ROS Running and launching
+### ROS Launch Environment (For starting the robot)
 ##### Launch files
 Found in ```packagename/launch/launchfile.laucnh```
 ```xml
