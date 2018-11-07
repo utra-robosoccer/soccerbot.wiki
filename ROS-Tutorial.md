@@ -37,7 +37,7 @@ rosdep install --from-paths src --ignore-src -r -y
 ```make
 cmake_minimum_required(VERSION 2.8.3)   # Required
 project(soccer_transforms)              # The name of the package, must be the same as package.xml <name> property
-add_compile_options(-std=c++11)         # Optiional
+add_compile_options(-std=c++11)         # Optional
 find_package(catkin REQUIRED COMPONENTS # Required to be a catkin package, 
   roscpp                                # the components must be also found in the <depend> tag of the package.xml
   std_msgs
