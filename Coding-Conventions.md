@@ -1,5 +1,5 @@
 #### Matlab
-###### Variables - Lowercase, no spaces OR Camelcase
+###### Variables - Lowercase, no spaces or underscore
 ###### File names, and function names - Lowercase, no spaces
 ###### Simulink Blocks - Lowercase underscore
 ###### Class Names - Uppercase camel case
