@@ -35,3 +35,7 @@ EndSection
 
 
 Deleting the compiz stuff if no docker nor dash shows up?
+--------------------------------------------------------------
+Method 2 - Using x11vnc
+
+http://c-nergy.be/blog/?p=8984
