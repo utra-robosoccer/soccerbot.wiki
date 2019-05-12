@@ -141,3 +141,6 @@ Very useful tool in visualizing what the robot is seeing, Either put in into you
 - $ROS_MASTER_URI tells you which device that has the roscore running for all the ros commands to connect to
 
 These need to be put into your .bashrc file to tell the system what are you connecting to
+
+### Testing
+catkin build <package name> --verbose --catkin-make-args run_tests
