@@ -121,6 +121,9 @@ roslaunch packagename launchfilename.launch
 ```
 
 ### ROS Tools
+##### rostopic
+- use for viewing active topics
+
 ##### rqt
 Just type in rqt into the command line, you can use the plugins tools above to be able to conveniently
 - Publish messages
