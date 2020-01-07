@@ -3,8 +3,7 @@ https://forms.gle/AHopprTi9NCkmVJE8
 
 ***
 
-### Robosoccer 
-Project Manager
+### Robosoccer Project Manager
 
 **Description**
 - Assigns roles and checks up on team members
