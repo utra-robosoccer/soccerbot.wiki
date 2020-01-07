@@ -80,3 +80,13 @@ https://www.mathworks.com/videos/model-based-control-of-humanoid-walking-1574399
 - ROS and research experience is not required but preferable
 - Strong motivation to work and an eagerness to learn
 - Good ability to manage time.
+
+***
+
+### General Software Member
+
+**Description**
+- This position is for 1st to 2nd years to are interested in learning and being trained to work on software. Members will be put into groups for learning
+
+**Requirements**
+- No Requirements
