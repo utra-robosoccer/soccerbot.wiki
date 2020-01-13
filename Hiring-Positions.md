@@ -14,8 +14,6 @@ https://forms.gle/AHopprTi9NCkmVJE8
 - Average to a medium understanding of robotics
 - Strong motivation to work and an eagerness to learn
 - Good ability to manage time and people
-- Optimistic and smiling all the time
-
 ***
 
 ### Humanoid Robot Control Engineer
