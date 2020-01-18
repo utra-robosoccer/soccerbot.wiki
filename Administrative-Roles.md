@@ -1,7 +1,7 @@
 Current Administrative Roles
-* Facebook Page - Lina
-* Website Maintenance - Lina
-* Budget Tracking - Nam Nguyen
-* Sponsorship - Nam Nguyen
-* Social Events - Cameron Alizadeh
+* Facebook Page - Liina
+* Website Maintenance - Liina
+* Budget Tracking - Nam
+* Sponsorship - Nam
+* Social Events - Cameron
 * Trip Planning - Nam and Jason
