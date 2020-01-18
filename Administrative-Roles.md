@@ -5,3 +5,4 @@ Current Administrative Roles
 * Sponsorship - Nam
 * Social Events - Cameron
 * Trip Planning - Nam and Jason
+* Github Manager - Jason
