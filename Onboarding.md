@@ -19,3 +19,8 @@
   * Activation Key: 18431-01866-71302-95580-68569
   * Note General Members do not need Matlab on the Ubuntu Partition can use windows
 * Clone our repository by following the readme here (https://github.com/utra-robosoccer/soccer_ws)
+* Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/) and attempt to sign in to soccer@utra.ca (Password: utra2016). I will need to authorize you to sign in again through email.
+  * On Teamviewer. Extra > Options > General
+    * Select Start Teamviewer with System
+    * Change display name to your name
+    * Assign Account to Soccer
