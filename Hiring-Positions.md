@@ -2,20 +2,6 @@
 https://forms.gle/AHopprTi9NCkmVJE8
 
 ***
-
-### Robosoccer Project Manager
-
-**Description**
-- Assigns roles and checks up on team members
-- Responsible for communication with sponsors and media
-- Drives the team forward
-
-**Requirements**
-- Average to a medium understanding of robotics
-- Strong motivation to work and an eagerness to learn
-- Good ability to manage time and people
-***
-
 ### Humanoid Robot Control Engineer
 
 **Description**
