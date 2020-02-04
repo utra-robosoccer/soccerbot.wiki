@@ -88,3 +88,17 @@ https://www.mathworks.com/videos/model-based-control-of-humanoid-walking-1574399
 
 **Requirements**
 - No Requirements
+
+***
+
+### Electrical team member
+
+**Description**
+- Circuitry design, including power, communication, control etc...
+- Debug or analyze existing circuits
+- Basic embedded programming 
+
+**Basic Requirements**
+- Good logical ability
+- Understanding of high school physics (mostly circuitry and electromagnetic sections)
+- Knowledge of using tools will be good assets 
