@@ -1,3 +1,10 @@
+#### Kanban Rules
+* Tasks are first added to the TODO list if they need to be done, and they are only added to the in-progress if they are being worked on by someone.
+* When we find someone to work on a task, the task is converted to an issue, and the person is assigned to the task.
+* Tag the task with the system the task is (software/electrical)
+* Tasks can only be moved to the Done column when the pull request is merged or the mechanical/electrical work is complete
+
+
 #### Matlab
 * Variables - Lowercase, no spaces or underscore
 * File names, and function names - Lowercase, no spaces
