@@ -5,7 +5,8 @@
 * Tag the task with the system the task is (software/electrical)
 * Tasks can only be moved to the Done column when the pull request is merged or the mechanical/electrical work is complete. When tasks are moved to Done. Remember to CLOSE the issue. You may optionally link the pull request with the task
 * Everyone is responsible for the organization of their own tasks. If you are assigned to the task you are responsible for giving an update to the issue that you are assigned to, as well as moving the tasks from Started to In Progress to Done
-* Project leads are responsible for creating the kanban tasks, describing them in detail and assigning people to those tasks
+* Subteam leads are responsible for creating the kanban tasks, describing them in detail and assigning people to those tasks
+* Project Admin is responsible for creating and organizing the milestones and adding the tasks in each project to the milestones
 
 #### Matlab
 * Variables - Lowercase, no spaces or underscore
