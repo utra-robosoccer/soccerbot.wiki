@@ -6,6 +6,7 @@
 * Check out our website http://utrahumanoid.ca/
 * Create a join request to our Facebook Group https://www.facebook.com/groups/universityoftorontorobosoccer
 * Create a join request to our Facebook Messenger https://m.me/join/AbYmnvrxtzyLSb60
+* Read our Kanban board conventions and C++/Python conventions (https://github.com/utra-robosoccer/soccer_ws/wiki/Conventions)
 
 ## Software Onboarding
 #### Specialist Members Only
