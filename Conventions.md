@@ -1,4 +1,5 @@
 #### Kanban Rules
+* Kanban tasks can be found in the projects tab of this repository
 * Tasks are first added to the TODO list if they need to be done, and they are only added to the in-progress if they are being worked on by someone.
 * When we find someone to work on a task, the task is converted to an issue, and the person is assigned to the task.
 * Tag the task with the system the task is (software/electrical)
