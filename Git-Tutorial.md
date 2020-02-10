@@ -19,6 +19,8 @@ git checkout -- origin/remote-branch * # Where remote-branch is the branch you a
 ```bash
 git reset --hard
 git clean -fd
+git submodule sync
+git submodule update
 ```
 
 ### 5. Stage changes to file1 and file2 and commit to remote branch
