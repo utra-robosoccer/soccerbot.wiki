@@ -11,11 +11,11 @@ Identify the package list and go to /etc/apt/sources.list.d/ and delete the *.li
 **My IDE autocomplete is not working**  
 Please make sure you completed the README.md setup tutorial for CLion or Pycharm. Jetbrains installer always rewrites the .desktop links when it does an autoupdate so you need to fix it everytime that happens. You might also need to restart your computer
 
-**My IDE debugging is not working**
+**My IDE debugging is not working**  
 Make sure your IDE autocomplete works (see above) and you followed all the README.md instructions. You might need to catkin clean and rebuild if you previously built in not Debug mode
 
 **My python/bash script/node is not working**  
 Make sure the file is executable
 
-**Transformations are not working**
+**Transformations are not working**  
 Make sure the tf buffers and readers objects are not created and deleted everytime you look for a transformation
