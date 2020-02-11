@@ -2,6 +2,9 @@
 Complete step (clean my branch)
 https://github.com/utra-robosoccer/soccer_ws/wiki/Git-Tutorial
 
+**The code does not build**
+Make sure update from the latest (see git tutorial) update from master. Make sure all the rosdeps are installed and submodules are updated (see README.md). When you run git status it should say repository is clean (if submodules are different then there might be changes in them and you have to clean changes on your branch (see above) in the submodule and the main repository separately.
+
 **sudo apt-get install package does not exist**  
 Either you are missing a package list or your sudo apt-get update is not working.
 
