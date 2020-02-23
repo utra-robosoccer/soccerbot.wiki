@@ -19,6 +19,6 @@ https://github.com/utra-robosoccer/soccer_ws/wiki/Onboarding
 
 Please join our regular meeting on every Saturday at MY763 at 1 pm. If you applied for a General Member, I will introduce you to the team. Otherwise, I will ask you some questions for specialized roles.
 
-See you soon,
-Jason
+See you soon,  
+Jason  
 Software Lead
