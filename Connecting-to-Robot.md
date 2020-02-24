@@ -1,5 +1,10 @@
 Our robots are configured to be connected to our Robosoccer router. You can easily ssh into them to launch files or configure the robot.
 
+### Find your own IP address
+```
+ifconfig
+```
+
 ### Connecting to the Robosoccer Router
 go to your internet settings and look for Robosoccer network. Ask your lead for the password.
 
