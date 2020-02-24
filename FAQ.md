@@ -22,3 +22,17 @@ Make sure the file is executable
 
 **Transformations are not working**  
 Make sure the tf buffers and readers objects are not created and deleted everytime you look for a transformation
+
+**Visualize the robot data while robot is running**  
+ssh into the robot. Edit the .bashrc. Add this line to the file.  
+```
+export ROS_IP=<ip address of robot>
+```
+On developers computer add these line to the .bashrc  
+```
+export ROS_IP=<ip address of robot>
+export ROS_MASTER_URI=http://<ip address of robot>:11311
+#Note you need to remove this if you want to resume development on your computer
+```
+Launch the robot application on the robot.  
+Open Rviz by running ```rosrun soccerbot gui.launch```    
