@@ -46,12 +46,12 @@ You will be prompted to enter the computers password. Ask your lead for credenti
 ### Visualize the robot data while the robot is running
 ssh into the robot. Edit the .bashrc. Add this line to the file.  
 ```
-export ROS_IP=<ip address of robot>
+export ROS_IP=<ip address of robot on robosoccer network>
 ```
 On developers computer add these line to the .bashrc
 ```
 export ROS_IP=<ip address of developer computer>
-export ROS_MASTER_URI=http://<ip address of robot>:11311
+export ROS_MASTER_URI=http://<ip address of robot on robosoccer network>:11311
 #Note you need to remove this if you want to resume development on your computer
 ```
 Launch the robot application on the robot.  
