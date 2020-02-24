@@ -50,7 +50,7 @@ export ROS_IP=<ip address of robot on robosoccer network>
 ```
 On developers computer add these line to the .bashrc
 ```
-export ROS_IP=<ip address of developer computer>
+export ROS_IP=<ip address of developer computer on robosoccer network>
 export ROS_MASTER_URI=http://<ip address of robot on robosoccer network>:11311
 #Note you need to remove this if you want to resume development on your computer
 ```
