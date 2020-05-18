@@ -6,3 +6,4 @@ Current Administrative Roles
 * Social Events - Cameron
 * Trip Planning - Nam and Jason
 * Github Manager - Jason
+* Recruitment - TBD
