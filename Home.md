@@ -10,8 +10,8 @@ Welcome to our facebook
 - [Meeting Minutes](https://drive.google.com/drive/u/0/folders/0B11VBYB0FpPhSzRtMWpxU2k1aVU)
 
 ## Current People
-* Project Manager - Jonathan Spragett
-* Software Lead - Jason Wang
+* Project Manager - Jonathan Spragett & Eric Wang
+* Software Lead - Jonathan Spraggett
 * Electrical Lead - Jeff
 * Embedded Lead - Cameron Alizadeh
 * Mechanical Lead - Liina Sadul
