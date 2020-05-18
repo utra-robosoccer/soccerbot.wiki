@@ -4,6 +4,6 @@ Current Administrative Roles
 * Budget Tracking - Eric
 * Sponsorship - Eric
 * Social Events - Cameron
-* Trip Planning - Jonathan and Eric
+* Trip Planning - Jonathan & Eric
 * Github Manager - Jonathan
 * Recruitment - TBD
