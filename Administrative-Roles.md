@@ -5,5 +5,5 @@ Current Administrative Roles
 * Sponsorship - Eric
 * Social Events - Cameron
 * Trip Planning - Jonathan and Eric
-* Github Manager - Jason
+* Github Manager - Jonathan
 * Recruitment - TBD
