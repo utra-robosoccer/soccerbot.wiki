@@ -3,7 +3,8 @@ Current Administrative Roles
 * Website Maintenance - Liina
 * Budget Tracking - Eric
 * Sponsorship - Eric
-* Social Events - Cameron
+* Social Events - Eric
 * Trip Planning - Jonathan & Eric
 * Github Manager - Jonathan
 * Recruitment - TBD
+* Minute note-taker - Eric 
