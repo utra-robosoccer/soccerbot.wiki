@@ -13,7 +13,7 @@ Welcome to our facebook
 * Project Manager - Jonathan Spragett & Eric Wang
 * Software Lead - Jonathan Spraggett
 * Electrical Lead - Jeff
-* Embedded Lead - Cameron Alizadeh
+* Embedded Lead - TBD
 * Mechanical Lead - Liina Sadul
 
 ## Current Administrative Roles
