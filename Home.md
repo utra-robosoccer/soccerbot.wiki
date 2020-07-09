@@ -27,3 +27,6 @@ Welcome to our facebook
 * Recruitment - TBD
 * Minute note-taker - Eric 
 * Meeting announcer - Jonathan
+
+## Passwords and information
+https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#
