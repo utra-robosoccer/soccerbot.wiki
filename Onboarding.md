@@ -1,8 +1,8 @@
 ## General Onboarding
-* Create an account on our slack using https://utrarobosoccer.slack.com/. You can use your mail.utoronto.ca email address. Send your team lead a message
-* Download the slack app on your phone and sign in to keep updated with the team
-* Like our facebook page https://www.facebook.com/UTRARobosoccer/
-* Star our main github respository https://github.com/utra-robosoccer/soccer_ws
+* Join our discord channel here https://discord.gg/UuVE5G7
+* Download the discord app on your phone and sign in to keep updated with the team
+* Like our Facebook page https://www.facebook.com/UTRARobosoccer/
+* Star our main GitHub repository https://github.com/utra-robosoccer/soccer_ws
 * Check out our website http://utrahumanoid.ca/
 * Create a join request to our Facebook Group https://www.facebook.com/groups/universityoftorontorobosoccer
 * Create a join request to our Facebook Messenger https://m.me/join/AbYmnvrxtzyLSb60
@@ -25,4 +25,4 @@
     * Select Start Teamviewer with System
     * Change display name to your name
     * Assign Account to Soccer
-* Download Slack Ubuntu desktop app so it's easy to share links with the team (https://slack.com/intl/en-ca/downloads/linux)
+* Download Discorddesktop app so it's easy to share links with the team 
