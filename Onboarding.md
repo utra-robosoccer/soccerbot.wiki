@@ -25,4 +25,4 @@
     * Select Start Teamviewer with System
     * Change display name to your name
     * Assign Account to Soccer
-* Download Discorddesktop app so it's easy to share links with the team 
+* Download Discord desktop app so it's easy to share links with the team 
