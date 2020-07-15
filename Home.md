@@ -24,7 +24,7 @@ Welcome to our facebook
 * Social Events - Eric
 * Trip Planning - Jonathan & Eric
 * Github Manager - Jonathan
-* Recruitment - TBD
+* Recruitment - Eric
 * Minute note-taker - Eric 
 * Meeting announcer - Jonathan
 
