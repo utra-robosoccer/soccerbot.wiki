@@ -17,20 +17,19 @@ https://forms.gle/AHopprTi9NCkmVJE8
 - Knowledge of how devices communicate and experience at the hardware level (manipulating registers, etc.)
 - Must enjoy programming microcontrollers!
 
-***Ways to stand out**
+**Ways to stand out**
 - Familiarity with operating systems concepts, asynchronous I/O, communication systems
 - Software development experience (e.g. object-oriented design, testing)
 - Past leadership experience
 
-***Expectations**
+**Expectations**
 - Grow the initiatives we started: excellent GitHub wiki with tutorials, good design documentation, unit testing and runtime-testing infrastructure
 
-***Time commitment**
+**Time commitment**
 - 5-10 hours per week
 
 ***
 
-***
 ### Humanoid Robot Control Engineer
 
 **Description**
