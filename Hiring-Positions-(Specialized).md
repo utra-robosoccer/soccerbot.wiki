@@ -2,6 +2,35 @@
 https://forms.gle/AHopprTi9NCkmVJE8
 
 ***
+### Embedded Lead
+
+**Description**
+- Design and develop new features for the humanoid robot’s embedded systems, and develop other robots to assist the high-level software subsystem’s development
+- Manage team of 2-3 members. Recruit and train new members
+- High-level team management and strategy
+
+
+**Requirements**
+- Consistent availability throughout the week
+- C/C++ programming experience
+- Able to build circuits given a schematic and components
+- Knowledge of how devices communicate and experience at the hardware level (manipulating registers, etc.)
+- Must enjoy programming microcontrollers!
+
+***Ways to stand out**
+- Familiarity with operating systems concepts, asynchronous I/O, communication systems
+- Software development experience (e.g. object-oriented design, testing)
+- Past leadership experience
+
+***Expectations**
+- Grow the initiatives we started: excellent GitHub wiki with tutorials, good design documentation, unit testing and runtime-testing infrastructure
+
+***Time commitment**
+- 5-10 hours per week
+
+***
+
+***
 ### Humanoid Robot Control Engineer
 
 **Description**
