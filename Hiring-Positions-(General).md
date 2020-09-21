@@ -36,12 +36,13 @@ https://forms.gle/AHopprTi9NCkmVJE8
 ### Embedded Team Member
 
 **Description**
-- This position is for those who are interested in learning and being trained to work on software. Members will be put into groups for learning.
-- Learn Python, C++ and ROS
-- Creating the brain of the Robot
+- Develop new features for the humanoid robot’s embedded systems
+- Learn microcontrollers, freeRTOS, and C programming language
+
 
 **Requirements**
 - No Requirements
+
 
 **Time commitment**
 - Around 5 hours per week
