@@ -17,7 +17,7 @@ https://forms.gle/3HNN2pbgYCJNixCq9
 
 ***
 
-### Electrical Team Member
+### Electrical Team Member & Junior Lead
 
 **Description**
 - Circuitry design, including power, communication, control etc...
