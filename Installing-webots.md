@@ -1,0 +1,24 @@
+## Installing webots for simulation
+```
+cd ~
+git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
+cd webots
+git checkout feature-robocup-controllers
+sudo scripts/install/linux_compilation_dependencies.sh
+```
+#### Setting Up .bashrc
+- Open .bashrc by gedit ~/.bashrc
+- Copy text below and paste at the bottom of the file
+- Save
+- In terminal source ~/.bashrc
+```
+export WEBOTS_HOME=$HOME/webots                                 # Defines the path to Webots home.
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$WEBOTS_HOME/lib/controller
+[[ -f /usr/lib/x86_64-linux-gnu/libtcmalloc_minimal.so.4 ]] && export LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libtcmalloc_minimal.so.4
+export PYTHONPATH=$PYTHONPATH:$WEBOTS_HOME/lib/controller/python38:$( cd "$( dirname "$0" )" >/dev/null 2>&1 && pwd )
+```
+#### Building Webots
+- Type htop to find how many cores you have at the top of the terminal
+- ctrc+c in terminal to get out htop
+- type make -jX in terminal where X = number of cores on computer
+- Once compiled, type ./webots to launch it.
