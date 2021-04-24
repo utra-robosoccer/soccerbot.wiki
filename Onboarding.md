@@ -10,7 +10,7 @@
 
 ## Software Onboarding
 #### Specialist Members Only
-* Obtain Ubuntu 18.04 by either using a virtual machine or dual booting or purchasing a Ubuntu Computer
+* Obtain Ubuntu 20.04 by either using a virtual machine or dual booting or purchasing a Ubuntu Computer
   * Virtual Machine Emulator (https://www.virtualbox.org/wiki/Downloads)
   * https://ubuntu.com/download/desktop
 * Read the Beginner section for the ROS tutorials (C++ only) (http://wiki.ros.org/ROS/Tutorials)
