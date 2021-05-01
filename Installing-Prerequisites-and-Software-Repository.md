@@ -20,8 +20,8 @@ For Dual Boot
 - https://opensource.com/article/18/5/dual-boot-linux  
 
 For Virtual Machine
-- VM Emulator https://www.virtualbox.org/wiki/Downloads
-- Ubuntu Desktop https://ubuntu.com/download/alternative-downloads
+- VM Emulator https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
+- Ubuntu Desktop https://ubuntu.com/download/desktop
 - Make sure when you setup the Virtual Machine, move the .iso into the virtual machine files and also enable more CPU for the virtual machine. 50% of your CPU is good
 
 Next, install ROS Noetic (for Ubuntu 20.04)
