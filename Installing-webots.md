@@ -18,6 +18,11 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$WEBOTS_HOME/lib/controller
 export PYTHONPATH=$PYTHONPATH:$WEBOTS_HOME/lib/controller/python38:$( cd "$( dirname "$0" )" >/dev/null 2>&1 && pwd )
 export ROS_PACKAGE_PATH=${ROS_PACKAGE_PATH}:~/catkin_ws/src/soccer_ws/external/darknet_ros/darknet_ros
 ```
+#### Increase Webots Server timeout
+- open webots source file by gedit ~/webots/src/controller/c/robot.c
+- on lines 1009 and 1038, change the number from 10 to 60. This will increase the webots server timeout to 60s
+- if you are doign this after webots was first installed, you'll need to rebuild webots using the steps below
+
 #### Building Webots
 - Type htop to find how many cores you have at the top of the terminal
 - ctrc+c in terminal to get out htop
