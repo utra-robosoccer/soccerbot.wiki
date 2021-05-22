@@ -27,3 +27,6 @@ export ROS_PACKAGE_PATH=${ROS_PACKAGE_PATH}:~/catkin_ws/src/soccer_ws/external/d
 - ctrc+c in terminal to get out htop
 - type make -jX in terminal where X = number of cores on computer
 - Once compiled, type ./webots to launch it.
+
+
+https://askubuntu.com/questions/1301914/dpkg-deb-error-paste-subprocess-was-killed-by-signal-broken-pipe-nodejs
