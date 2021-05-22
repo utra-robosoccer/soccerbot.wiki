@@ -25,7 +25,7 @@ export ROS_PACKAGE_PATH=${ROS_PACKAGE_PATH}:~/catkin_ws/src/soccer_ws/external/d
 #### Building Webots
 - Type htop to find how many cores you have at the top of the terminal
 - ctrc+c in terminal to get out htop
-- type make -jX in terminal where X = number of cores on computer
+- type make -j
 - Once compiled, type ./webots to launch it.
 
 
