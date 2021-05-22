@@ -1,9 +1,8 @@
 ## Installing webots for simulation
 ```
 cd ~
-git clone --recurse-submodules -j8 https://github.com/cyberbotics/webots.git
+git clone --recurse-submodules --branch release https://github.com/RoboCup-Humanoid-TC/webots
 cd webots
-git checkout feature-robocup-controllers
 sudo scripts/install/linux_compilation_dependencies.sh
 ```
 #### Setting Up .bashrc
