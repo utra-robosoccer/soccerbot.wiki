@@ -1,7 +1,7 @@
 ## Installing webots for simulation
 ```
 cd ~
-git clone --recurse-submodules --branch release https://github.com/RoboCup-Humanoid-TC/webots
+git clone --recurse-submodules --branch bez https://github.com/utra-robosoccer/webots.git
 cd webots
 sudo scripts/install/linux_compilation_dependencies.sh
 ```
