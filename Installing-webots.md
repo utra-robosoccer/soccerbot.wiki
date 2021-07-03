@@ -1,6 +1,6 @@
 ## Installing webots for simulation
 ```
-cd ~
+cd ~/catkin_ws/src/soccerbot/external/
 git clone --recurse-submodules --branch bez https://github.com/utra-robosoccer/webots.git
 cd webots
 sudo scripts/install/linux_compilation_dependencies.sh
