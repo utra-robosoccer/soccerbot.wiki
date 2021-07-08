@@ -57,15 +57,10 @@ catkin config --cmake-args -DCMAKE_BUILD_TYPE=Debug # For Debug builds
 ```
 #### Updating submodules and dependencies
 ```bash
-# Installing Webots
-wget -qO- https://cyberbotics.com/Cyberbotics.asc | sudo apt-key add -
-sudo apt-add-repository 'deb https://cyberbotics.com/debian/ binary-amd64/'
-sudo apt-get update
 
 # Updating Submodules
 cd ~/catkin_ws/src/soccerbot
 git submodule update --recursive --init
-sudo apt-get install webots
 
 # Updating Dependencies
 cd ~/catkin_ws/src/soccerbot/
