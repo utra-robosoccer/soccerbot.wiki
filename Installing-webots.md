@@ -25,8 +25,19 @@ export PYTHONPATH=$PYTHONPATH:$WEBOTS_HOME/lib/controller/python38:$( cd "$( dir
 #### Building Webots
 - Type htop to find how many cores you have at the top of the terminal
 - ctrc+c in terminal to get out htop
-- type make -j
-- Once compiled, type ./webots to launch it.
+```
+git clean -xfd
+make clean
+#run make with the numbers of cores. eg make -j12
+make -j
+```
+
+#### Building GameController etc
+```
+apt-get install ant
+cd ~/catkin_ws/src/soccerbot/external/GameController
+ant
+```
 
 
 https://askubuntu.com/questions/1301914/dpkg-deb-error-paste-subprocess-was-killed-by-signal-broken-pipe-nodejs
