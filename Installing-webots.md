@@ -45,6 +45,3 @@ apt-get install protobuf-compiler libprotobuf-dev libjpeg9-dev
 cd  ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup
 make
 ```
-
-
-https://askubuntu.com/questions/1301914/dpkg-deb-error-paste-subprocess-was-killed-by-signal-broken-pipe-nodejs
