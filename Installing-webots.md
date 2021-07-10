@@ -18,9 +18,9 @@ export PYTHONPATH=$PYTHONPATH:$WEBOTS_HOME/lib/controller/python38:$( cd "$( dir
 
 ```
 #### Increase Webots Server timeout
-- open webots source file by gedit ~/webots/src/controller/c/robot.c
+- open webots source file by gedit  ~/catkin_ws/src/soccerbot/external/webots/src/controller/c/robot.c
 - on lines 1009 and 1038, change the number from 10 to 60. This will increase the webots server timeout to 60s
-- if you are doign this after webots was first installed, you'll need to rebuild webots using the steps below
+- if you are doing this after webots was first installed, you'll need to rebuild webots using the steps below
 
 #### Building Webots
 - Type htop to find how many cores you have at the top of the terminal
