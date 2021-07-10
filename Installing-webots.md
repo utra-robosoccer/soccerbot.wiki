@@ -44,4 +44,7 @@ pip3 install -r requirements.txt
 apt-get install protobuf-compiler libprotobuf-dev libjpeg9-dev
 cd  ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup
 make
+
+If having problems with the set above try https://askubuntu.com/questions/1062171/dpkg-deb-error-paste-subprocess-was-killed-by-signal-broken-pipe
+
 ```
