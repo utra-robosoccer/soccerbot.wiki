@@ -6,7 +6,7 @@
 
 Welcome to the software repository, to start working on the robot, follow the instructions to install ros
 
-#### Prerequisites
+### Setting up your Environment
 First you need Ubuntu **20.04** Either obtain it using a Virtual Machine or Dual Boot your PC to Ubuntu and Windows  
 
 The recommendation is to Dual Boot or have an entire computer dedicated to Ubuntu **20.04 LTS** because Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them.
@@ -44,7 +44,8 @@ Installer type - deb [network]
 
 On Nvidia CUDA involved computers. Follow the instructions carefully here to install CUDA
 https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=debnetwork
-
+### Setting up the Code
+Follow the instructions to install the codebase
 #### Initialization of the code
 ```bash
 # Setting up catkin workspace
