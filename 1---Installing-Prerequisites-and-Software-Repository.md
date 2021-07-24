@@ -47,8 +47,11 @@ https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&t
 
 #### Initialization of the code
 ```bash
+# Setting up catkin workspace
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
+
+# Cloning github repository
 git clone --recurse-submodules https://github.com/utra-robosoccer/soccerbot #  To clone the repository
 cd soccerbot # To get into the local repository and perform git lfs commands
 git checkout branch_name  # TO create a new branch, use git checkout -b initials_branchname
