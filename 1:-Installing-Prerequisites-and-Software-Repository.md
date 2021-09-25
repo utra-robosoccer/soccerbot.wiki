@@ -24,6 +24,14 @@ For Virtual Machine
 - Ubuntu Desktop https://ubuntu.com/download/desktop
 - Make sure when you setup the Virtual Machine, move the .iso into the virtual machine files and also enable more CPU for the virtual machine. 50% of your CPU is good
 
+Configuring Virtual Machine Hardware
+- After setting up a virtual machine on VMware, you can head to "Edit virtual machine settings" under the power button for your virtual machine. You can use the settings to dedicate certain resources such as RAM, storage, and video memory but the values will depend on your hardware.
+- First for memory dedicate all of your system's RAM so that it can be used by the VM while it is running. This amount will be indicated by the blue bar on the slider labeled "maximum recommended memory".
+- For processors, dedicate 50% or more of your CPU (ideally all). The values for the cores will depend on your CPU. For example, an i7-10750H should be set to 6 processors and 2 cores per processor.
+- Finally, head on to display and use the maximum amount available for graphics memory. Finally, check the box for "Accelerate 3D Graphics" (IMPORTANT).
+
+
+
 Next, install ROS Noetic (for Ubuntu 20.04)
 http://wiki.ros.org/ROS/Installation
 
