@@ -1,13 +1,7 @@
-## Soccerbot Repository - For software running on the robot
-[![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
-[![Travis build](https://travis-ci.org/utra-robosoccer/soccerbot.svg?branch=master)](https://travis-ci.org/utra-robosoccer/soccerbot)
-[![Total alerts](https://img.shields.io/lgtm/alerts/g/utra-robosoccer/soccerbot.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/utra-robosoccer/soccerbot/alerts/)
-[![Coverity Scan Build Status](https://scan.coverity.com/projects/utra-robosoccer-soccerbot/badge.svg)](https://scan.coverity.com/projects/utra-robosoccer-soccerbot)
+## Setting Up Your Environment
 
-Welcome to the software repository, to start working on the robot, follow the instructions to install ros
-
-### Setting up your Environment
-First you need Ubuntu **20.04** Either obtain it using a Virtual Machine or Dual Boot your PC to Ubuntu and Windows  
+### 1. Get Ubuntu (a Linux Distribution)
+You will need **Ubuntu 20.04** Either obtain it using a Virtual Machine or Dual Boot your PC to Ubuntu and Windows  
 
 The recommendation is to Dual Boot or have an entire computer dedicated to Ubuntu **20.04 LTS** because Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them.
 
@@ -30,15 +24,7 @@ Configuring Virtual Machine Hardware
 - For processors, dedicate 50% or more of your CPU (ideally all). The values for the cores will depend on your CPU. For example, an i7-10750H should be set to 6 processors and 2 cores per processor.
 - Finally, head on to display and use the maximum amount available for graphics memory. Finally, check the box for "Accelerate 3D Graphics" and save your settings (IMPORTANT).
 
-
-
-Next, install ROS Noetic (for Ubuntu 20.04)
-http://wiki.ros.org/ROS/Installation
-
-Next, install these Debian packages
-```
-sudo apt-get install git git-lfs python3-catkin-tools net-tools vim htop meshlab python3-catkin-lint python3-pip
-```
+### 1.b Install CUDA (only if you're dual booting and have Nvidia GPU in your computer)
 
 [Install Nvidia CUDA Toolkit following the instructions here](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=debnetwork)  
 (This is only for people with NVidia enabled GPUs for simulation and not on VM)
@@ -52,7 +38,16 @@ Installer type - deb [network]
 
 On Nvidia CUDA involved computers. Follow the instructions carefully here to install CUDA
 https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=debnetwork
-### Setting up the Code
+
+### 2. Install ROS Noetic (only works on Ubuntu 20.04)
+http://wiki.ros.org/ROS/Installation
+
+Next, install these Debian packages
+```
+sudo apt-get install git git-lfs python3-catkin-tools net-tools vim htop meshlab python3-catkin-lint python3-pip
+```
+
+### 3. Setting up the Code
 Follow the instructions to install the codebase
 #### Initialization of the code
 ```bash
