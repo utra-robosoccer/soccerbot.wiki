@@ -33,6 +33,7 @@ export PYTHONPATH=$PYTHONPATH:$WEBOTS_HOME/lib/controller/python38:$( cd "$( dir
 #### Building Webots
 - Type htop to find how many cores you have at the top of the terminal
 - ctrc+c in terminal to get out htop
+- Go into the directory where you cloned the webots earlier
 ```
 git clean -xfd
 make clean
