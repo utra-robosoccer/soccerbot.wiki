@@ -7,7 +7,7 @@ The recommendation is to Dual Boot or have an entire computer dedicated to Ubunt
 
 **Make sure its Ubuntu 20.04 LTS and not 18.04.5 LTS** 
 
-**Make sure the Ubuntu storage size is at least 50GB.**
+**Make sure the Ubuntu storage size is at least 100GB.**
 
 
 For Dual Boot
