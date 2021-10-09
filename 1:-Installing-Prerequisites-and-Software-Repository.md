@@ -40,7 +40,8 @@ On Nvidia CUDA involved computers. Follow the instructions carefully here to ins
 https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=debnetwork
 
 ### 2. Install ROS Noetic (only works on Ubuntu 20.04)
-http://wiki.ros.org/ROS/Installation
+Next, go to the link below and follow all of section 1
+http://wiki.ros.org/noetic/Installation/Ubuntu
 
 Next, install these Debian packages
 ```
