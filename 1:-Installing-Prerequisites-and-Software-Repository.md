@@ -62,7 +62,7 @@ cd soccerbot # To get into the local repository and perform git lfs commands
 # Optional command: git checkout branch_name   # TO create a new branch, use git checkout -b initials_branchname
 git lfs pull
 cd ~/catkin_ws
-catkin build soccerbot
+catkin build
 source devel/setup.bash 
 catkin config --cmake-args -DCMAKE_BUILD_TYPE=Debug # For Debug builds
 ```
