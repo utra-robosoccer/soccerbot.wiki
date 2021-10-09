@@ -59,7 +59,7 @@ cd ~/catkin_ws/src
 # Cloning github repository
 git clone --recurse-submodules https://github.com/utra-robosoccer/soccerbot #  To clone the repository
 cd soccerbot # To get into the local repository and perform git lfs commands
-git checkout branch_name  # TO create a new branch, use git checkout -b initials_branchname
+git checkout branch_name  # Optional - TO create a new branch, use git checkout -b initials_branchname
 git lfs pull
 catkin config --cmake-args -DCMAKE_BUILD_TYPE=Debug # For Debug builds
 ```
