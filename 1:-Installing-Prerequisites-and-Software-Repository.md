@@ -26,6 +26,8 @@ Configuring Virtual Machine Hardware
 
 ### 1.b Install CUDA (only if you're dual booting and have Nvidia GPU in your computer)
 
+Some of the computation can be made faster if your computer is equipped with a GPU (Graphics Process Unit). For example simulation graphics can run faster. In order to make use of GPU you need to install drivers for it.
+
 [Install Nvidia CUDA Toolkit following the instructions here](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1804&target_type=debnetwork)  
 (This is only for people with NVidia enabled GPUs for simulation and not on VM)
 ```
