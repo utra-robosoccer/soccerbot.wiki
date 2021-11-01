@@ -8,6 +8,7 @@ Welcome to our facebook
 - [Projects](https://github.com/utra-robosoccer/soccer_ws/projects)
 - [Google Drive](https://drive.google.com/drive/u/0/folders/0B8OHQTLVTR6GTnlfRkFGZk5EQVU)
 - [Meeting Minutes](https://drive.google.com/drive/u/0/folders/0B11VBYB0FpPhSzRtMWpxU2k1aVU)
+- [Passwords and Access](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
 
 ## Current People
 * Project Manager - Jonathan Spragett & Eric Wang
