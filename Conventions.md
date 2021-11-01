@@ -8,21 +8,5 @@
 * Subteam leads are responsible for creating the kanban tasks, describing them in detail and assigning people to those tasks
 * Project Admin is responsible for creating and organizing the milestones and adding the tasks in each project to the milestones
 
-#### Matlab
-* Variables - Lowercase, no spaces or underscore
-* File names, and function names - Lowercase, no spaces
-* Simulink Blocks - Lowercase underscore
-* Class Names - Uppercase camel case
-* Class Functions - Uppercase camel case
-* Class Variables - lowercase no spaces
-
-#### C++
-* Variables - Lowercase underscore
-* File names - Lowercase underscore
-* Class names - Camelcase
-* Class functions - Lowercase underscore
-* Functions - Lowercase underscore
-* Ros package name - soccer-packagename
-
 #### Python
 PEP8
