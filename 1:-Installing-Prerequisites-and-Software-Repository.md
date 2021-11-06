@@ -47,7 +47,7 @@ http://wiki.ros.org/noetic/Installation/Ubuntu
 
 Next, install these Debian packages
 ```
-sudo apt-get install git git-lfs python3-catkin-tools net-tools vim htop meshlab python3-catkin-lint python3-pip
+sudo apt-get install git git-lfs python3-catkin-tools net-tools vim htop meshlab python3-catkin-lint python3-pip python3-rospy
 ```
 
 ### 3. Setting up the Code
