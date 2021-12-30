@@ -35,6 +35,9 @@ export PYTHONPATH=$PYTHONPATH:$WEBOTS_HOME/lib/controller/python38:$( cd "$( dir
 - ctrc+c in terminal to get out htop
 - Go into the directory where you cloned webots earlier, make sure you are inside the webots folder
 ```
+cd webots
+git pull --recurse-submodules
+./scripts/install/linux_compilation_dependencies.sh
 git clean -xfd
 make clean
 #run make with the numbers of cores. eg make -j12
