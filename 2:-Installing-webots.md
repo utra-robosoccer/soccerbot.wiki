@@ -37,7 +37,7 @@ export PYTHONPATH=$PYTHONPATH:$WEBOTS_HOME/lib/controller/python38:$( cd "$( dir
 ```
 cd webots
 git pull --recurse-submodules
-./scripts/install/linux_compilation_dependencies.sh
+sudo ./scripts/install/linux_compilation_dependencies.sh
 git clean -xfd
 make clean
 #run make with the numbers of cores. eg make -j12
