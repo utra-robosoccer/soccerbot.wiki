@@ -52,6 +52,7 @@ sudo apt-get install git git-lfs python3-catkin-tools net-tools vim htop meshlab
 
 ### 3. Setting up the Code
 Follow the instructions to install the codebase
+before running the steps below setup ssh key on github (otherwise git clone might fail)
 #### Initialization of the code
 ```bash
 # Setting up catkin workspace
