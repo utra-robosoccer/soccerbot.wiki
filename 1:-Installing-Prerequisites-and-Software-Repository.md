@@ -78,7 +78,7 @@ git submodule update --recursive --init
 
 # Updating Dependencies
 cd ~/catkin_ws/src/soccerbot/
-pip3 install -r requirements.txt
+pip3 install -r requirements.txt --find-links https://download.pytorch.org/whl/cu113/torch_stable.html
 
 cd ~/catkin_ws
 sudo rosdep init # Only need to do this once
