@@ -60,7 +60,7 @@ mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
 
 # Cloning github repository
-git clone --recurse-submodules https://github.com/utra-robosoccer/soccerbot #  may take a long time (~1 hour)
+git clone --recurse-submodules git@github.com:utra-robosoccer/soccerbot.git #  may take a long time (~1 hour)
 cd soccerbot # To get into the local repository and perform git lfs commands
 # Optional command: git checkout branch_name   # TO create a new branch, use git checkout -b initials_branchname
 git lfs pull
