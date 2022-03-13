@@ -1,9 +1,6 @@
 ## Please Fill in the form here to apply
 https://forms.gle/3HNN2pbgYCJNixCq9
 
-## Please Fill in the form here to apply
-https://forms.gle/3HNN2pbgYCJNixCq9
-
 ***
 ### Embedded Lead
 
