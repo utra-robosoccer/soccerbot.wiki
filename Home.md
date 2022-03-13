@@ -1,9 +1,7 @@
 ### Welcome 
-- [Slack](https://utrarobosoccer.slack.com)
+- [Discord](https://discord.gg/h7pRRgzMng)
 - [Website](https://utrahumanoid.ca)
 - [Facebook](https://www.facebook.com/UTRARobosoccer/?ref=br_rs)
-- [Facebook Group](https://www.facebook.com/groups/universityoftorontorobosoccer/)
-- [Projects](https://github.com/utra-robosoccer/soccer_ws/projects)
 - [Google Drive](https://drive.google.com/drive/u/0/folders/0B8OHQTLVTR6GTnlfRkFGZk5EQVU)
 - [Meeting Minutes](https://drive.google.com/drive/u/0/folders/0B11VBYB0FpPhSzRtMWpxU2k1aVU)
 - [Passwords and Access](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
@@ -30,8 +28,3 @@
 * AI Controls Lead - Currently Recruiting
 * AI Perception Lead - Currently Recruiting
 * Software Team Members - Currently Recruiting
-
-
-
-## Passwords and information
-https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#
