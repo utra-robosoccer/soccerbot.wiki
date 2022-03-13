@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/2901616/158069691-3274be6e-59fa-4e23-a9d4-d4d55d181396.png)
+![image](https://user-images.githubusercontent.com/2901616/158068936-21812f0c-6534-44b2-b2f6-67070ccb405e.png)
+
 ## Please Fill in the form here to apply
 https://forms.gle/3HNN2pbgYCJNixCq9
 
@@ -40,6 +41,11 @@ https://forms.gle/3HNN2pbgYCJNixCq9
 - Manages Emails Accounts
 - Time Commitment: Busy only during the start of the semester, afterwards 0 hours a week
 
+
+#### General Admin Member
+- Can be from any discipline
+- Role and specialization will be assigned later
+
 ## Robot Team
 
 #### Robot Hardware Lead
@@ -71,88 +77,58 @@ https://forms.gle/3HNN2pbgYCJNixCq9
 - Can be from any discipline
 - Time commitment: 5-10 hours per week
 
+#### General Robot Member
+- Can be from any discipline
+- Role and specialization will be assigned later
+
 ## Software Team
 
+#### Robot Software Lead (Taken)
+- Can be from any software related discipline
+- Does the overall integration for all the software components,
+- Will be familiar in a wide range of topics (AI, Computer Vision, Control)
+- Will work on any component that needs working on
+- Work with Exec Dir to keep track of deadlines
+- Requirements
+  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+  - Python coding experience
+  - Strong motivation to work and an eagerness to learn
+  - Good ability to manage time.
 
-#### Humanoid Robot Control Engineer
+#### AI Strategy Lead
+- Can be from any software related discipline
+- Uses and learns reinforcement learning or other AI methods to coordinate team strategy
+- Works with robot communication to have effective team strategy
+- Previous experience or course not required
+- Requirements
+  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+  - Python coding experience
+  - Strong motivation to work and an eagerness to learn
+  - Good ability to manage time.
 
-**Description**
-- This position entails using our existing robot control code (https://github.com/utra-robosoccer/soccer_ws/tree/master/soccer_control).
-- Instead of fix trajectories, using inverse kinematic pendulum model in combination with our timing diagram model
-https://www.mathworks.com/videos/model-based-control-of-humanoid-walking-1574399243682.html?fbclid=IwAR0xBWhQtQZcTgsPXk_-kSnpt-ypty18GC5wH6JVu0LrLqfPUDr3J_rNGAc
-- On top of the inverse kinematic pendulum model. Integrate motor feedback readings and create a passivity based control algorithm (maybe adaptive in the future). So that the walking is more adaptive with the real world and proper torque control can be reached.
-- Work with feedback control with IMU sensor data as well as foot pressure sensor to improve the guess of the robot state in Gazebo. This way the real world will be synchronized
+#### AI Controls Lead
+- Can be from any software related discipline
+- Uses and learns reinforcement learning and classical control and path planning techniques to improve walking and kicking, blocking and other actions
+- Basic understanding of controls is required
+- Previous experience or course not required
+- Requirements
+  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+  - Python coding experience
+  - Strong motivation to work and an eagerness to learn
+  - Good ability to manage time.
 
-**Requirements**
-- Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
-- Must have at least an 80 or above in (ECE470 Robot Modelling and Control or equivalent)
-- Must have good to excellent understanding of C++ and Matlab.
-- ROS and research experience is not required but preferable
-- Strong motivation to work and an eagerness to learn
-- Good ability to manage time.
+#### AI Perception Lead
+- Can be from any software related discipline
+- Uses and learns neural networks or other deep learning techniques coupled with opencv to localize objects detected by the robot
+- Basic understanding of geometry is required
+- Previous experience or course not required
+- Requirements
+  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+  - Python coding experience
+  - Strong motivation to work and an eagerness to learn
+  - Good ability to manage time.
 
-***
-
-### Robot AI Engineer
-
-**Description**
-- This position entails using path planning and developing a state-space model for our robot from scratch
-- Create a state-space model and employ recursive random tree to determine the optimal movement of the robot
-
-**Requirements**
-- Must have at least a 75 or above in (CSC384 Introduction to AI or equivalent)
-- Excellent proficiency in Python is required
-- ROS and research experience is not required but preferable
-- Strong motivation to work and an eagerness to learn
-- Good ability to manage time.
-
-***
-
-### Robot State Estimation Engineer
-
-**Description**
-- This position entails increasing the effectiveness of visual odometry onto our walking robot to improve the state estimates
-- This position entails taking a real sense camera and using the odometry data to improve the extended kalman filter used for robot localization
-- This position also entails improving the PID feedback in connection to embedded components and adding new features in the communication between the embedded and software components.
-
-**Requirements**
-- Note: Knowledge of algorithms is not required
-- Must have an 80 or above in a related controls course
-- Excellent proficiency in C++ is required
-- ROS and research experience is not required but preferable
-- Strong motivation to work and an eagerness to learn
-- Good ability to manage time.
-
-***
-### Software Team Member
-
-**Description**
-- This position is for those who are interested in learning and being trained to work on software. Members will be put into groups for learning.
-- Learn Python, C++ and ROS
-- Creating the brain of the Robot
-
-**Requirements**
-- No Requirements
-
-**Time commitment**
-- Around 5 hours per week
-
-
-***
-
-### Electrical Team Member & Junior Lead
-
-**Description**
-- Circuitry design, including power, communication, control etc...
-- Debug or analyze existing circuits
-- Basic embedded programming 
-
-**Requirements**
-- Good logical ability
-- Understanding of high school physics (mostly circuitry and electromagnetic sections)
-- Knowledge of using tools will be good assets 
-
-**Time commitment**
-- Around 5 hours per week
-
-***
+#### Software Team Member
+- Can be from any discipline
+- Python coding experience
+- Role and specialization will be assigned later
