@@ -42,7 +42,7 @@ https://forms.gle/3HNN2pbgYCJNixCq9
 - Time Commitment: Busy only during the start of the semester, afterwards 0 hours a week
 
 
-#### General Admin Member
+#### Admin Team Member
 - Can be from any discipline
 - Role and specialization will be assigned later
 
@@ -77,7 +77,7 @@ https://forms.gle/3HNN2pbgYCJNixCq9
 - Can be from any discipline
 - Time commitment: 5-10 hours per week
 
-#### General Robot Member
+#### Robot Team Member
 - Can be from any discipline
 - Role and specialization will be assigned later
 
