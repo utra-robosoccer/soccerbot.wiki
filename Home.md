@@ -24,7 +24,7 @@
 
 ###### Software Team
 * Robot Software Lead - Jonathan Spraggett
-* AI Strategy Lead - Currently Recruiting
+* AI Strategy Lead - Eric Wang
 * AI Controls Lead - Currently Recruiting
 * AI Perception Lead - Currently Recruiting
 * Software Team Members - Currently Recruiting
