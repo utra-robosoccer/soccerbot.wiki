@@ -1,6 +1,4 @@
 ### Welcome 
-Welcome to our facebook 
-
 - [Slack](https://utrarobosoccer.slack.com)
 - [Website](https://utrahumanoid.ca)
 - [Facebook](https://www.facebook.com/UTRARobosoccer/?ref=br_rs)
