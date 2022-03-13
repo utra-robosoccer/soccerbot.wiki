@@ -3,35 +3,57 @@
 ## Please Fill in the form here to apply
 https://forms.gle/3HNN2pbgYCJNixCq9
 
-
 ***
-### Embedded Lead
+## Administrative Team
+#### Executive Director
+- Can be from any discipline
+- Keeps track of deadlines
+- Syncs weekly with other team leads and administrative team
+- Motivates and pushes teammates
+- Registering for competitions
+- Communicating with Robocup committee
+- Communicating with Professors and UofT
+- Communicating with other RoboCup teams
+- Time Commitment: 1-2 hours a week
 
-**Description**
-- Design and develop new features for the humanoid robot’s embedded systems, and develop other robots to assist the high-level software subsystem’s development
-- Manage team of 2-3 members. Recruit and train new members
-- High-level team management and strategy
+#### VP Marketing
+- Can be from any discipline
+- In charge or recruitment
+- Manages Facebook
+- social events
+- Advertising
+- Tutorials
+- Robosoccer hackathon
+- Time Commitment: 1-2 hours a week, busier during trip planning and registration
 
+#### VP External
+- Can be from any discipline
+- Deals with sponsorships
+- Does purchases and reimbursements for the team
+- Communicates with companies and Robocup for deals
+- Handles receipts and 
+- Purchasing flight tickets and itinerary for travel to Robocup
+- Time Commitment: 0 hours a week, busier during trip planning and when needed
 
-**Requirements**
-- Consistent availability throughout the week
-- C/C++ programming experience
-- Able to build circuits given a schematic and components
-- Knowledge of how devices communicate and experience at the hardware level (manipulating registers, etc.)
-- Must enjoy programming microcontrollers!
+#### VP Webmaster
+- Can be from any discipline
+- Manages UTRAHumanoid website
+- Manages Emails Accounts
+- Time Commitment: Busy only during the start of the semester, afterwards 0 hours a week
 
-**Ways to stand out**
-- Familiarity with operating systems concepts, asynchronous I/O, communication systems
-- Software development experience (e.g. object-oriented design, testing)
-- Past leadership experience
+## Robot Team
 
-**Expectations**
-- Grow the initiatives we started: excellent GitHub wiki with tutorials, good design documentation, unit testing and runtime-testing infrastructure
+### Electrical and Embedded Lead
+- Can be from any discipline
+- Designs, purchases and manages power, hardware, cabling and sensors for the new robot
+- Mentors general robot memberos
+- Requirements
+  - C/C++ programming experience
+  - Able to build circuits given a schematic and components
+  - Knowledge of how devices communicate and experience at the hardware level (manipulating registers, etc.)
+  - Must enjoy programming microcontrollers!
+- Time commitment: 5-10 hours per week
 
-**Time commitment**
-- 5-10 hours per week
-
-***
 
 ### Humanoid Robot Control Engineer
 
