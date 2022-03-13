@@ -10,7 +10,8 @@ Welcome to our facebook
 - [Meeting Minutes](https://drive.google.com/drive/u/0/folders/0B11VBYB0FpPhSzRtMWpxU2k1aVU)
 - [Passwords and Access](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
 
-## Current People (Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
+## Current People
+###### Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
 * Project Manager - Jonathan Spragett & Eric Wang
 * Software Lead - Jonathan Spraggett
 * Electrical Lead - Jeff
