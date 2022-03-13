@@ -43,7 +43,19 @@ https://forms.gle/3HNN2pbgYCJNixCq9
 
 ## Robot Team
 
-### Electrical and Embedded Lead
+#### Robot Hardware Lead
+- ECE, Mech, Engsci discipline
+- Chief integrator for embedded/electrical and mechanical design (needs to know and work on both)
+- Work with Exec Dir to keep track of deadlines
+- Designs, purchases and manages power, hardware, cabling and sensors for the new robot
+- Mentors robot team members
+- Requirements
+  - Basic CAD experience
+  - Basic Circuitry experience
+- Time commitment: 5-10 hours per week
+
+
+#### Electrical and Embedded Lead
 - Can be from any discipline
 - Designs, purchases and manages power, hardware, cabling and sensors for the new robot
 - Mentors general robot memberos
@@ -55,7 +67,15 @@ https://forms.gle/3HNN2pbgYCJNixCq9
 - Time commitment: 5-10 hours per week
 
 
-### Humanoid Robot Control Engineer
+#### Mechanical Lead
+- Designs, CADs, and builds and replicates robots for the Robocup
+- Can be from any discipline
+- Time commitment: 5-10 hours per week
+
+## Software Team
+
+
+#### Humanoid Robot Control Engineer
 
 **Description**
 - This position entails using our existing robot control code (https://github.com/utra-robosoccer/soccer_ws/tree/master/soccer_control).
@@ -105,22 +125,6 @@ https://www.mathworks.com/videos/model-based-control-of-humanoid-walking-1574399
 - Good ability to manage time.
 
 ***
-
-### Robot Simulation Engineer
-
-**Description**
-- This position entails assisting the improvement of our multi-agent robot simulation using ROS and Gazebo
-
-**Requirements**
-- Note: Knowledge of algorithms is not required
-- Medium to a good understanding of C++ is required
-- ROS and research experience is not required but preferable
-- Strong motivation to work and an eagerness to learn
-- Good ability to manage time.
-
-***
-
-***
 ### Software Team Member
 
 **Description**
@@ -152,32 +156,4 @@ https://www.mathworks.com/videos/model-based-control-of-humanoid-walking-1574399
 **Time commitment**
 - Around 5 hours per week
 
-***
-### Embedded Team Member
-
-**Description**
-- Develop new features for the humanoid robot’s embedded systems
-- Learn microcontrollers, freeRTOS, and C programming language
-
-
-**Requirements**
-- No Requirements
-
-
-**Time commitment**
-- Around 5 hours per week
-***
-### Mech Team Member
-
-**Description**
-- Design or make changes to CAD model of the robot in Fusion 360
-- Cut, bend, drill metal sheets into components for the robot
-- Help streamline the manufacturing process
-
-
-**Requirements**
-- No Requirements
-
-**Time commitment**
-- Around 5 hours per week
 ***
