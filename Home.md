@@ -12,8 +12,7 @@ Welcome to our facebook
 
 ## Current People
 ###### Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
-![image](https://user-images.githubusercontent.com/2901616/158068657-99305aea-dd1d-4dc5-b407-1fb0e53086c2.png)
-
+![image](https://user-images.githubusercontent.com/2901616/158069699-6197f4bf-6e7b-45c2-9244-af412844f0d4.png)
 * Project Manager - Jonathan Spragett & Eric Wang
 * Software Lead - Jonathan Spraggett
 * Electrical Lead - Jeff
