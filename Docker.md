@@ -65,3 +65,9 @@ Password - ycyp+A^uA|vP+bm,AKIAQWIRC64VTJ553HUF
 Secret Access Key - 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
 Console login link - https://047817357099.signin.aws.amazon.com/console
 ```
+
+```bash
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+unzip awscliv2.zip
+sudo ./aws/install
+```
