@@ -70,4 +70,9 @@ Console login link - https://047817357099.signin.aws.amazon.com/console
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
 unzip awscliv2.zip
 sudo ./aws/install
+
+aws configure
+aws ecr get-login-password --region us-east-2 | docker login --username AWS --password-stdin 047817357099.dkr.ecr.us-east-2.amazonaws.com/hl-vs-utra
+docker tag <image> <registry-url>:<optional-tag>
+docker push <registry-url>:<optional-tag>
 ```
