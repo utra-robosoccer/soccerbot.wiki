@@ -29,12 +29,4 @@
 * AI Perception Lead - Currently Recruiting
 * Software Team Members - Currently Recruiting
 
-### Submitting Stuff (See Page 4)
-http://humanoid.robocup.org/wp-content/uploads/v-hsc_server_specification_v1.03.pdf
-```
-047817357099.dkr.ecr.us-east-2.amazonaws.com/hl-vs-utra
-User name - utra
-Password - ycyp+A^uA|vP+bm,AKIAQWIRC64VTJ553HUF
-Secret Access Key - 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
-Console login link - https://047817357099.signin.aws.amazon.com/console
 ```
