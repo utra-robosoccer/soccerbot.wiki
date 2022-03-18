@@ -74,6 +74,6 @@ sudo ./aws/install
 
 aws configure
 aws ecr get-login-password --region us-east-2 | docker login --username AWS --password-stdin 047817357099.dkr.ecr.us-east-2.amazonaws.com/hl-vs-utra
-docker tag <image> <registry-url>:<optional-tag>
-docker push <registry-url>:<optional-tag>
+docker tag utrarobosoccer/soccerbot 047817357099.dkr.ecr.us-east-2.amazonaws.com/hl-vs-utra
+docker push 047817357099.dkr.ecr.us-east-2.amazonaws.com/hl-vs-utra
 ```
