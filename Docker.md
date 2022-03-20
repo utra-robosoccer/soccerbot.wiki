@@ -44,7 +44,8 @@ docker-compose up
 ### Tips and tricks
 To avoid opening the same rviz every time run the command
 ```bash
-ln -s /home/$USER/catkin_ws/src/soccerbot/soccerbot/rviz /home/$USER/.rviz/default.rviz
+sudo rm /opt/ros/noetic/share/rviz/default.rviz
+sudo ln -s /home/$USER/catkin_ws/src/soccerbot/soccerbot/rviz/soccerbot.rviz /opt/ros/noetic/share/rviz/default.rviz
 ```
 Basic docker commands
 ```bash
