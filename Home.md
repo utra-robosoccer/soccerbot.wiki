@@ -27,6 +27,6 @@
 * AI Strategy Lead - Alex Alexiev
 * AI Controls Lead - Jason Wang
 * AI Perception Lead - Recruiting
-* Software Team Members - Ahmed (Recruiting)
+* Software Team Members - Nam, Ahmed (Recruiting)
 
 ```
