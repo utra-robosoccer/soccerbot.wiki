@@ -10,23 +10,23 @@
 ###### Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
 ![image](https://user-images.githubusercontent.com/2901616/158069699-6197f4bf-6e7b-45c2-9244-af412844f0d4.png)
 ###### Adminstrative Team
-* Executive Director - Jonathan Spragett & Eric Wang
-* VP Webmaster - Currently Recruiting
-* VP External - Currently Recruiting
-* VP Marketing - Currently Recruiting
-* Admin Team Members - Shahryar Rajabzadeh
+* Executive Director - Recruiting
+* VP Webmaster - Recruiting
+* VP External - Recruiting
+* VP Marketing - Recruiting
+* Admin Team Members - Shahryar Rajabzadeh (Recruiting)
 
 ###### Robot Team
-* Robot Hardware Lead - Liina Sadul
+* Robot Hardware Lead - Liina Sadul, Humayra
 * Electrical and Embedded Lead - Jeff
 * Mechanical Lead - Liina Sadul
-* Robot Team Members - Currently Recruiting
+* Robot Team Members - Nam Nguyen
 
 ###### Software Team
-* Robot Software Lead - Jonathan Spraggett
-* AI Strategy Lead - Eric Wang
+* Robot Software Lead - Jonathan Spraggett, Eric Wang
+* AI Strategy Lead - Alex Alexiev
 * AI Controls Lead - Jason Wang
-* AI Perception Lead - Currently Recruiting
-* Software Team Members - Currently Recruiting
+* AI Perception Lead - Recruiting
+* Software Team Members - Ahmed (Recruiting)
 
 ```
