@@ -14,7 +14,7 @@
 * VP Webmaster - Currently Recruiting
 * VP External - Currently Recruiting
 * VP Marketing - Currently Recruiting
-* Admin Team Members - Currently Recruiting
+* Admin Team Members - Shahryar Rajabzadeh
 
 ###### Robot Team
 * Robot Hardware Lead - Liina Sadul
