@@ -18,7 +18,9 @@ Exec=bash -i -c "/home/<Insert Username>/.local/share/JetBrains/Toolbox/apps/CLi
 ```
 - In every ROS package, right click the src folder and Mark Directory As > Sources root
 - Run in the repo
-```pip install -r requirements.txt --find-links https://download.pytorch.org/whl/cu113/torch_stable.html```
+```bash
+pip install -r requirements.txt --find-links https://download.pytorch.org/whl/cu113/torch_stable.html
+```
 - Install the *.launch file plugins. Look up duckietown/hatchery from the third party repositories in Preferences/Plugins
 - Debugging
   - Run > Attach to Process > Select the Process you want to attach to, you might want to rosnode info <node> to identify it's PID. Add a breakpoint
