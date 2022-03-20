@@ -20,7 +20,7 @@
 * Robot Hardware Lead - Humayra (Recruiting)
 * Electrical and Embedded Lead - Jeff
 * Mechanical Lead - Recruiting
-* Robot Team Members - Nam Nguyen
+* Robot Team Members - Nam Nguyen, Shahryar Rajabzadeh
 
 ###### Software Team
 * Robot Software Lead - Jonathan Spraggett, Eric Wang
