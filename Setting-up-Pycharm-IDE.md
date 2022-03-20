@@ -16,7 +16,7 @@ Exec=bash -i -c "/home/<Insert Username>/.local/share/JetBrains/Toolbox/apps/CLi
 /home/$USER/catkin_ws/devel/lib/python3/dist-packages
 /home/$USER/catkin_ws/src/soccerbot/external/webots/lib/controller/python38
 ```
-- In every ROS package, right click the src folder and Mark as sources root
+- In every ROS package, right click the src folder and Mark Directory As > Sources root
 - Install the *.launch file plugins. Look up duckietown/hatchery from the third party repositories in Preferences/Plugins
 - Debugging
   - Run > Attach to Process > Select the Process you want to attach to, you might want to rosnode info <node> to identify it's PID. Add a breakpoint
