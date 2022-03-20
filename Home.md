@@ -17,9 +17,9 @@
 * Admin Team Members - Shahryar Rajabzadeh (Recruiting)
 
 ###### Robot Team
-* Robot Hardware Lead - Liina Sadul, Humayra
+* Robot Hardware Lead - Humayra (Recruiting)
 * Electrical and Embedded Lead - Jeff
-* Mechanical Lead - Liina Sadul
+* Mechanical Lead - Recruiting
 * Robot Team Members - Nam Nguyen
 
 ###### Software Team
