@@ -42,7 +42,14 @@ docker-compose up
 - Note: To run the full game run docker-compose -f docker-compose.full.yaml up
 
 ### Tips and tricks
+To avoid opening the same rviz every time run the command
 ```bash
+ln -s /home/robosoccer/catkin_ws/src/soccerbot/soccerbot/rviz /home/robosoccer/.rviz/default.rviz
+```
+Basic docker commands
+```bash
+docker system prune # Clean everything
+
 docker ps # list all of the docker containers that are running
 docker image ls # list all of the docker images that are built
 docker rm $(docker ps -aq) # Remove all not running docker containers
