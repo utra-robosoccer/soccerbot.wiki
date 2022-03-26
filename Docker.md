@@ -35,6 +35,7 @@ echo "xhost +local:docker" >> ~/.bashrc && source ~/.bashrc
 ```bash
 docker-compose pull # Use docker-compose build if you want to build locally
 docker-compose up
+# docker-compose -f docker-compose.full.yaml up # To run a full game also comment out the ports in friendly in docker-compose.yaml
 ```
 
 - Note: To run just simulator run docker-compose up simulator
