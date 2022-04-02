@@ -2,24 +2,15 @@
 * Join our discord channel here https://discord.gg/UuVE5G7
 * Download the discord app on your phone and sign in to keep updated with the team
 * Like our Facebook page https://www.facebook.com/UTRARobosoccer/
-* Star our main GitHub repository https://github.com/utra-robosoccer/soccer_ws
+* Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot
 * Check out our website http://utrahumanoid.ca/
-* Create a join request to our Facebook Group https://www.facebook.com/groups/universityoftorontorobosoccer
-* Create a join request to our Facebook Messenger https://m.me/join/AbYmnvrxtzyLSb60
-* Read our Kanban board conventions and C++/Python conventions (https://github.com/utra-robosoccer/soccer_ws/wiki/Conventions)
 
 ## Software Onboarding
-#### Specialist Members Only
 * Obtain Ubuntu 20.04 by either using a virtual machine or dual booting or purchasing a Ubuntu Computer
   * Virtual Machine Emulator (https://www.virtualbox.org/wiki/Downloads)
   * https://ubuntu.com/download/desktop
-* Read the Beginner section for the ROS tutorials (C++ only) (http://wiki.ros.org/ROS/Tutorials)
-#### General and Specialist Members
-* Create a Mathworks account and download Matlab on the Ubuntu Partition (https://www.mathworks.com/downloads/)
-  * License Number: ‪40877510‬
-  * Activation Key: 18431-01866-71302-95580-68569
-  * Note General Members do not need Matlab on the Ubuntu Partition can use windows
-* Clone our repository by following the readme here (https://github.com/utra-robosoccer/soccer_ws)
+* Read the Beginner section for the ROS tutorials (Python) (http://wiki.ros.org/ROS/Tutorials)
+* Clone our repository using ssh by following the readme here (https://github.com/utra-robosoccer/soccerbot)
 * Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/) and attempt to sign in to soccer@utra.ca (Password: utra2016). I will need to authorize you to sign in again through email.
   * On Teamviewer. Extra > Options > General
     * Select Start Teamviewer with System
