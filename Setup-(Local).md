@@ -54,29 +54,29 @@ sudo apt-get install git git-lfs python3-catkin-tools net-tools vim htop meshlab
 Follow the instructions to install the codebase
 before running the steps below setup ssh key on github (otherwise git clone might fail)
 #### Initialization of the code
-```bash
-# Setting up catkin workspace
-mkdir -p ~/catkin_ws/src
-cd ~/catkin_ws/src
-
-# Cloning github repository
-git clone --recurse-submodules git@github.com:utra-robosoccer/soccerbot.git #  may take a long time (~1 hour)
-cd soccerbot # To get into the local repository and perform git lfs commands
-# Optional command: git checkout branch_name   # TO create a new branch, use git checkout -b initials_branchname
-git lfs pull
-cd ~/catkin_ws
-catkin build
-source devel/setup.bash 
-catkin config --cmake-args -DCMAKE_BUILD_TYPE=Debug # For Debug builds
+Create a catkin workspace, download the meta repo and its submodules:
 ```
-#### Updating submodules and dependencies
+source /opt/ros/noetic/setup.bash && echo 'source /opt/ros/noetic/setup.bash' >> ~/.bashrc
+mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
+catkin init
+cd src
+git clone --recurse-submodules --branch rr_devel git@github.com:utra-robosoccer/soccerbot.git
+```
+To update and sync the submodules to the latest version of branch, run this inside the io_amr folder
+
 ```bash
+git pull
+git checkout <desired_branch>
+git submodule sync
+git submodule update --init --recursive
+git-lfs pull
+git submodule foreach git-lfs pull
+```
 
-# Updating Submodules
-cd ~/catkin_ws/src/soccerbot
-git submodule update --recursive --init
-
+Updating Dependencies and installing
+```bash
 # Updating Dependencies
+catkin config --cmake-args -DCMAKE_BUILD_TYPE=Debug # For Debug builds
 cd ~/catkin_ws/src/soccerbot/
 pip3 install -r requirements.txt --find-links https://download.pytorch.org/whl/cu113/torch_stable.html
 
