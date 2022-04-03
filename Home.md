@@ -10,7 +10,7 @@
 ###### Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
 ![image](https://user-images.githubusercontent.com/2901616/158069699-6197f4bf-6e7b-45c2-9244-af412844f0d4.png)
 ###### Administrative Team
-* Executive Director - Recruiting
+* Executive Director - Jason Wang (Recruiting)
 * VP Webmaster - Recruiting
 * VP External - Recruiting
 * VP Marketing - Recruiting
