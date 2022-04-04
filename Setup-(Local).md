@@ -67,6 +67,28 @@ cd ~/catkin_ws/src/soccerbot/
 rosdep install --from-paths . --ignore-src -r -y 
 ```
 
+Building Webots and Game Controller
+```
+# Building webots
+cd ~/catkin_ws/src/soccerbot/external/webots
+sudo scripts/install/linux_compilation_dependencies.sh
+git clean -xfd
+make clean
+make -jX # Where X is number or cores (etc -j12)
+
+# Building Referee code
+cd ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup/controllers/referee
+pip3 install -r requirements.txt
+sudo apt-get install protobuf-compiler libprotobuf-dev libjpeg9-dev
+cd  ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup
+make
+
+# Building GameController
+apt-get install ant
+cd ~/catkin_ws/src/soccerbot/external/GameController
+ant
+```
+
 ### Building and Running
 
 Creating and configuring your build
