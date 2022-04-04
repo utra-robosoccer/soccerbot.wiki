@@ -1,11 +1,33 @@
-Prerequisites
-- Install python-pip ```sudo apt-get install python-pip python3-pip```
+### Prerequisites
+- Install python-pip
+```
+sudo apt-get install -y python-pip python3-pip
+```
 - Install ROS Noetic (`ros-noetic-desktop-full`) and make sure you do steps 1.5 and 1.6
   http://wiki.ros.org/noetic/Installation/Ubuntu
-- Install catkin-tools
-  https://catkin-tools.readthedocs.io/en/latest/installing.html
-- Install git-lfs (sudo apt-get install git-lfs) or 
-  https://git-lfs.github.com/
+```
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+sudo apt install curl # if you haven't already installed curl
+curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
+sudo apt update
+sudo apt install ros-noetic-desktop-full
+echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential
+sudo rosdep init
+rosdep update
+```
+- Install catkin-tools https://catkin-tools.readthedocs.io/en/latest/installing.html
+```bash
+sudo sh \
+    -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" \
+        > /etc/apt/sources.list.d/ros-latest.list'
+wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install -y python3-catkin-tools
+```
+
+### Installation
 
 Setup your ssh-keys
 ```bash
@@ -45,6 +67,8 @@ rosdep update
 cd ~/catkin_ws/src/soccerbot/
 rosdep install --from-paths . --ignore-src -r -y 
 ```
+
+### Building and Running
 
 Creating and configuring your build
 ```bash
