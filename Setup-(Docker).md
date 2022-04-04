@@ -1,4 +1,5 @@
-#### Make sure you have cloned
+### Set Instructions
+#### Make sure you have cloned the source Code
 https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)
 
 #### Install docker (https://docs.docker.com/engine/install/ubuntu/)
