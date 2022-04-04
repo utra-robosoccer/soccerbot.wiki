@@ -3,8 +3,7 @@
 ```
 sudo apt-get install -y python-pip python3-pip
 ```
-- Install ROS Noetic (`ros-noetic-desktop-full`) and make sure you do steps 1.5 and 1.6
-  http://wiki.ros.org/noetic/Installation/Ubuntu
+- Install ROS Noetic ( http://wiki.ros.org/noetic/Installation/Ubuntu )
 ```
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 sudo apt install curl # if you haven't already installed curl
