@@ -41,10 +41,11 @@ docker-compose up
 # docker-compose -f docker-compose.full.yaml up # To run a full game also comment out the ports in friendly in docker-compose.yaml
 ```
 
-- Note: To run just simulator run docker-compose up simulator
-- Note: You never need to build the images a second time as all the code is mounted
-- Note: To run the full game run docker-compose -f docker-compose.full.yaml up
-- Note: To avoid opening rviz everytime, run the following
+### Notes
+- To run just simulator run docker-compose up simulator
+- You never need to build the images a second time as all the code is mounted
+- To run the full game run docker-compose -f docker-compose.full.yaml up
+- To avoid opening rviz everytime, run the following
 ```bash
 sudo rm /opt/ros/noetic/share/rviz/default.rviz
 sudo ln -s /home/$USER/catkin_ws/src/soccerbot/soccerbot/rviz/soccerbot.rviz /opt/ros/noetic/share/rviz/default.rviz
