@@ -40,3 +40,12 @@ Who do you go ask for question and learn stuff
 * Eric -> Jonathan
 * Jonathan -> Jason
 * Humayra -> Nam
+
+#### Meetings
+Every week the meeting owner/scrum master will change **in alphabetical order**, the responsibilities of the meeting owner/scrum master are.
+
+- Show up to the meeting on time (+= 15 min)
+- Ask the active-members channel in advance who is joining in advance (5 seconds)
+- When all members join, everyone reports their progress (you don't have to make progress) and updates the kanban board (https://github.com/utra-robosoccer/soccerbot/projects/9) (2 minutes)
+- Remind the next meeting owner/scrum master that they are the meeting owner for the next week
+- Ask feedback on the meetings and structure (1 minute)
