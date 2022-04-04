@@ -1,5 +1,7 @@
-### Setup instructions
-###### Install docker (https://docs.docker.com/engine/install/ubuntu/)
+#### Make sure you have cloned
+https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)
+
+#### Install docker (https://docs.docker.com/engine/install/ubuntu/)
 ```bash
 sudo apt-get remove docker docker-engine docker.io containerd runc
 sudo apt-get update sudo apt-get install ca-certificates curl gnupg lsb-release
@@ -9,7 +11,7 @@ sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
 
-###### Install docker-compose (https://docs.docker.com/compose/install/)
+#### Install docker-compose (https://docs.docker.com/compose/install/)
 ```bash
 sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 sudo chmod +x /usr/local/bin/docker-compose
@@ -19,8 +21,7 @@ sudo usermod -aG docker $USER
 # Log in and log back out
 ```
 
-
-###### Install docker-compose NVIDIA tools
+#### Install docker-compose NVIDIA tools
 ```bash
 # Make sure you have nvidia drivers (nvidia-smi), if not https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-fossa-linux
 curl -s -L https://nvidia.github.io/nvidia-container-runtime/gpgkey | sudo apt-key add -
@@ -64,23 +65,4 @@ docker-compose build # Build all docker images
 docker-compose pull # Takes images from dockerhub
 docker-compose push # Push all docker
 docker-compose up # Start the containers specified in this file
-```
-
-### Submitting Docker (See Page 4)
-http://humanoid.robocup.org/wp-content/uploads/v-hsc_server_specification_v1.03.pdf
-```
-Registry - 047817357099.dkr.ecr.us-east-2.amazonaws.com/hl-vs-utra
-User name - utra
-Console login link - https://047817357099.signin.aws.amazon.com/console
-```
-
-```bash
-curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
-unzip awscliv2.zip
-sudo ./aws/install
-
-aws configure
-aws ecr get-login-password --region us-east-2 | docker login --username AWS --password-stdin 047817357099.dkr.ecr.us-east-2.amazonaws.com/hl-vs-utra
-docker tag utrarobosoccer/soccerbot 047817357099.dkr.ecr.us-east-2.amazonaws.com/hl-vs-utra
-docker push 047817357099.dkr.ecr.us-east-2.amazonaws.com/hl-vs-utra
 ```
