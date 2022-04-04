@@ -1,6 +1,6 @@
 ### Pycharm Professional
 - Get the Jetbrains student membership (https://www.jetbrains.com/student/)
-- Use Jetbrains installer (https://www.jetbrains.com/toolbox/app/) and install Pycharm Professional
+- Use Jetbrains installer (https://www.jetbrains.com/toolbox/app/) and install Pycharm Professional (or Pycharm Community if you don't have the license)
 - Change the theme to the white theme
 - Open Pycharm, go to File > Open and open the repository name (soccerbot)
 - Change the Intepreter to python 3.8. Go to Setting > Project Interpreter > Add > System Intepreter and choose /usr/bin/python3.8
