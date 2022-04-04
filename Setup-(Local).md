@@ -26,7 +26,7 @@ sudo apt-get update
 sudo apt-get install -y python3-catkin-tools
 ```
 
-### Installation
+### Setting up source code
 
 Setup your ssh-keys
 ```bash
@@ -53,6 +53,7 @@ git-lfs pull
 git submodule foreach git-lfs pull
 ```
 
+### Installation
 Installing dependencies
 ```bash
 # Pip dependencies
