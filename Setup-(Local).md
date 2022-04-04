@@ -48,7 +48,7 @@ catkin config --cmake-args -DCMAKE_BUILD_TYPE=Debug # For Debug builds
 catkin build
 ```
 
-Running the software (local) for docker see (https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
+Running the software locally (for docker see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
 ```bash
 source ~/catkin_ws/devel/setup.bash # You can add this into your ~/.bashrc so you don't have to do it every time
 roslaunch soccerbot soccerbot_multi.launch
