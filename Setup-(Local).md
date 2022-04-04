@@ -1,3 +1,12 @@
+Prerequisites
+- Install python-pip ```sudo apt-get install python-pip python3-pip```
+- Install ROS Noetic (`ros-noetic-desktop-full`) and make sure you do steps 1.5 and 1.6
+  http://wiki.ros.org/noetic/Installation/Ubuntu
+- Install catkin-tools
+  https://catkin-tools.readthedocs.io/en/latest/installing.html
+- Install git-lfs (sudo apt-get install git-lfs) or 
+  https://git-lfs.github.com/
+
 Setup your ssh-keys
 ```bash
 ssh-keygen # Then keep entering, don't set a password
