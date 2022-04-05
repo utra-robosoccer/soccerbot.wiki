@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/2901616/158068936-21812f0c-6534-44b2-b2f6-67070ccb405e.png)
 
-#### How to Join Us
+## How to Join Us
 UTRA Robosoccer is happy to accept anyone from any discipline and country to join our team. We accept people 24/7
 - Check out the available positions here (https://github.com/utra-robosoccer/soccerbot/wiki)
 - Read the position descriptions below
