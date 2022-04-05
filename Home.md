@@ -9,20 +9,25 @@
 ## Current People
 #### Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
 ![image](https://user-images.githubusercontent.com/2901616/158069699-6197f4bf-6e7b-45c2-9244-af412844f0d4.png)
-###### Administrative Team
+
+##### Joining our team
+We are always accepting people to join our team from any field and any discipline. Please see the recruitment positions here
+https://github.com/utra-robosoccer/soccerbot/wiki/Recruiting-Positions
+
+##### Administrative Team
 * Executive Director - Jason Wang (Recruiting)
 * VP Webmaster - Recruiting
 * VP External - Recruiting
 * VP Marketing - Recruiting
 * Admin Team Members - Shahryar Rajabzadeh (Recruiting)
 
-###### Robot Team
+##### Robot Team
 * Robot Hardware Lead - Humayra (Recruiting)
 * Electrical and Embedded Lead - Jeff
 * Mechanical Lead - Recruiting
 * Robot Team Members - Nam Nguyen, Shahryar Rajabzadeh
 
-###### Software Team
+##### Software Team
 * Robot Software Lead - Jonathan Spraggett, Eric Wang
 * AI Strategy Lead - Alex Alexiev
 * AI Controls Lead - Jason Wang
