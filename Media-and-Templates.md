@@ -1,4 +1,4 @@
-### Marking Locations
+### Marketing Locations
 - BA, SF, EX and other department bulletin boards
 - Facebook pages (ECE 1TX, Engsci 1TX, Mech 1TX)
 - Skule Digest: https://digest.skule.ca/ > Click Make an Accouncement
