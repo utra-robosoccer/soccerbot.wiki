@@ -12,7 +12,7 @@
 
 ##### Joining our team
 We are always accepting people to join our team from any field and any discipline. Please see the recruitment positions here. You can join our team at any time of the year.
-https://github.com/utra-robosoccer/soccerbot/wiki/Recruiting-Positions
+https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 ##### Administrative Team
 * Executive Director - Jason Wang (Recruiting)
