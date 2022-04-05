@@ -11,7 +11,7 @@
 
 
 
-### Onboarding
+### Onboarding Email
 Hello *,
 
 Welcome to UTRA Robosoccer,
