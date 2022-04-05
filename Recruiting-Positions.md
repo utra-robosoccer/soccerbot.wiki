@@ -1,8 +1,10 @@
 ![image](https://user-images.githubusercontent.com/2901616/158068936-21812f0c-6534-44b2-b2f6-67070ccb405e.png)
 
 #### How to Join Us
-UTRA Robosoccer is happy to accept anyone from any discipline and country to join our team. We accept people 24/7, Simply read the position descriptions and fill out the form below to apply.
-https://forms.gle/3HNN2pbgYCJNixCq9
+UTRA Robosoccer is happy to accept anyone from any discipline and country to join our team. We accept people 24/7
+- Check out the available positions here (https://github.com/utra-robosoccer/soccerbot/wiki)
+- Read the position descriptions below
+- Fill out the form here (https://forms.gle/3HNN2pbgYCJNixCq9)
 
 ***
 ## Administrative Team
@@ -84,7 +86,7 @@ https://forms.gle/3HNN2pbgYCJNixCq9
 
 ## Software Team
 
-#### Robot Software Lead (Taken)
+#### Robot Software Lead
 - Can be from any software related discipline
 - Does the overall integration for all the software components,
 - Will be familiar in a wide range of topics (AI, Computer Vision, Control)
