@@ -6,14 +6,19 @@
 * Check out our website http://utrahumanoid.ca/
 
 ## Software Onboarding
-* Obtain Ubuntu 20.04 by either using a virtual machine or dual booting or purchasing a Ubuntu Computer
-  * Virtual Machine Emulator (https://www.virtualbox.org/wiki/Downloads)
-  * https://ubuntu.com/download/desktop
-* Read the Beginner section for the ROS tutorials (Python) (http://wiki.ros.org/ROS/Tutorials)
-* Clone our repository using ssh by following the readme here (https://github.com/utra-robosoccer/soccerbot)
-* Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/) and attempt to sign in to soccer@utra.ca (Password: utra2016). I will need to authorize you to sign in again through email.
-  * On Teamviewer. Extra > Options > General
-    * Select Start Teamviewer with System
-    * Change display name to your name
-    * Assign Account to Soccer
-* Download Discord desktop app so it's easy to share links with the team 
+#### Setting up the software
+- [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
+  - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/) and attempt to sign in to soccer@utra.ca (Password: utra2016). I will need to authorize you to sign in again through email.
+    - On Teamviewer. Extra > Options > General
+      - Select Start Teamviewer with System
+      - Change display name to your name
+      - Assign Account to Soccer
+  - Download Discord desktop app so it's easy to share links with the team 
+- [Setup the source code locally](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local))
+- [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
+- [Set your pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm))
+
+#### Learning
+- [Read the Beginner section for the ROS tutorials (Python)] (http://wiki.ros.org/ROS/Tutorials)
+- Read the basic GIT, Docker, ROS tutorials in the right menubar in this wiki
+
