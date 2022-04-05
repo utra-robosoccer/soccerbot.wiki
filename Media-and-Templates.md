@@ -1,3 +1,16 @@
+### Marking Locations
+- BA, SF, EX and other department bulletin boards
+- Skule Digest: https://digest.skule.ca/ > Click Make an Accouncement
+- Plasma Screen: https://plasma.skule.ca/
+- ECF screens 
+  - Image Size 1920x1200
+  - Background darker so login info is visible
+  - Don’t put important stuff in center
+  - Jpg format (300kb)
+  - Email Vp Comm the image find contact here (https://skule.ca/humans)
+
+
+
 ### Onboarding
 Hello *,
 
