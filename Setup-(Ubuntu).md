@@ -9,6 +9,7 @@ The recommendation is to Dual Boot or have an entire computer dedicated to Ubunt
 
 #### For Dual Boot
 - https://opensource.com/article/18/5/dual-boot-linux  
+- https://ubuntu.com/download/desktop
 
 #### For Virtual Machine
 - VM Emulator https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
