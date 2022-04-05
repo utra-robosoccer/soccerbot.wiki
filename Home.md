@@ -11,7 +11,7 @@
 ![image](https://user-images.githubusercontent.com/2901616/158069699-6197f4bf-6e7b-45c2-9244-af412844f0d4.png)
 
 ##### Joining our team
-We are always accepting people to join our team from any field and any discipline. Please see the recruitment positions here
+We are always accepting people to join our team from any field and any discipline. Please see the recruitment positions here. You can join our team at any time of the year.
 https://github.com/utra-robosoccer/soccerbot/wiki/Recruiting-Positions
 
 ##### Administrative Team
