@@ -1,3 +1,7 @@
+Terminology
+- image: a file representing an OS
+- container: a running instance of an image
+
 Basic docker commands
 ```bash
 docker system prune # Clean everything
