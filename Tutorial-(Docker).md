@@ -1,9 +1,3 @@
-### Tips and tricks
-To avoid opening the same rviz every time run the command
-```bash
-sudo rm /opt/ros/noetic/share/rviz/default.rviz
-sudo ln -s /home/$USER/catkin_ws/src/soccerbot/soccerbot/rviz/soccerbot.rviz /opt/ros/noetic/share/rviz/default.rviz
-```
 Basic docker commands
 ```bash
 docker system prune # Clean everything
