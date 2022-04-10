@@ -40,7 +40,7 @@ Create a catkin workspace, download the meta repo and its submodules:
 mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
 catkin init
 cd src
-git clone --recurse-submodules --branch rr_devel git@github.com:utra-robosoccer/soccerbot.git
+git clone --recurse-submodules git@github.com:utra-robosoccer/soccerbot.git
 ```
 
 To update and sync the submodules to the latest version of branch, run this inside the io_amr folder
