@@ -12,7 +12,7 @@
     /home/$USER/catkin_ws/devel/lib/python3/dist-packages
     /home/$USER/catkin_ws/src/soccerbot/external/webots/lib/controller/python38
     ```
-  - Docker-Compose Intepretor
+  - Use the docker-compose Intepretor
     - Go to Setting > Project Interpreter > Add > Docker Compose
       - choose the docker-compose.yaml file
       - choose service as friendly
