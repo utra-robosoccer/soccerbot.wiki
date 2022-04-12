@@ -3,6 +3,12 @@
 - Use Jetbrains installer (https://www.jetbrains.com/toolbox/app/) and install Pycharm Professional (or Pycharm Community if you don't have the license)
 - Change the theme to the white theme
 - Open Pycharm, go to File > Open and open the repository name (soccerbot)
+
+##### Auto Sync using settings repository
+- Click File > Manage IDE Settings > Settings Repository
+- Set https://github.com/utra-robosoccer/soccerbot_pycharm_settings.git as the Upstream URL and then click Overwrite Local
+
+##### Manual Settings
 - Picking an interpreter
   - Use the System Intepretor
     - Go to Setting > Project Interpreter > Add > System Intepreter and choose /usr/bin/python3.8
