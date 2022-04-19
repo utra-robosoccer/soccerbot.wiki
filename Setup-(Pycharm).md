@@ -42,7 +42,7 @@
 ##### Debugging in the container
   - Edit the file ```/etc/sysctl.d/10-ptrace.conf``` and change the line ```kernel.yama.ptrace_scope = 1``` to ```kernel.yama.ptrace_scope = 0.``` and then run ```sudo service procps restart```
   - Run ```sudo visudo``` and add the line```shahryar ALL=NOPASSWD:/usr/bin/gdb``` (replace shahryar with your name)
-  - Edit the ```~/.local/share/JetBrains/Toolbox/apps/PyCharm-P/ch-0/221.5080.212/plugins/python/helpers/pydev/pydevd_attach_to_process/add_code_to_python_process.py``` line 470 and add the sudo to it so it looks like the following
+  - Edit the ```~/.local/share/JetBrains/Toolbox/apps/PyCharm-P/ch-0/221.5080.212/plugins/python/helpers/pydev/pydevd_attach_to_process/add_code_to_python_process.py``` line 470 and add the sudo to it so it looks like the following (Note: ```221.5080.212``` folder might differ on your computer but follows the same ```number.number.number``` format)
 ```python
     cmd = [
         'sudo',
