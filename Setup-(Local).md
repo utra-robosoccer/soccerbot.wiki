@@ -82,7 +82,7 @@ cd ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup/c
 pip3 install -r requirements.txt
 sudo apt-get install protobuf-compiler libprotobuf-dev libjpeg9-dev
 cd  ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup
-make
+WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots make
 
 # Building GameController
 apt-get install ant
