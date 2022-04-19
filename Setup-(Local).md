@@ -85,7 +85,7 @@ cd  ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup
 WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots make
 
 # Building GameController
-apt-get install ant
+sudo apt-get install ant
 cd ~/catkin_ws/src/soccerbot/external/GameController
 ant
 ```
