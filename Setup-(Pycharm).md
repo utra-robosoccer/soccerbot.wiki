@@ -11,7 +11,7 @@
 
 ##### Python Intepreter
 - Use the System Intepretor
-  - Go to File > Setting > Project:xxxx > Project Interpreter > Add > System Intepreter and choose /usr/bin/python3.8
+  - Go to File > Setting > Project:xxxx > Project Interpreter > (Click on the Gear) > Add > System Intepreter and choose /usr/bin/python3.8
   - Click on the gear > show all > Select python 3.8 > Show paths for the selected interpreter (5th button from the left) > Add the Intepreter Paths (Replace $USER with your computer user)
     ```bash
     /opt/ros/noetic/lib/python3/dist-packages
@@ -19,7 +19,7 @@
     /home/$USER/catkin_ws/src/soccerbot/external/webots/lib/controller/python38
     ```
 - Use the docker-compose Intepretor
-  - Go to File > Setting > Project:xxxx > Project Interpreter > Add > Docker Compose
+  - Go to File > Setting > Project:xxxx > Project Interpreter > (Click on the Gear) > Add > Docker Compose
     - choose the docker-compose.yaml file
     - choose service as friendly
     - choose python interpreter path as ```/usr/bin/python3.8```
