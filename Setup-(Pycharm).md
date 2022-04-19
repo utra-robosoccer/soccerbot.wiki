@@ -1,5 +1,5 @@
 ### Pycharm Professional
-- Get the Jetbrains student membership (https://www.jetbrains.com/student/)
+- Get the Jetbrains student membership (https://www.jetbrains.com/student/) or use the UTRA account https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit
 - Use Jetbrains installer (https://www.jetbrains.com/toolbox/app/) and install Pycharm Professional (or Pycharm Community if you don't have the license)
 - Change the theme to the white theme
 - Open Pycharm, go to File > Open and open the repository name (soccerbot)
