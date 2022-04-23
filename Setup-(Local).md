@@ -43,7 +43,7 @@ cd src
 git clone --recurse-submodules git@github.com:utra-robosoccer/soccerbot.git
 ```
 
-To update and sync the submodules to the latest version of branch, run this inside the io_amr folder
+To update and sync the submodules to the latest version of branch, run this inside the soccerbot folder
 ```bash
 git pull
 git checkout <desired_branch>
