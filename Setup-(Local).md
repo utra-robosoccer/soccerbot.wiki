@@ -1,7 +1,7 @@
 ### Prerequisites
 - Install python-pip
 ```
-sudo apt-get install -y python-pip python3-pip
+sudo apt-get install -y python3-pip
 ```
 - Install ROS Noetic ( http://wiki.ros.org/noetic/Installation/Ubuntu )
 ```
