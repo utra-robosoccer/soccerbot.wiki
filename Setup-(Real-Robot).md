@@ -1,4 +1,4 @@
-Using ROS on two or more devices on the same network
+##### Using ROS on two or more devices on the same network
 
 On the hosting device, make sure bashrc contains the following
 ```bash
