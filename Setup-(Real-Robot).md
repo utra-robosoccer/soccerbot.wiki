@@ -15,3 +15,5 @@ source ~/catkin_ws/devel/setup.bash
 export ROS_IP=X.X.X.X
 export ROS_MASTER_URI=http://$HOSTING_DEVICE_IP:11311
 ```
+Now run roscore on the hosting device, and then run whatever launch files you like on both devices
+
