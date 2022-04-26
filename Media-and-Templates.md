@@ -17,9 +17,12 @@ Hello *,
 
 Welcome to UTRA Robosoccer,
 
-Hopefully, this will be the last email I will send, all of the communication we do is on discord. Please join us on discord. There is no interview process or anything unless multiple people applied for the same leadership position. Please follow our onboarding process here and if you are stuck, send a message in the software support channel.
+Sorry for the late reply, can you join us on discord here and say hi to me (my name is vuwij)
 
+Just do the General Onboarding 5 steps for now,
 https://github.com/utra-robosoccer/soccer_ws/wiki/Onboarding
+
+Don't worry about it, I'll assign you a mentor who you can learn from. Send me a message there and let's schedule a time to chat.
 
 
 See you soon,  
