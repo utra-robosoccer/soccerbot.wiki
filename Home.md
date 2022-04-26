@@ -37,7 +37,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * AI Strategy Lead - Alex Alexiev
 * AI Controls Lead - Jason Wang
 * AI Perception Lead - Recruiting
-* Software Team Members - Nam, Ahmed (Recruiting)
+* Software Team Members - Nam, Ahmed, Peishuo, Hanxiang, Steven (Recruiting)
 
 #### Mentorship Structure (who do you ask for questions)
 Who do you go ask for question and learn stuff
@@ -50,6 +50,12 @@ Who do you go ask for question and learn stuff
 * Eric -> Jonathan
 * Jonathan -> Jason
 * Humayra -> Nam
+* Peishuo -> Jason
+* Hanxiang -> Jason
+* Steven -> Jason
+
+
+
 
 #### Meetings
 Every week the meeting owner/scrum master will change **in alphabetical order**, the responsibilities of the meeting owner/scrum master are.
