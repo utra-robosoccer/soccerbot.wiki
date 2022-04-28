@@ -40,7 +40,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Robot Team Members - Nam Nguyen, Shahryar Rajabzadeh
 
 ##### Software Team
-* Robot Software Lead - Jonathan Spraggett, Eric Wang
+* Robot Software Lead - Jonathan Spraggett, Eric Wang (Recruiting)
 * AI Strategy Lead - Alex Alexiev
 * AI Controls Lead - Jason Wang
 * AI Perception Lead - Recruiting
