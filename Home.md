@@ -50,9 +50,8 @@ Who do you go ask for question and learn stuff
 * Eric -> Jonathan
 * Jonathan -> Jason
 * Humayra -> Nam
-* Peishuo -> Jason
-* Hanxiang -> Jason
-* Steven -> Jason
+* Peishuo -> Jonathan
+* Steven -> Jonathan
 
 
 
