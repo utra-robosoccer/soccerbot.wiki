@@ -35,7 +35,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 ##### Robot Team
 * Robot Hardware Lead - Humayra (Recruiting)
-* Electrical and Embedded Lead - Jeff
+* Electrical and Embedded Lead - Jeff (Recruiting)
 * Mechanical Lead - Recruiting
 * Robot Team Members - Nam Nguyen, Shahryar Rajabzadeh
 
