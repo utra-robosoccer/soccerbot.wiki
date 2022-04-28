@@ -3,6 +3,7 @@
 - Facebook pages (ECE 1TX, Engsci 1TX, Mech 1TX)
 - Skule Digest: https://digest.skule.ca/ > Click Make an Accouncement
 - Plasma Screen: https://plasma.skule.ca/
+- All UofT Screens: marit.mitchell@utoronto.ca
 - ECF screens 
   - Image Size 1920x1200
   - Background darker so login info is visible
