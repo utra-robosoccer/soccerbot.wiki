@@ -50,8 +50,8 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 Who do you go ask for question and learn stuff
 
 **Mentee -> Mentor**
-* Alex Alexiev -> Jason
-* Charles Liu -> Shahryar
+* Alex -> Jason
+* Charles -> Shahryar
 * Nam -> Jason
 * Shahryar -> Jason
 * Eric -> Jonathan
