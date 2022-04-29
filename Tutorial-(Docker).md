@@ -12,9 +12,11 @@ docker rm $(docker ps -aq) # Remove all not running docker containers
 docker stop $(docker ps -aq) # Stop all not running docker containers
 docker system prune --all # Delete all docker images
 docker exec -it <docker image id> bash # SSH into a docker image to see whats going on inside it
+docker tag old_image_name new_image_name
 
 docker-compose build # Build all docker images
 docker-compose pull # Takes images from dockerhub
 docker-compose push # Push all docker
 docker-compose up # Start the containers specified in this file
+
 ```
