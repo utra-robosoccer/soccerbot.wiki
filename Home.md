@@ -62,7 +62,6 @@ Who do you go ask for question and learn stuff
 
 
 
-
 #### Meetings
 Every week the meeting owner/scrum master will change **in alphabetical order**, the responsibilities of the meeting owner/scrum master are.
 
