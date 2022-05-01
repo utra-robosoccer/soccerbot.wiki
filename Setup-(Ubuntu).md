@@ -3,7 +3,7 @@ You will need **Ubuntu 20.04** Either obtain it using a Virtual Machine or Dual 
 
 The recommendation is to Dual Boot or have an entire computer dedicated to Ubuntu **20.04 LTS** because Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them.
 
-- **Make sure its Ubuntu 20.04 LTS and not 18.04.5 LTS** 
+- **Make sure its Ubuntu 20.04 LTS and not 18.04.5 LTS and not 22.04 LTS** 
 - **Make sure the Ubuntu storage size is at least 100GB.**
 
 
@@ -13,7 +13,7 @@ The recommendation is to Dual Boot or have an entire computer dedicated to Ubunt
 
 #### For Virtual Machine
 - VM Emulator https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
-- Ubuntu Desktop https://ubuntu.com/download/desktop
+- Ubuntu Desktop https://releases.ubuntu.com/20.04.4/ Download the Desktop image
 - Make sure when you setup the Virtual Machine, move the .iso into the virtual machine files and also enable more CPU for the virtual machine. 50% of your CPU is good
 - Configuring Virtual Machine Hardware
   - After setting up a virtual machine on VMware, you can head to "Edit virtual machine settings" under the power button for your virtual machine. You can use the settings to dedicate certain resources such as RAM, storage, and video memory but the values will depend on your hardware.
