@@ -2,7 +2,7 @@
 * Join our discord channel here https://discord.gg/UuVE5G7
 * Download the discord app on your phone and sign in to keep updated with the team
 * Like our Facebook page https://www.facebook.com/UTRARobosoccer/
-* Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot
+* Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
 * Check out our website http://utrahumanoid.ca/
 
 ## Software Onboarding
