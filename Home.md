@@ -44,7 +44,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * AI Strategy Lead - Alex Alexiev
 * AI Controls Lead - Jason Wang
 * AI Perception Lead - Recruiting
-* Software Team Members - Nam, Ahmed, Peishuo, Hanxiang, Steven (Recruiting)
+* Software Team Members - Nam, Ahmed, Peishuo, Steven, Adrian (Recruiting)
 
 #### Mentorship Structure (who do you ask for questions)
 Who do you go ask for question and learn stuff
@@ -59,7 +59,7 @@ Who do you go ask for question and learn stuff
 * Humayra -> Nam
 * Peishuo -> Jonathan
 * Steven -> Jonathan
-
+* Adrian -> Alex
 
 
 #### Meetings
