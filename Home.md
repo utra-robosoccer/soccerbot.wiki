@@ -65,12 +65,13 @@ Who do you go ask for question and learn stuff
 #### Meetings
 Every week the meeting owner/scrum master will change **in alphabetical order**, the responsibilities of the meeting owner/scrum master are.
 
+- Announce the meeting at least 1 days before
+- Ask the active-members channel in advance who is joining in advance (5 seconds)
 - Show up to the meeting on time (+= 15 min)
 - There will be 2 meetings per week of 1 hour each (minimum)
 - Reschedule the meeting if the regular timeslot
     - If you are the meeting owner for the week and you cannot make the regular time, you can reschedule it appropriately (between 8-12pm EST)
     - If you cannot show up all week, ask someone else to cover for you
-- Ask the active-members channel in advance who is joining in advance (5 seconds)
 - When all members join, everyone reports their progress (you don't have to make progress) and updates the kanban board (https://github.com/utra-robosoccer/soccerbot/projects/9) (2 minutes)
 - Remind the next meeting owner/scrum master that they are the meeting owner for the next week
 - Ask feedback on the meetings and structure (1 minute)
