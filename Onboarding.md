@@ -21,4 +21,5 @@
 #### Learning
 - [Read the Beginner section for the ROS tutorials (Python)] (http://wiki.ros.org/ROS/Tutorials)
 - Read the basic GIT, Docker, ROS tutorials in the right menubar in this wiki
+- Follow Tutorials 1 & 2 (https://www.youtube.com/watch?v=7rLXC4xvSGw&ab_channel=UTRARobosoccer) (https://www.youtube.com/watch?v=2-Taue1Ue_8&t=970s&ab_channel=UTRARobosoccer)
 
