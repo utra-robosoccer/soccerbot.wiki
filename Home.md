@@ -59,6 +59,7 @@ Who do you go ask for question and learn stuff
 * Jonathan -> Steven
 * Alex -> Justin
 * Alex -> Adrian
+* Alex -> Charles
 * Nam -> Humayra
 
 #### Meetings
