@@ -34,10 +34,10 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Admin Team Members - Shahryar Rajabzadeh (Recruiting)
 
 ##### Robot Team
-* Robot Hardware Lead - Humayra (Recruiting)
+* Robot Hardware Lead - Michelle Xu
 * Electrical and Embedded Lead - Jeff (Recruiting)
 * Mechanical Lead - Recruiting
-* Robot Team Members - Nam Nguyen, Shahryar Rajabzadeh (Recruiting)
+* Robot Team Members - Nam Nguyen, Shahryar Rajabzadeh, Kyla (Recruiting)
 
 ##### Software Team
 * Robot Software Lead - Jonathan Spraggett, Eric Wang (Recruiting)
