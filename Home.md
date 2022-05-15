@@ -61,6 +61,7 @@ Who do you go ask for question and learn stuff
 * Alex -> Adrian
 * Alex -> Charles
 * Nam -> Humayra
+* Shahryar -> Shahzeb
 
 #### Meetings
 Every week the meeting owner/scrum master will change **in alphabetical order**, the responsibilities of the meeting owner/scrum master are.
