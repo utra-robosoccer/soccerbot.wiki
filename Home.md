@@ -67,6 +67,7 @@ Who do you go ask for question and learn stuff
 * Nam -> Ahmed
 * Shahryar -> Shahzeb
 * Michelle Xu -> Kyla
+* Michelle Xu -> Josephxpin
 * Ahmed -> Boya
 
 #### Meetings
