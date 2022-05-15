@@ -49,18 +49,17 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 #### Mentorship Structure (who do you ask for questions)
 Who do you go ask for question and learn stuff
 
-**Mentee -> Mentor**
-* Alex -> Jason
-* Charles -> Shahryar
-* Nam -> Jason
-* Shahryar -> Jason
-* Eric -> Jonathan
-* Jonathan -> Jason
-* Humayra -> Nam
-* Peishuo -> Jonathan
-* Steven -> Jonathan
-* Adrian -> Alex
-
+**Mentor -> Mentee**
+* Jason -> Alex
+* Jason -> Nam
+* Jason -> Shahryar
+* Jason -> Jonathan
+* Jonathan -> Eric
+* Jonathan -> Peishuo
+* Jonathan -> Steven
+* Alex -> Justin
+* Alex -> Adrian
+* Nam -> Humayra
 
 #### Meetings
 Every week the meeting owner/scrum master will change **in alphabetical order**, the responsibilities of the meeting owner/scrum master are.
