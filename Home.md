@@ -61,7 +61,9 @@ Who do you go ask for question and learn stuff
 * Alex -> Adrian
 * Alex -> Charles
 * Nam -> Humayra
+* Nam -> Michelle Xu
 * Shahryar -> Shahzeb
+* Michelle Xu -> Kyla
 
 #### Meetings
 Every week the meeting owner/scrum master will change **in alphabetical order**, the responsibilities of the meeting owner/scrum master are.
