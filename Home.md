@@ -51,8 +51,6 @@ Who do you go ask for question and learn stuff
 
 **Mentor -> Mentee**
 * Jason -> Alex
-* Jason -> Nam
-* Jason -> Shahryar
 * Jason -> Jonathan
 * Jonathan -> Eric
 * Jonathan -> Peishuo
