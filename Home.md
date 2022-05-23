@@ -61,6 +61,7 @@ Who do you go ask for question and learn stuff
 * Alex -> Justin
 * Alex -> Adrian
 * Alex -> Charles
+* Alex -> Boya
 * Nam -> Humayra
 * Nam -> Michelle Xu
 * Nam -> Ahmed
