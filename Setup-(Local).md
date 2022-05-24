@@ -2,6 +2,7 @@
 - Install some dependencies
 ```
 sudo apt-get install -y python3-pip vim git-lfs pipenv
+sudo snap install pre-commit --classic
 ```
 - Install ROS Noetic ( http://wiki.ros.org/noetic/Installation/Ubuntu )
 ```
