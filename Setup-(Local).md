@@ -1,7 +1,7 @@
 ### Prerequisites
 - Install some dependencies
 ```
-sudo apt-get install -y python3-pip vim git-lfs
+sudo apt-get install -y python3-pip vim git-lfs pipenv
 ```
 - Install ROS Noetic ( http://wiki.ros.org/noetic/Installation/Ubuntu )
 ```
