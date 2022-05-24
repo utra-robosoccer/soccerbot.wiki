@@ -1,7 +1,10 @@
 ### Prerequisites
 - Install some dependencies
 ```
-sudo snap install discord spotify chromium # Optional (to save a new computer time")
+# Optional installation (to save setup time)
+sudo snap install discord spotify chromium 
+
+# Code dependencies
 sudo apt-get install -y python3-pip vim git-lfs pipenv htop
 sudo snap install pre-commit --classic
 ```
