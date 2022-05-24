@@ -1,5 +1,5 @@
 ### Prerequisites
-- Install python-pip
+- Install some dependencies
 ```
 sudo apt-get install -y python3-pip vim git-lfs
 ```
