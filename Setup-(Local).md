@@ -13,7 +13,7 @@ sudo snap install pre-commit --classic
   - CUDNN Ref: https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#installlinux
 ```bash
 export OS=ubuntu2004
-export ARCHITECTURE=x86_64 # sbsa for architecture
+export ARCHITECTURE=x86_64 # sbsa for ARM
 wget https://developer.download.nvidia.com/compute/cuda/repos/$OS/$ARCHITECTURE/cuda-$OS.pin
 sudo mv cuda-$OS.pin /etc/apt/preferences.d/cuda-repository-pin-600
 sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/${OS}/$ARCHITECTURE/3bf863cc.pub
