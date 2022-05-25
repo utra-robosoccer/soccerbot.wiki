@@ -1,6 +1,7 @@
 ### Get Ubuntu (a Linux Distribution)
 You will need **Ubuntu 20.04**. You can either either
 - Purchase a dedicated higher performance computer with Nvidia GPU (Recommended)
+  - The Systemctl gazelle laptop is an affordable high performance linux computer (https://system76.com/laptops/gazelle)
 - Dual Boot your PC to Ubuntu and Windows (Possible)
 - Use a Virtual Machine (Not recommended)
 
