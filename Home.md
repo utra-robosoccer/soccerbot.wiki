@@ -53,6 +53,8 @@ Who do you go ask for question and learn stuff
 **Mentor -> Mentee**
 * Jason -> Alex
 * Jason -> Jonathan
+* Jason -> Ambrose
+* Jason -> Amy
 * Jonathan -> Eric
 * Jonathan -> Peishuo
 * Jonathan -> Steven
@@ -65,10 +67,11 @@ Who do you go ask for question and learn stuff
 * Nam -> Humayra
 * Nam -> Michelle Xu
 * Nam -> Ahmed
-* Shahryar -> Shahzeb
 * Michelle Xu -> Kyla
 * Michelle Xu -> Josephxpin
 * Ahmed -> Boya
+* Shahryar -> Aryan
+
 
 #### Meetings
 Every week the meeting owner/scrum master will change **in alphabetical order**, the responsibilities of the meeting owner/scrum master are.
