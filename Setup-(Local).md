@@ -5,7 +5,7 @@
 sudo snap install discord spotify chromium 
 
 # Code dependencies
-sudo apt-get install -y python3-pip vim git-lfs pipenv htop
+sudo apt-get install -y python3-pip vim git-lfs nvidia-cuda-toolkit
 sudo snap install pre-commit --classic
 ```
 - Install ROS Noetic ( http://wiki.ros.org/noetic/Installation/Ubuntu )
