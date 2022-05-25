@@ -1,5 +1,8 @@
 ### Get Ubuntu (a Linux Distribution)
-You will need **Ubuntu 20.04** Either obtain it using a Virtual Machine or Dual Boot your PC to Ubuntu and Windows  
+You will need **Ubuntu 20.04**. You can either either
+- Purchase a dedicated higher performance computer with Nvidia GPU (Recommended)
+- Dual Boot your PC to Ubuntu and Windows (Possible)
+- Use a Virtual Machine (Not recommended)
 
 The recommendation is to Dual Boot or have an entire computer dedicated to Ubuntu **20.04 LTS** because Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them.
 
