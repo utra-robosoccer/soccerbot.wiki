@@ -1,5 +1,5 @@
 ### Prerequisites
-- Install some dependencies
+- Install useful development tools
 ```
 # Optional installation (to save setup time)
 sudo snap install discord spotify chromium 
