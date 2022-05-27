@@ -32,20 +32,17 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * VP Webmaster - Recruiting
 * VP External - Recruiting
 * VP Marketing - Recruiting
-* Admin Team Members - Shahryar Rajabzadeh (Recruiting)
 
 ##### Robot Team
 * Robot Hardware Lead - Michelle Xu
 * Electrical and Embedded Lead - Jeff (Recruiting)
 * Mechanical Lead - Recruiting
-* Robot Team Members - Nam Nguyen, Shahryar Rajabzadeh, Kyla (Recruiting)
 
 ##### Software Team
 * Robot Software Lead - Jonathan Spraggett, Eric Wang (Recruiting)
 * AI Strategy Lead - Alex Alexiev
 * AI Controls Lead - Jason Wang
 * AI Perception Lead - Recruiting
-* Software Team Members - Nam, Ahmed, Peishuo, Steven, Adrian (Recruiting)
 
 #### Mentorship Structure (who do you ask for questions)
 Who do you go ask for question and learn stuff
