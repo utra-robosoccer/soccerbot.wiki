@@ -44,8 +44,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * AI Controls Lead - Jason Wang
 * AI Perception Lead - Recruiting
 
-#### Mentorship Structure (who do you ask for questions)
-Who do you go ask for question and learn stuff
+#### Member Mentorship Structure (who do you ask for questions)
 
 **Mentor -> Mentee**
 * Jason -> Alex
