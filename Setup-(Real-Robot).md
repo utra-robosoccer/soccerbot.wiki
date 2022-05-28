@@ -10,7 +10,7 @@ Now you can right click a file or directory > Deployment > Upload to device
 
 ### Install docker and docker-compose and docker nvidia tools on the device
 - see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker)
-- for docker-compose you need to use ```pip install docker-compose```
+- for docker-compose you need to use ``sudo -H pip install docker-compose```
 
 ### Pull and Run the ARM image
 ```
