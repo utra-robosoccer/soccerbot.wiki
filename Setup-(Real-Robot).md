@@ -1,4 +1,4 @@
-#### Add a Configuration for SSH (Pycharm)
+### Add a Configuration for SSH (Pycharm)
 Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
 - Make sure the root path is /home/soccer or the user in the tx2
 - Under Mappings, make sure
@@ -8,6 +8,7 @@ Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
 
 Now you can right click a file or directory > Deployment > Upload to device
 
+### Install docker and docker-compose and docker nvidia tools on the device (see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
 
 ##### Using ROS on two or more devices on the same network
 
