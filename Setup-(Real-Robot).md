@@ -11,6 +11,13 @@ Now you can right click a file or directory > Deployment > Upload to device
 ### Install docker and docker-compose and docker nvidia tools on the device
 - see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker)
 
+### Pull and Run the ARM image
+```
+docker-compose pull docker-compose.robot.yaml
+docker-compose up docker-compose.robot.yaml
+```
+
+
 ##### Using ROS on two or more devices on the same network
 
 On the hosting device, make sure bashrc contains the following
