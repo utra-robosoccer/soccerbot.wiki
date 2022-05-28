@@ -1,3 +1,12 @@
+#### Add a Configuration for SSH (Pycharm)
+Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
+- Make sure the root path is /home/soccer or the user in the tx2
+- Under Mappings, make sure
+  - local path is /home/<user name>/catkin_ws/src/soccerbot
+  - Deployment path /catkin_ws/src/soccerbot
+  - Leave web path blank
+
+
 ##### Using ROS on two or more devices on the same network
 
 On the hosting device, make sure bashrc contains the following
