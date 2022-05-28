@@ -14,6 +14,9 @@
       - Change display name to your name
       - Assign Account to Soccer
   - Download Discord desktop app so it's easy to share links with the team 
+  - Recommend mobile apps to install
+    - Discord mobile app (so we can reach you)
+    - Github mobile app (so that you can see PRs and respond to github review requests)
 - [Setup the source code locally](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local))
 - [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
 - [Set your pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm))
