@@ -21,7 +21,7 @@ echo "export DOCKER_BUILDKIT=1" >> ~/.bashrc
 # Log in and log back out
 ```
 
-#### Install docker-compose NVIDIA tools
+#### Install docker NVIDIA tools
 ```bash
 # Make sure you have nvidia drivers (nvidia-smi), if not https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-fossa-linux
 curl -s -L https://nvidia.github.io/nvidia-container-runtime/gpgkey | sudo apt-key add -
