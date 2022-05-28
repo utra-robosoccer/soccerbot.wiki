@@ -5,6 +5,7 @@ Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
   - local path is /home/user name/catkin_ws/src/soccerbot
   - Deployment path /catkin_ws/src/soccerbot
   - Leave web path blank
+Now you can right click a file or directory > Deployment > Upload to device
 
 
 ##### Using ROS on two or more devices on the same network
