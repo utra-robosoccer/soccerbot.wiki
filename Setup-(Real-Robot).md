@@ -8,7 +8,8 @@ Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
 
 Now you can right click a file or directory > Deployment > Upload to device
 
-### Install docker and docker-compose and docker nvidia tools on the device (see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
+### Install docker and docker-compose and docker nvidia tools on the device
+- see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker)
 
 ##### Using ROS on two or more devices on the same network
 
