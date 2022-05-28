@@ -51,6 +51,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Jason -> Jonathan
 * Jason -> Ambrose
 * Jason -> Amy
+* Jason -> Boya
 * Jonathan -> Eric
 * Jonathan -> Peishuo
 * Jonathan -> Steven
@@ -65,7 +66,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Nam -> Ahmed
 * Michelle Xu -> Kyla
 * Michelle Xu -> Josephxpin
-* Ahmed -> Boya
 * Shahryar -> Aryan
 
 
