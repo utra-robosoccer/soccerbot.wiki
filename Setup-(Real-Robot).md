@@ -1,4 +1,4 @@
-### Add a Configuration for SSH (Pycharm)
+### Add a Configuration for SFTP (Pycharm)
 Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
 - Make sure the root path is /home/soccer or the user in the tx2
 - Under Mappings, make sure
