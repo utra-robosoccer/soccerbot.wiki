@@ -1,5 +1,6 @@
 ### Flashing the device
 - Download JetPack 4.6.1 Board Support Package https://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/
+- Follow https://connecttech.com/resource-center/kdb373/ then https://connecttech.com/resource-center/kdb374/
 
 ### Add a Configuration for SFTP (Pycharm)
 Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
