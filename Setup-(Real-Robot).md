@@ -23,8 +23,8 @@ Now you can right click a file or directory > Deployment > Upload to device
 
 ### Pull and Run the ARM image
 ```
-docker-compose pull docker-compose.robot.yaml
-docker-compose up docker-compose.robot.yaml
+docker-compose -f docker-compose.robot.yaml pull
+docker-compose -f docker-compose.robot.yaml up
 ```
 
 
