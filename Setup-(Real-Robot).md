@@ -2,6 +2,8 @@
 - Download JetPack 4.6.1 Board Support Package https://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/
 - Follow https://connecttech.com/resource-center/kdb373/ then https://connecttech.com/resource-center/kdb374/
 - Here is the manual https://connecttech.com/ftp/pdf/CTIM-ASG003_Manual.pdf  It is useful for putting the system into force recovery mode
+- If the docker image is too large for the device storage. Try moving docker to the sd card. https://forums.docker.com/t/how-do-i-change-the-docker-image-installation-directory/1169  
+
 
 ### Add a Configuration for SFTP (Pycharm)
 Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
