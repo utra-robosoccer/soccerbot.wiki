@@ -12,6 +12,7 @@
 #### Setting up the software
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
   - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/) and attempt to sign in to soccer@utra.ca (Password: utra2016). I will need to authorize you to sign in again through email.
+```wget https://download.teamviewer.com/download/linux/teamviewer_amd64.deb && sudo dpkg -i teamviewer_15.30.3_amd64.deb```
     - On Teamviewer. Extra > Options > General
       - Select Start Teamviewer with System
       - Change display name to your name
