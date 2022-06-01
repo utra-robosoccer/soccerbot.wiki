@@ -6,6 +6,9 @@
 * Check out our website http://utrahumanoid.ca/
 
 ## Software Onboarding
+#### Accounts
+- You need a github account, if not create one, and ask your mentor to add you to the utra organization (https://github.com/orgs/utra-robosoccer/teams/utra)
+- You need a docker account, create one and login on your computer
 #### Setting up the software
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
   - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/) and attempt to sign in to soccer@utra.ca (Password: utra2016). I will need to authorize you to sign in again through email.
