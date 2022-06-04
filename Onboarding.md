@@ -3,7 +3,10 @@
   * Main UTRA Robosoccer discord https://discord.gg/UuVE5G7
   * Webots discord (for webots questions) https://discord.gg/Vf8JrBYcN9
   * Robocup discord https://discord.gg/ymGbhwXWEw
-* Download the discord app on your phone and sign in to keep updated with the team
+  * Change your nickname to your actual name
+  * Send a friend request to the executive director (see https://github.com/utra-robosoccer/soccerbot/wiki) and he will match you with a team
+
+* Download the discord app on your phone and computer and sign in to keep updated with the team
 * Like our Facebook page https://www.facebook.com/UTRARobosoccer/
 * Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
 * Check out our website http://utrahumanoid.ca/
