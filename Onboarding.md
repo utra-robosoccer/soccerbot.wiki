@@ -4,7 +4,7 @@
   * Webots discord (for webots questions) https://discord.gg/Vf8JrBYcN9
   * Robocup discord https://discord.gg/ymGbhwXWEw
   * Change your nickname to your actual name
-  * Send a friend request to the executive director (see https://github.com/utra-robosoccer/soccerbot/wiki) and he will match you with a team
+  * Send a friend request to the executive director (see https://github.com/utra-robosoccer/soccerbot/wiki) and he will match you with a mentor
 
 * Download the discord app on your phone and computer and sign in to keep updated with the team
 * Like our Facebook page https://www.facebook.com/UTRARobosoccer/
