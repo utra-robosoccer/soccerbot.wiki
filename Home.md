@@ -9,7 +9,7 @@
 ### Robot Model
 ##### Bez 2.0
 - Link to CAD Model # TODO
-- List of Materials and Parts and Cost of entire robot # TODO
+- List of Materials and Parts and Cost of entire robot (https://docs.google.com/spreadsheets/d/1WPdMAdrXF7Jfli5YekyqmD4NJGzw4dylVnNKKrHWTxw/edit#gid=0)
 - Mechanical Design Spec https://docs.google.com/document/d/12NObuCet2QOMFk199p7RQQ_puPuqh6UeXVkCfcik1J8/edit
 
 ### Core Values
