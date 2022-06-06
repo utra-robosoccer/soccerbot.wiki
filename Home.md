@@ -28,7 +28,7 @@ We are always accepting people to join our team from any field and any disciplin
 https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 ##### Administrative Team
-* Executive Director - Aryan Lahiri
+* Executive Director - Amy Lou
 * VP Webmaster - Recruiting
 * VP External - Recruiting
 * VP Marketing - Recruiting
