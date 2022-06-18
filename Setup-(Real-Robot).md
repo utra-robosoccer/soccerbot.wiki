@@ -1,3 +1,8 @@
+### Device Minimum Requirements
+- 32 GB SD Card
+- 4 Core Processor
+- NVidia Graphics Card
+
 ### Flashing the device
 - Download JetPack 4.6.1 Board Support Package https://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/
 - Follow https://connecttech.com/resource-center/kdb373/ then https://connecttech.com/resource-center/kdb374/
