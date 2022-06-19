@@ -23,6 +23,34 @@ Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
 
 Now you can right click a file or directory > Deployment > Upload to device
 
+### Setting up source code on the robot
+
+Setup your ssh-keys
+```bash
+ssh-keygen # Then keep entering, don't set a password
+cd ~/.ssh &&  cat id_rsa.pub # Get contents of public key
+# on github > Settings > SSH and GPG Keys > New SSH Key, paste the key
+```
+
+Create a catkin workspace, download the meta repo without recursing to its submodules:
+```
+mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
+catkin init
+cd src
+git clone git@github.com:utra-robosoccer/soccerbot.git
+git submodule pull amcl
+git-lfs pull
+
+```
+
+Getting dockerignored files
+- You need to retrieve the following files and place them on disk https://github.com/utra-robosoccer/soccerbot/blob/master/.dockerignore#L5-L6, Either use the pycharm deployment method or
+```
+curl https://raw.githubusercontent.com/utra-robosoccer/webots/2258dc7609eed41174ac48c9d2f194f3ba4a3226/projects/samples/contests/robocup/controllers/player/messages.proto --create-dirs --output ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup/controllers/player/messages.proto
+curl https://raw.githubusercontent.com/RoboCup-Humanoid-TC/GameController/56c21be785fdfe8bcd9cb32be71dccd414fc87d3/protocols/python/gamestate.py --create-dirs --output ~/catkin_ws/src/soccerbot/external/GameController/protocols/python/gamestate.py
+```
+
+
 ### Install docker and docker-compose and docker nvidia tools on the device
 #### Install docker (https://docs.docker.com/engine/install/ubuntu/)
 ```bash
