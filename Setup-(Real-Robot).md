@@ -33,7 +33,7 @@ cd ~/.ssh &&  cat id_rsa.pub # Get contents of public key
 ```
 
 Create a catkin workspace, download the meta repo without recursing to its submodules:
-```
+```bash
 mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
 catkin init
 cd src
@@ -43,7 +43,7 @@ git-lfs pull
 
 ```
 Getting dockerignored files
-```
+```bash
 # You need to retrieve the following files and place them on disk https://github.com/utra-robosoccer/soccerbot/blob/master/.dockerignore#L5-L6, Either use the pycharm deployment method
 
 curl https://raw.githubusercontent.com/utra-robosoccer/webots/2258dc7609eed41174ac48c9d2f194f3ba4a3226/projects/samples/contests/robocup/controllers/player/messages.proto --create-dirs --output ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup/controllers/player/messages.proto
@@ -62,7 +62,7 @@ sudo -H pip install docker-compose
 ```
 
 ### Pull and Run the ARM image
-```
+```bash
 docker-compose -f docker-compose.robot.yaml pull
 docker-compose -f docker-compose.robot.yaml up
 ```
