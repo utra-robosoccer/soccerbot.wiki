@@ -42,10 +42,10 @@ git submodule pull amcl
 git-lfs pull
 
 ```
-
 Getting dockerignored files
-- You need to retrieve the following files and place them on disk https://github.com/utra-robosoccer/soccerbot/blob/master/.dockerignore#L5-L6, Either use the pycharm deployment method or
 ```
+# You need to retrieve the following files and place them on disk https://github.com/utra-robosoccer/soccerbot/blob/master/.dockerignore#L5-L6, Either use the pycharm deployment method
+
 curl https://raw.githubusercontent.com/utra-robosoccer/webots/2258dc7609eed41174ac48c9d2f194f3ba4a3226/projects/samples/contests/robocup/controllers/player/messages.proto --create-dirs --output ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup/controllers/player/messages.proto
 curl https://raw.githubusercontent.com/RoboCup-Humanoid-TC/GameController/56c21be785fdfe8bcd9cb32be71dccd414fc87d3/protocols/python/gamestate.py --create-dirs --output ~/catkin_ws/src/soccerbot/external/GameController/protocols/python/gamestate.py
 ```
