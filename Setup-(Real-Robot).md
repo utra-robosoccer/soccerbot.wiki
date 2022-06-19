@@ -38,7 +38,7 @@ mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
 catkin init
 cd src
 git clone git@github.com:utra-robosoccer/soccerbot.git
-git submodule pull amcl
+git submodule update external/navigation
 git-lfs pull
 
 ```
