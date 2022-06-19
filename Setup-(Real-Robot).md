@@ -66,5 +66,7 @@ sudo -H pip install docker-compose
 docker-compose -f docker-compose.robot.yaml pull
 docker-compose -f docker-compose.robot.yaml up
 ```
+- The source code is mounted in the docker image, if you need to make some changes, you just simply edit the files and then do ```docker-compose -f docker-compose.robot.yaml down``` and ```docker-compose -f docker-compose.robot.yaml up```
+- The only times you need to rebuild the image are when you introduce new dependencies or modify C code, for this do ```docker-compose -f docker-compose.robot.yaml build``` for a rebuild
 
 
