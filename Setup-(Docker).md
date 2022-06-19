@@ -1,4 +1,4 @@
-### Set Instructions
+### Setup Instructions
 #### Make sure you have cloned the source Code
 https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)
 
