@@ -28,7 +28,7 @@ curl -s -L https://nvidia.github.io/nvidia-container-runtime/gpgkey | sudo apt-k
 distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
 curl -s -L https://nvidia.github.io/nvidia-container-runtime/$distribution/nvidia-container-runtime.list | sudo tee /etc/apt/sources.list.d/nvidia-container-runtime.list
 sudo apt-get update
-sudo apt-get install -y nvidia-container-runtime nvidia-container-toolkit mesa-utils
+sudo apt-get install -y nvidia-container-runtime nvidia-container-toolkit=1.9.0-1 mesa-utils
 sudo systemctl restart docker
 echo "xhost +local:docker" >> ~/.bashrc && source ~/.bashrc
 ```
