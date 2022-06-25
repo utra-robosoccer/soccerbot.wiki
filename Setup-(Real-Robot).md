@@ -74,17 +74,17 @@ docker-compose -f docker-compose.robot.yaml up
 ##### Testing Walking Trajectories
 Make sure your computer and the robot are connected to the same network, then use your personal computer as the ROS_MASTER_URI. You can find the IP address using ```ifconfig```
 
-On your personal computer (or a dedicated server computer)
+- On your personal computer (or a dedicated server computer)
 ```bash
 export ROS_MASTER_URI=http://<your computer ip>:11311
 export ROS_IP=<your computer ip>
 ```
-On your person computer edit ```/etc/hosts``` and add ```<robot1_hostname> <robot1_ipaddress>``` as an a line
-
-On the robot
+- On your person computer edit ```/etc/hosts``` and add ```<robot1_ipaddress> <robot1_hostname>``` as an a line
+- On the robot
 ```bash
 export ROS_MASTER_URI=http://<your computer ip>:11311
 ```
+- Verify creating a publisher and subscriber on robot and your computer using ```rostopic pub```, ```rostopic echo``` and verify that the nodes can connect to each other using ```rosnode info <subscriber/publisher> node
 
 On the robot, start the soccer_hardware/bez1_hardware component
 ```bash
