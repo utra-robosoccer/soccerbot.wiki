@@ -69,4 +69,22 @@ docker-compose -f docker-compose.robot.yaml up
 - The source code is mounted in the docker image, if you need to make some changes, you just simply edit the files and then do ```docker-compose -f docker-compose.robot.yaml down``` and ```docker-compose -f docker-compose.robot.yaml up```
 - The only times you need to rebuild the image are when you introduce new dependencies or modify C code, for this do ```docker-compose -f docker-compose.robot.yaml build``` for a rebuild
 
+### Testing Walking Trajectories
+Make sure your computer and the robot are connected to the same network, then use your personal computer as the ROS_MASTER_URI. You can find the IP address using ```ifconfig```
 
+On your personal computer (or a dedicated server computer)
+```bash
+export ROS_MASTER_URI=http://<your computer ip>:11311
+export ROS_IP=<your computer ip>
+```
+On the robot
+```bash
+export ROS_MASTER_URI=http://<your computer ip>:11311
+export ROS_IP=<robot ip>
+```
+
+On the robot, start the soccer_hardware/bez1_hardware component
+```bash
+roslaunch soccer_hardware soccer_hardware.launch # Fix this
+```
+On your computer, go into walking_tests.py, and then execute a test by clicking the play button
