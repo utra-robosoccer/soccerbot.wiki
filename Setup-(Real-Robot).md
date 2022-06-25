@@ -92,7 +92,7 @@ On your computer, go into walking_tests.py, and then execute a test by clicking 
 
 ##### Robot tuning process
 - The robot needs to land in the ready position without a problem
-- Set the simulation speed to be very slow so you can actually see the walking more carefully (For the real robot, have someone hold a slow-motion camera to see the effects of the parameters.
+- Set the simulation speed to be very slow so you can actually see the walking more carefully (For the real robot, have someone hold a slow-motion camera to see the effects of the parameters)
 - Set body_step_size to an arbitrarily small number (but not 0 because it will crash) so that it will walk in place.
   - Tune foot separation, step speed, step height so that after a meter of walking, the robot will land on each foot nicely and will be synchronized.
 - Increase body_step_size little by little so that it will start to inch forward
