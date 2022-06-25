@@ -89,3 +89,12 @@ export ROS_MASTER_URI=http://<your computer ip>:11311
 - On Pycharm, run test_walking.py, and in Debug/Run Configurations, add the environmental variable ```ROS_MASTER_URI=http://<your computer ip>:11311``` and ```export ROS_IP=<your computer ip>```
 
 On your computer, go into walking_tests.py, and then execute a test by clicking the play button
+
+##### Robot tuning process
+- First, the robot needs to land in the ready position without an problem
+- Set the simulation speed to be very slow so you can actually see the walking more carefully
+- Set body_step_size to an arbitrarily small number (but not 0 because it will crash) so that it will walk in place.
+  - Tune foot separation, step speed, step height so that after a meter of walking, the robot will land on each foot nicely and will be synchronized.
+- Increase body_step_size little by little so that it will start to inch forward
+  - Tune torso x position so that the torso is centered during the entire walk
+  - Adjust PID feedback for the arm so that it rebalances itself if leaning too forward and backwards.
