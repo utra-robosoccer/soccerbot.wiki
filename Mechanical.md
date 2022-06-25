@@ -12,3 +12,4 @@
 5. Is the IMU at the center of the robot or close to the center of the robot
 6. Can the battery be replaced easily and efficiently
 7. If a cable breaks within the torso how easy is it to debug it, do we have to take apart the entire robot just to debug a single cable
+8. Where are the antennas going to be
