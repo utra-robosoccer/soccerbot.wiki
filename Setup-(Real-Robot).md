@@ -1,19 +1,20 @@
-### Device Minimum Requirements
+### Robot Setup
+##### Device Minimum Requirements
 - 32 GB SD Card
 - 4 Core Processor
 - NVidia Graphics Card
 
-### Flashing the device
+##### Flashing the device
 - Download JetPack 4.6.1 Board Support Package https://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/
 - Follow https://connecttech.com/resource-center/kdb373/ then https://connecttech.com/resource-center/kdb374/
 - Here is the manual https://connecttech.com/ftp/pdf/CTIM-ASG003_Manual.pdf  It is useful for putting the system into force recovery mode
 - If the docker image is too large for the device storage. Try moving docker to the sd card. https://forums.docker.com/t/how-do-i-change-the-docker-image-installation-directory/1169  
 
-### Remove unnecessary packages
+##### Remove unnecessary packages
 ```sudo apt-get -y purge chromium-browser thunderbird libreoffice* cuda-samples-10-2```
 
 
-### Add a Configuration for SFTP (Pycharm)
+##### Add a Configuration for SFTP (Pycharm)
 Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
 - Make sure the root path is /home/soccer or the user in the tx2
 - Under Mappings, make sure
@@ -23,7 +24,7 @@ Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
 
 Now you can right click a file or directory > Deployment > Upload to device
 
-### Setting up source code on the robot
+##### Setting up source code on the robot
 
 Setup your ssh-keys
 ```bash
@@ -51,17 +52,17 @@ curl https://raw.githubusercontent.com/RoboCup-Humanoid-TC/GameController/56c21b
 ```
 
 
-### Install docker and docker-compose and docker nvidia tools on the device
-#### Install docker (https://docs.docker.com/engine/install/ubuntu/)
+##### Install docker and docker-compose and docker nvidia tools on the device
+###### Install docker (https://docs.docker.com/engine/install/ubuntu/)
 ```bash
 curl -sSL https://get.docker.com/ | sh
 ```
-#### Install docker-compose using pip install method (https://docs.docker.com/compose/install/)
+###### Install docker-compose using pip install method (https://docs.docker.com/compose/install/)
 ```bash
 sudo -H pip install docker-compose
 ```
 
-### Pull and Run the ARM image
+##### Pull and Run the ARM image
 ```bash
 docker-compose -f docker-compose.robot.yaml pull
 docker-compose -f docker-compose.robot.yaml up
@@ -69,7 +70,8 @@ docker-compose -f docker-compose.robot.yaml up
 - The source code is mounted in the docker image, if you need to make some changes, you just simply edit the files and then do ```docker-compose -f docker-compose.robot.yaml down``` and ```docker-compose -f docker-compose.robot.yaml up```
 - The only times you need to rebuild the image are when you introduce new dependencies or modify C code, for this do ```docker-compose -f docker-compose.robot.yaml build``` for a rebuild
 
-### Testing Walking Trajectories
+### Testing
+##### Testing Walking Trajectories
 Make sure your computer and the robot are connected to the same network, then use your personal computer as the ROS_MASTER_URI. You can find the IP address using ```ifconfig```
 
 On your personal computer (or a dedicated server computer)
