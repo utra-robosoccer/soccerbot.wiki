@@ -80,15 +80,12 @@ export ROS_MASTER_URI=http://<your computer ip>:11311
 export ROS_IP=<your computer ip>
 ```
 - On your person computer edit ```/etc/hosts``` and add ```<robot1_ipaddress> <robot1_hostname>``` as an a line
-- On the robot
+- On the robot add this to the bashrc
 ```bash
 export ROS_MASTER_URI=http://<your computer ip>:11311
 ```
 - Verify creating a publisher and subscriber on robot and your computer using ```rostopic pub```, ```rostopic echo``` and verify that the nodes can connect to each other using ```rosnode info <subscriber/publisher> node
-- Add this line to the TX2 ~/.bashrc
+- On the robot, set the environmental variable is docker-compose.robot.yaml TEST_WALKING to true
+- On Pycharm, run test_walking.py, and in Debug/Run Configurations, add the environmental variable ```ROS_MASTER_URI=http://<your computer ip>:11311``` and ```export ROS_IP=<your computer ip>```
 
-On the robot, start the soccer_hardware/bez1_hardware component
-```bash
-roslaunch soccer_hardware soccer_hardware.launch # Fix this
-```
 On your computer, go into walking_tests.py, and then execute a test by clicking the play button
