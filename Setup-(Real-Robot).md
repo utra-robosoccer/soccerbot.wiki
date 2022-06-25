@@ -79,10 +79,11 @@ On your personal computer (or a dedicated server computer)
 export ROS_MASTER_URI=http://<your computer ip>:11311
 export ROS_IP=<your computer ip>
 ```
+On your person computer edit ```/etc/hosts``` and add ```<robot1_hostname> <robot1_ipaddress>``` as an a line
+
 On the robot
 ```bash
 export ROS_MASTER_URI=http://<your computer ip>:11311
-export ROS_IP=<robot ip>
 ```
 
 On the robot, start the soccer_hardware/bez1_hardware component
