@@ -6,12 +6,6 @@
 - [Meeting Minutes](https://drive.google.com/drive/u/0/folders/0B11VBYB0FpPhSzRtMWpxU2k1aVU)
 - [Passwords and Access](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
 
-### Robot Model
-##### Bez 2.0
-- Link to CAD Model # TODO
-- List of Materials and Parts and Cost of entire robot (https://docs.google.com/spreadsheets/d/1WPdMAdrXF7Jfli5YekyqmD4NJGzw4dylVnNKKrHWTxw/edit#gid=0)
-- Mechanical Design Spec https://docs.google.com/document/d/12NObuCet2QOMFk199p7RQQ_puPuqh6UeXVkCfcik1J8/edit
-
 ### Core Values
 - Simplicity
 - Stability
