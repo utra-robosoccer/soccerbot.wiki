@@ -85,7 +85,7 @@ export ROS_IP=<your computer ip>
 export ROS_MASTER_URI=http://<your computer ip>:11311
 ```
 - Verify creating a publisher and subscriber on robot and your computer using ```rostopic pub```, ```rostopic echo``` and verify that the nodes can connect to each other using ```rosnode info <subscriber/publisher> node
-
+- Add this line to the TX2 ~/.bashrc
 On the robot, start the soccer_hardware/bez1_hardware component
 ```bash
 roslaunch soccer_hardware soccer_hardware.launch # Fix this
