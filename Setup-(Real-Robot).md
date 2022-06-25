@@ -90,9 +90,11 @@ export ROS_MASTER_URI=http://<your computer ip>:11311
 
 On your computer, go into walking_tests.py, and then execute a test by clicking the play button
 
-##### Robot tuning process
-- The robot needs to land in the ready position without a problem
+##### Robot Walking process
 - Set the simulation speed to be very slow so you can actually see the walking more carefully (For the real robot, have someone hold a slow-motion camera to see the effects of the parameters)
+- The robot needs to land in the ready position without a problem
+  - Set the initial torso_height (How high the torso will be while spawning)
+  - Set the hip_height (How high the torso is while walking)
 - Set body_step_size to an arbitrarily small number (but not 0 because it will crash) so that it will walk in place.
   - Tune foot separation, step speed, step height so that after a long period of time of walking, the robot will land on each foot nicely and will be synchronized.
 - Increase body_step_size little by little so that it will start to inch forward
