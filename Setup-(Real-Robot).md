@@ -113,4 +113,4 @@ On your computer, go into walking_tests.py, and then execute a test by clicking 
 >   - Note: In the late-June 2022 incarnation of the robot there is no servo 4, it is expected that its packet is missing.
 > 9. On the robot, `setserial /dev/ttyUSB* low_latency`
 > 10. On the robot, in `~/catkin_ws/src/soccerbot` run `docker-compose -f docker-compose.robot.yaml up`
-> 11. Run the walking test on the main PC with the robot suspended above the ground (using https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Real-Robot) ), expect leg motors to move
+> 11. Run the walking test on the main PC with the robot suspended above the ground, expect leg motors to move
