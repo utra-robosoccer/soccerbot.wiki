@@ -109,7 +109,7 @@ On your computer, go into walking_tests.py, and then execute a test by clicking 
 > 5. Run walking test, on the robot check for `rostopic echo /robot1/joint_command` messages
 > 6. While running walking test, on either master or robot listen for `/imu_raw`, see if the robot IMU is being published.
 > 7. Connect 12V power supply (one that looks like this https://i.ebayimg.com/00/s/NTAwWDUwMA==/z/BYUAAOxygPtSsRa3/$_3.JPG?set_id=2 and is rated to 12V or the PC PSU if that jack is not being used for Bez1) to DC barrel jack connected to servo wires (and connected directly to XH-60 battery connector), **NOT the Jetson barrel jack**.
-> 8. On the robot, test leg servo responses using `python ~/dev/ncs/tester.py /dev/ttyUSB*`: expect packets to come back looking like `[False, [[False, 0, b'\x00\x00\x00\xcf'], ...]`, check that there are 12 of them (there is no servo 4, it is expected that its packet is missing).
+> 8. On the robot, test leg servo responses using `python ~/dev/ncs/tester.py /dev/ttyUSB*`: expect packets to come back looking like `[False, [(False, 0, b'\x00\x00\x00\xcf'), (False, 1, b'\x01\x00\x00\xa4'), ...]]`, check that there are 12 responses per packet (there is no servo 4, it is expected that its packet is missing).
 > 9. On the robot, `setserial /dev/ttyUSB* low_latency``
 > 10. On the robot, in `~/catkin_ws/src/soccerbot` run `docker-compose -f docker-compose.robot.yaml up`****
 > 11. Run the walking test on the main PC with the robot suspended above the ground (using https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Real-Robot) ), expect leg motors to move
