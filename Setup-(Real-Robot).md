@@ -10,6 +10,9 @@
 - Here is the manual https://connecttech.com/ftp/pdf/CTIM-ASG003_Manual.pdf  It is useful for putting the system into force recovery mode
 - If the docker image is too large for the device storage. Try moving docker to the sd card. https://forums.docker.com/t/how-do-i-change-the-docker-image-installation-directory/1169  
 
+##### Fix Internet
+- ```sudo rm -rf /etc/NetworkManager/system-connections/```
+
 ##### Remove unnecessary packages
 ```sudo apt-get -y purge chromium-browser thunderbird libreoffice* cuda-samples-10-2```
 
