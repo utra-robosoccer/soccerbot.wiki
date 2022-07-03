@@ -14,7 +14,12 @@
 - ```sudo rm -rf /etc/NetworkManager/system-connections/```
 
 ##### Remove unnecessary packages
-```sudo apt-get -y purge chromium-browser thunderbird libreoffice* cuda-samples-10-2```
+```bash
+sudo apt-get -y purge chromium-browser thunderbird libreoffice* cuda-samples-10-2
+
+# See disk size remaining
+df -h
+```
 
 ##### Install necessary packages
 ```
