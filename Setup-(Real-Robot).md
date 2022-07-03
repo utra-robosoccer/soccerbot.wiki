@@ -84,9 +84,68 @@ echo "export DOCKER_BUILDKIT=1" >> ~/.bashrc
 # Log in and log back out
 ```
 
+
 ###### Install docker-compose using pip install method (https://docs.docker.com/compose/install/)
 ```bash
 sudo python3 -m pip install docker-compose
+```
+
+##### Run docker on sd card (https://help.firewalla.com/hc/en-us/community/posts/4491452568851-Moving-docker-to-SD-card-on-Firewalla-Purple)
+- Find sd card device name ```cd /dev``` then ```ls```
+- Run the following commands
+```bash
+# Preparing sd card
+sudo parted -s /dev/mmcblk1 mklabel gpt
+sudo parted -s /dev/mmcblk1 mkpart primary ext4 2 100%
+sudo parted -s /dev/mmcblk1 align-check optimal 1
+sudo mkfs.ext4 /dev/mmcblk1p1
+
+# Mounting sd card
+sudo mount /dev/mmcblk1p1 /mnt -o defaults
+sudo mkdir /mnt/docker
+
+# Stopping docker
+sudo systemctl stop docker
+sudo rsync -aP /var/lib/docker/ /mnt/docker
+
+# create script folder
+mkdir ~/stuff
+```
+
+- Create the script by pasting the below in the .sh
+- vim ~/stuff/sdcard_docker.sh
+```bash
+#!/bin/bash
+
+sudo mount /dev/mmcblk2p1 /mnt -o defaults
+sudo bash -c 'cat << UPDATECONFIG > /etc/docker/daemon.json
+{
+"data-root": "/mnt/docker"
+}
+UPDATECONFIG'
+sudo systemctl restart docker
+```
+- Run ```chmod 774 ~/stuff/sdcard_docker.sh```
+
+##### Create automatic launch (https://askubuntu.com/questions/814/how-to-run-scripts-on-start-up)
+- Run ```cd /etc/systemd/system/``` then ```vim temp.service```
+- Paste the following code 
+```
+[Unit]
+Description=Hello world
+
+[Service]
+RemainAfterExit=yes
+User=root
+ExecStart=/home/robot1/stuff/sdcard_docker.sh
+
+[Install]
+WantedBy=default.target
+```
+- Then run  
+```
+sudo systemctl daemon-reload
+sudo systemctl enable temp.service
 ```
 
 ##### Pull and Run the ARM image
