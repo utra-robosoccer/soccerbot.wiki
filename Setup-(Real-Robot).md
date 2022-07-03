@@ -13,6 +13,12 @@
 ##### Remove unnecessary packages
 ```sudo apt-get -y purge chromium-browser thunderbird libreoffice* cuda-samples-10-2```
 
+##### Install necessary packages
+```
+sudo apt-get install apt-utils python3-pip
+pip3 install --upgrade setuptools
+sudo apt-get install -y curl
+```
 
 ##### Add a Configuration for SFTP (Pycharm)
 Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
@@ -57,9 +63,22 @@ curl https://raw.githubusercontent.com/RoboCup-Humanoid-TC/GameController/56c21b
 ```bash
 curl -sSL https://get.docker.com/ | sh
 ```
+#### Install docker-compose (https://docs.docker.com/compose/install/)
+```bash
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
+sudo groupadd docker
+sudo usermod -aG docker $USER
+echo "export COMPOSE_DOCKER_CLI_BUILD=1" >> ~/.bashrc
+echo "export DOCKER_BUILDKIT=1" >> ~/.bashrc
+
+# Log in and log back out
+```
+
 ###### Install docker-compose using pip install method (https://docs.docker.com/compose/install/)
 ```bash
-sudo -H pip install docker-compose
+sudo python3 -m pip install docker-compose
 ```
 
 ##### Pull and Run the ARM image
