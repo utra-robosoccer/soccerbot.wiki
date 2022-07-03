@@ -95,13 +95,13 @@ sudo python3 -m pip install docker-compose
 - Run the following commands
 ```bash
 # Preparing sd card
-sudo parted -s /dev/mmcblk1 mklabel gpt
-sudo parted -s /dev/mmcblk1 mkpart primary ext4 2 100%
-sudo parted -s /dev/mmcblk1 align-check optimal 1
-sudo mkfs.ext4 /dev/mmcblk1p1
+sudo parted -s /dev/mmcblk2 mklabel gpt
+sudo parted -s /dev/mmcblk2 mkpart primary ext4 2 100%
+sudo parted -s /dev/mmcblk2 align-check optimal 1
+sudo mkfs.ext4 /dev/mmcblk2p1
 
 # Mounting sd card
-sudo mount /dev/mmcblk1p1 /mnt -o defaults
+sudo mount /dev/mmcblk2p1 /mnt -o defaults
 sudo mkdir /mnt/docker
 
 # Stopping docker
