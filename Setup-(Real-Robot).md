@@ -113,7 +113,7 @@ mkdir ~/stuff
 ```
 
 - Create the script by pasting the below in the .sh
-- vim ~/stuff/sdcard_docker.sh
+- ```vim ~/stuff/sdcard_docker.sh```
 ```bash
 #!/bin/bash
 
@@ -128,7 +128,7 @@ sudo systemctl restart docker
 - Run ```chmod 774 ~/stuff/sdcard_docker.sh```
 
 ##### Create automatic launch (https://askubuntu.com/questions/814/how-to-run-scripts-on-start-up)
-- Run ```cd /etc/systemd/system/``` then ```vim temp.service```
+- Run ```cd /etc/systemd/system/``` then ```sudo vim temp.service```
 - Paste the following code 
 ```
 [Unit]
