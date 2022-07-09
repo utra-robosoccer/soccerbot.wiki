@@ -157,6 +157,8 @@ docker-compose -f docker-compose.robot.yaml up
 - The only times you need to rebuild the image are when you introduce new dependencies or modify C code, for this do ```docker-compose -f docker-compose.robot.yaml build``` for a rebuild
 
 ### Testing
+##### Calibration
+Make sure all of the zero positions are right angle. Modify offsets in [motor_mapping.yaml](https://github.com/utra-robosoccer/soccerbot/blob/8cd412be36f46e261b7c56b11d9d3f73e8195450/bez1_description/config/motor_mapping.yaml)
 ##### Testing Walking Trajectories
 Make sure your computer and the robot are connected to the same network, then use your personal computer as the ROS_MASTER_URI. You can find the IP address using ```ifconfig```
 
