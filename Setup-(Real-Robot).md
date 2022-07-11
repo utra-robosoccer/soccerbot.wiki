@@ -10,8 +10,10 @@
 - Here is the manual https://connecttech.com/ftp/pdf/CTIM-ASG003_Manual.pdf  It is useful for putting the system into force recovery mode
 - If the docker image is too large for the device storage. Try moving docker to the sd card. https://forums.docker.com/t/how-do-i-change-the-docker-image-installation-directory/1169  
 
-##### Fix Internet
+##### Fix Internet and Reserve IP
 - ```sudo rm -rf /etc/NetworkManager/system-connections/```
+- On the TX2 log in and then connect to the UTRA Network
+- On the Router Page (http://192.168.0.1/) login and set the IP address of the robot to 192.168.0.101-104, and then click reserve IP. Router Credentials are [here](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit)
 
 ##### Remove unnecessary packages
 ```bash
@@ -26,6 +28,11 @@ df -h
 sudo apt-get install apt-utils python3-pip
 pip3 install --upgrade setuptools
 sudo apt-get install -y curl
+```
+
+##### Setup auto ssh on computer, this will make it so you don't need to enter the password every time
+```
+ssh-copy-id robot1@robot1_ip
 ```
 
 ##### Add a Configuration for SFTP (Pycharm)
