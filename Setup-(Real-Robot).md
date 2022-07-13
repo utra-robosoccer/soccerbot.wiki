@@ -51,8 +51,8 @@ After=syslog.target network.target
 
 [Service]
 Type=forking
-User=sammy
-Group=sammy
+User=robot1
+Group=robot1
 WorkingDirectory=/home/robot1
 
 PIDFile=/home/robot1/.vnc/%H:%i.pid
