@@ -81,10 +81,7 @@ sudo systemctl enable vncserver@1.service
 sudo systemctl start vncserver@1
 sudo systemctl status vncserver@1
 
-```
-
 # On your personal computer
-```bash
 ssh robot1@192.168.0.101 -C -L 5901:localhost:5901 # Port forwarding
 ```
 
