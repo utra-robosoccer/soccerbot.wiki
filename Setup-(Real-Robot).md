@@ -43,6 +43,9 @@ ssh-copy-id robot1@robot1_ip
 sudo apt install xfce4 xfce4-goodies
 sudo apt install tightvncserver
 
+# Enter credentials here
+vncpasswd
+
 # Enable VNCserver as a system process (Need sudo su, and Ctrl-C)
 cat > /etc/systemd/system/vncserver@.service <<'_EOF'
 [Unit]
