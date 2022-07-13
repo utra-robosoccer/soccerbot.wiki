@@ -83,6 +83,8 @@ sudo systemctl status vncserver@1
 
 # On your personal computer
 ssh robot1@192.168.0.101 -C -L 5901:localhost:5901 # Port forwarding
+sudo apt-get install xtightvncviewer
+vncviewer 0.0.0.0:5901
 ```
 
 
