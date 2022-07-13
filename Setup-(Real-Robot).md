@@ -36,6 +36,48 @@ sudo apt-get install -y curl
 ssh-copy-id robot1@robot1_ip
 ```
 
+##### Setup VNC on the robot
+- From (https://github.com/utra-robosoccer/soccerbot/wiki/Setup-%28Real-Robot%29/_edit)
+```bash
+# On the robot
+sudo apt install xfce4 xfce4-goodies
+sudo apt install tightvncserver
+
+# Enable VNCserver as a system process (Need sudo su, and Ctrl-C)
+cat > /etc/systemd/system/vncserver@.service <<'_EOF'
+[Unit]
+Description=Start TightVNC server at startup
+After=syslog.target network.target
+
+[Service]
+Type=forking
+User=sammy
+Group=sammy
+WorkingDirectory=/home/robot1
+
+PIDFile=/home/robot1/.vnc/%H:%i.pid
+ExecStartPre=-/usr/bin/vncserver -kill :%i > /dev/null 2>&1
+ExecStart=/usr/bin/vncserver -depth 24 -geometry 1280x800 -localhost :%i
+ExecStop=/usr/bin/vncserver -kill :%i
+
+[Install]
+WantedBy=multi-user.target
+_EOF
+
+sudo systemctl daemon-reload
+sudo systemctl enable vncserver@1.service
+sudo systemctl start vncserver@1
+sudo systemctl status vncserver@1
+
+
+```
+
+# On your personal computer
+```bash
+ssh robot1@192.168.0.101 -C -L 5901:localhost:5901 # Port forwarding
+```
+
+
 ##### Add a Configuration for SFTP (Pycharm)
 Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
 - Make sure the root path is /home/soccer or the user in the tx2
