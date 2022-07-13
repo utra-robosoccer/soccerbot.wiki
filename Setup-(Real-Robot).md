@@ -37,7 +37,23 @@ ssh-copy-id robot1@robot1_ip
 ```
 
 ##### Setup VNC on the robot
-- From (https://github.com/utra-robosoccer/soccerbot/wiki/Setup-%28Real-Robot%29/_edit)
+- Proven way (Try this only):
+```bash
+# One time only:
+sudo apt install x11vnc
+
+# Every time:
+x11vnc -forever -xkb -auth guess -display :0 -localhost -nopw
+# Or add as an alias:
+echo "alias vnc='x11vnc -forever -xkb -auth guess -display :0 -localhost -nopw'" >> .bashrc
+source .bashrc
+
+# Then every time:
+vnc # starts the vnc server, needs to be run every
+
+# On your PC connect to <tx2_ip>:5900 in VNC viewer
+```
+- (Deprecated) From (https://github.com/utra-robosoccer/soccerbot/wiki/Setup-%28Real-Robot%29/_edit)
 ```bash
 # On the robot
 sudo apt install xfce4 xfce4-goodies
