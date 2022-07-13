@@ -46,6 +46,15 @@ sudo apt install tightvncserver
 # Enter credentials here
 vncpasswd
 
+# VNC Settings
+cat > ~/.vnc/xstartup <<'_EOF'
+#!/bin/bash
+xrdb $HOME/.Xresources
+startxfce4 &
+_EOF
+
+chmod +x ~/.vnc/xstartup
+
 # Enable VNCserver as a system process (Need sudo su, and Ctrl-C)
 cat > /etc/systemd/system/vncserver@.service <<'_EOF'
 [Unit]
@@ -71,7 +80,6 @@ sudo systemctl daemon-reload
 sudo systemctl enable vncserver@1.service
 sudo systemctl start vncserver@1
 sudo systemctl status vncserver@1
-
 
 ```
 
