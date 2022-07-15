@@ -37,72 +37,22 @@ ssh-copy-id robot1@robot1_ip
 ```
 
 ##### Setup VNC on the robot
-- Proven way (Try this only):
 ```bash
-# One time only:
+ssh robot1@192.168.0.101 -C -L 5900:localhost:5900 # Port forwarding
 sudo apt install x11vnc
 
-# Every time:
+# Start VNC
 x11vnc -forever -xkb -auth guess -display :0 -localhost -nopw
+
 # Or add as an alias:
 echo "alias vnc='x11vnc -forever -xkb -auth guess -display :0 -localhost -nopw'" >> .bashrc
 source .bashrc
-
-# Then every time:
 vnc # starts the vnc server, needs to be run every
 
-# On your PC connect to <tx2_ip>:5900 in VNC viewer
-```
-- (Deprecated) From (https://github.com/utra-robosoccer/soccerbot/wiki/Setup-%28Real-Robot%29/_edit)
-```bash
-# On the robot
-sudo apt install xfce4 xfce4-goodies
-sudo apt install tightvncserver
-
-# Enter credentials here
-vncpasswd
-
-# VNC Settings
-cat > ~/.vnc/xstartup <<'_EOF'
-#!/bin/bash
-xrdb $HOME/.Xresources
-startxfce4 &
-_EOF
-
-chmod +x ~/.vnc/xstartup
-
-# Enable VNCserver as a system process (Need sudo su, and Ctrl-C)
-cat > /etc/systemd/system/vncserver@.service <<'_EOF'
-[Unit]
-Description=Start TightVNC server at startup
-After=syslog.target network.target
-
-[Service]
-Type=forking
-User=robot1
-Group=robot1
-WorkingDirectory=/home/robot1
-
-PIDFile=/home/robot1/.vnc/%H:%i.pid
-ExecStartPre=-/usr/bin/vncserver -kill :%i > /dev/null 2>&1
-ExecStart=/usr/bin/vncserver -depth 24 -geometry 1280x800 -localhost :%i
-ExecStop=/usr/bin/vncserver -kill :%i
-
-[Install]
-WantedBy=multi-user.target
-_EOF
-
-sudo systemctl daemon-reload
-sudo systemctl enable vncserver@1.service
-sudo systemctl start vncserver@1
-sudo systemctl status vncserver@1
-
-# On your personal computer
-ssh robot1@192.168.0.101 -C -L 5901:localhost:5901 # Port forwarding
+# Then every on personal computer:
 sudo apt-get install xtightvncviewer
-vncviewer 0.0.0.0:5901
+vncviewer 0.0.0.0:5900
 ```
-
 
 ##### Add a Configuration for SFTP (Pycharm)
 Under Pycharm > Settings > Build, Execution, Deployment, add a SSH connecction
