@@ -202,6 +202,7 @@ On your computer, go into walking_tests.py, and then execute a test by clicking 
   - Tune torso x position so that the torso is centered during the entire walk
   - Adjust PID feedback for the arm so that it rebalances itself if leaning too forward and backwards.
 
+### Additional
 > #### Bez-3-specific steps
 > 1. Make PC fixed IP within the `192.168.0.0/24` block (e.g. `192.168.0.100` as is currently expected) on the D-Link network switch
 > 2. Connect Jetson Nano to a monitor and 5V 3.1A phone charger, ensure it is at a fixed IP in the `192.168.0.0/24` block (e.g. `192.168.0.102` as is currently expected)
