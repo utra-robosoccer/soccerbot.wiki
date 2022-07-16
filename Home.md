@@ -60,7 +60,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Nam -> Ahmed
 * Michelle Xu -> Kyla
 * Michelle Xu -> Josephxpin
-* Shahryar -> Aryan
 
 
 #### Meetings
