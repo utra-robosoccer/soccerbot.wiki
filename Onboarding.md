@@ -32,6 +32,7 @@
 - [Set your pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm))
 
 #### Learning
+- Understand Robotics geometry concepts (Rotations (quaternions, euler coordinates, matrix transformations), Projections, multiplying transformations)
 - [Read the Beginner section for the ROS tutorials (Python)] (http://wiki.ros.org/ROS/Tutorials)
 - Read the basic GIT, Docker, ROS tutorials in the right menubar in this wiki
 - Follow Tutorials 1 & 2 (https://www.youtube.com/watch?v=7rLXC4xvSGw&ab_channel=UTRARobosoccer) (https://www.youtube.com/watch?v=2-Taue1Ue_8&t=970s&ab_channel=UTRARobosoccer)
