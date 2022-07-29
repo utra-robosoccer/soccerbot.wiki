@@ -77,7 +77,7 @@ Installing dependencies
 ```bash
 # Pip dependencies
 cd ~/catkin_ws/src/soccerbot/
-pip3 install -r requirements.txt
+pip3 install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu117
 pre-commit install # Will setup your pre-commit, will format and check all files on commit
 
 # Rosdep dependencies
