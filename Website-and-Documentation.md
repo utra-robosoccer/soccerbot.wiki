@@ -1,5 +1,5 @@
-Documentation Site
-- https://soccerbot.readthedocs.io/en/latest/
+Documentation Site https://soccerbot.readthedocs.io/en/latest/
+Documentation Management site https://readthedocs.org/projects/soccerbot/
 
 Syntax
 - https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html
