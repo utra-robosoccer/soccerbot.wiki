@@ -43,21 +43,14 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 **Mentor -> Mentee**
 * Jason -> Alex
 * Jason -> Jonathan
-* Jason -> Ambrose
 * Jason -> Amy
-* Jason -> Boya
 * Jonathan -> Eric
-* Jonathan -> Peishuo
-* Jonathan -> Steven
-* Jonathan -> Elwin
-* Jonathan -> Abrar
 * Alex -> Justin
 * Alex -> Adrian
 * Alex -> Charles
 * Alex -> Boya
 * Nam -> Humayra
 * Nam -> Michelle Xu
-* Nam -> Ahmed
 * Michelle Xu -> Kyla
 * Michelle Xu -> Josephxpin
 
