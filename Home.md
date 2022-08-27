@@ -44,7 +44,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Jason -> Alex
 * Jason -> Jonathan
 * Jason -> Amy
-* Jonathan -> Eric
+* Jonathan -> Nobody
 * Alex -> Justin
 * Alex -> Adrian
 * Alex -> Charles
