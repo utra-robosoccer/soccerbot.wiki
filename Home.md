@@ -39,6 +39,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * AI Perception Lead - Recruiting
 
 #### Member Mentorship Structure (who do you ask for questions)
+Note: Only 1 mentor can be matched max 2 mentee at a time
 
 **Mentor -> Mentee**
 * Jason -> Alex
