@@ -1,6 +1,6 @@
-Documentation Site https://soccerbot.readthedocs.io/en/latest/
+Documentation and Website https://utra-robosoccer.github.io/soccerbot/
 
-Management site https://readthedocs.org/projects/soccerbot/
+Autodocumentation workflow https://github.com/utra-robosoccer/soccerbot/blob/master/.github/workflows/auto_documentation.yml
 
 Syntax
 - https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html
