@@ -3,6 +3,7 @@ You will need **Ubuntu 20.04**. You can either either
 - Purchase a dedicated higher performance computer with Nvidia GPU (Recommended)
   - The Systemctl gazelle laptop is an affordable high performance linux computer (https://system76.com/laptops/gazelle)
 - Dual Boot your PC to Ubuntu and Windows (Possible)
+  - Remember to have a USB stick of at least 8-16 GB
 
 The recommendation is to Dual Boot or have an entire computer dedicated to Ubuntu **20.04 LTS** because Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them.
 
