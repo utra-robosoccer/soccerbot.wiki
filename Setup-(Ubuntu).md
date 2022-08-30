@@ -3,7 +3,6 @@ You will need **Ubuntu 20.04**. You can either either
 - Purchase a dedicated higher performance computer with Nvidia GPU (Recommended)
   - The Systemctl gazelle laptop is an affordable high performance linux computer (https://system76.com/laptops/gazelle)
 - Dual Boot your PC to Ubuntu and Windows (Possible)
-- Use a Virtual Machine (Not recommended)
 
 The recommendation is to Dual Boot or have an entire computer dedicated to Ubuntu **20.04 LTS** because Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them.
 
@@ -15,7 +14,7 @@ The recommendation is to Dual Boot or have an entire computer dedicated to Ubunt
 - https://opensource.com/article/18/5/dual-boot-linux  
 - https://ubuntu.com/download/desktop
 
-#### For Virtual Machine
+#### For Virtual Machine (D
 - VM Emulator https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
 - Ubuntu Desktop https://releases.ubuntu.com/20.04.4/ Download the Desktop image
 - Make sure when you setup the Virtual Machine, move the .iso into the virtual machine files and also enable more CPU for the virtual machine. 50% of your CPU is good
