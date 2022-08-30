@@ -7,7 +7,7 @@ You will need **Ubuntu 20.04**. You can either either
 The recommendation is to Dual Boot or have an entire computer dedicated to Ubuntu **20.04 LTS** because Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them.
 
 - **Make sure its Ubuntu 20.04 LTS and not 18.04.5 LTS and not 22.04 LTS** 
-- **Make sure the Ubuntu storage size is at least 100GB.**
+- **Make sure the Ubuntu storage size is at least 200GB.**
 
 
 #### For Dual Boot
