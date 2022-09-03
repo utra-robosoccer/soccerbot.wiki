@@ -35,5 +35,12 @@
 - Understand Robotics geometry concepts (Rotations (quaternions, euler coordinates, matrix transformations), Projections, multiplying transformations)
 - [Read the Beginner section for the ROS tutorials (Python)] (http://wiki.ros.org/ROS/Tutorials)
 - Read the basic GIT, Docker, ROS tutorials in the right menubar in this wiki
-- Follow Tutorials 1 & 2 (https://www.youtube.com/watch?v=7rLXC4xvSGw&ab_channel=UTRARobosoccer) (https://www.youtube.com/watch?v=2-Taue1Ue_8&t=970s&ab_channel=UTRARobosoccer)
-
+- Video Tutorials
+    - ROS Tutorial 1 (https://www.youtube.com/watch?v=7rLXC4xvSGw&ab_channel=UTRARobosoccer) 
+    - ROS Tutorial 2 (https://www.youtube.com/watch?v=2-Taue1Ue_8&t=970s&ab_channel=UTRARobosoccer)
+    - Understanding ROS Python and importing libraries (TODO, Jason)
+    - Working with Webots (TODO, Jonathan)
+    - Debugging by writing unit tests and using breakpoints (TODO, Jonathan)
+    - Debugging by attaching to processes (TODO, Jonathan)
+    - Debugging with rosbags (TODO, Jonathan)
+    - Working with git, pull requests and Github Action CI (TODO, Jonathan)
