@@ -45,4 +45,4 @@ One of the most perilous things of the project. Video Tutorial is available here
     - Debugging by writing unit tests and using breakpoints (TODO, Jonathan)
     - Debugging by attaching to processes (TODO, Jonathan)
     - Debugging with rosbags (TODO, Jonathan)
-    - Working with git, pull requests and Github Action CI (TODO, Jonathan)
+    - Working with git, pull requests and Github Action CI (TODO, Jason)
