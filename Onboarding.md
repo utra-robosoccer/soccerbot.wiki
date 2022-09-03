@@ -36,7 +36,7 @@ One of the most perilous things of the project. Video Tutorial is available here
 #### Learning
 - Understand Robotics geometry concepts (Rotations (quaternions, euler coordinates, matrix transformations), Projections, multiplying transformations)
 - [Read the Beginner section for the ROS tutorials (Python)] (http://wiki.ros.org/ROS/Tutorials)
-- Read the basic GIT, Docker, ROS tutorials in the right menubar in this wiki
+- Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
 - Video Tutorials
     - ROS Tutorial 1 (https://www.youtube.com/watch?v=7rLXC4xvSGw&ab_channel=UTRARobosoccer) 
     - ROS Tutorial 2 (https://www.youtube.com/watch?v=2-Taue1Ue_8&t=970s&ab_channel=UTRARobosoccer)
