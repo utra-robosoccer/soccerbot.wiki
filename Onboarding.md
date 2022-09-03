@@ -6,29 +6,27 @@
   * Change your nickname to your actual name
   * Send a friend request to the executive director (see https://github.com/utra-robosoccer/soccerbot/wiki) and he will match you with a mentor
 
+_**All communication will be on discord so if you are not active, then there is no way to communicate with the team**_
+
 * Download the discord app on your phone and computer and sign in to keep updated with the team
 * Like our Facebook page https://www.facebook.com/UTRARobosoccer/
 * Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
 * Check out our website http://utrahumanoid.ca/
+* Recommended mobile apps to install
+  * Discord mobile app (so we can reach you)
+  * Github mobile app (so that you can see PRs and respond to github review requests)
 
 ## Software Onboarding
 #### Accounts
 - You need a github account, if not create one, and ask your mentor to add you to the utra organization (https://github.com/orgs/utra-robosoccer/teams/utra)
 - You need a docker account, create one and login on your computer
+- You need a discord account
+
 #### Setting up the software
 One of the most perilous things of the project. Video Tutorial is available here (TODO, Jason)
-
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
   - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/) and attempt to sign in to soccer@utra.ca (Password: utra2016). I will need to authorize you to sign in again through email.
-```wget https://download.teamviewer.com/download/linux/teamviewer_amd64.deb && sudo dpkg -i teamviewer_15.30.3_amd64.deb```
-    - On Teamviewer. Extra > Options > General
-      - Select Start Teamviewer with System
-      - Change display name to your name
-      - Assign Account to Soccer
-  - Download Discord desktop app so it's easy to share links with the team 
-  - Recommend mobile apps to install
-    - Discord mobile app (so we can reach you)
-    - Github mobile app (so that you can see PRs and respond to github review requests)
+  - Download and login to discord on your computer and set it to autostart on login
 - [Setup the source code locally](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local))
 - [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
 - [Set your pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm))
