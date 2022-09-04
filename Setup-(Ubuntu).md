@@ -5,7 +5,7 @@ You will need **Ubuntu 20.04**. You can either either
 - Dual Boot your PC to Ubuntu (Possible)
   - Remember to have a USB stick of at least 8-16 GB
 
-The recommendation is to Dual Boot or have an entire computer dedicated to Ubuntu **20.04 LTS** because Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them.
+Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them. If you are using dual boot, ensure your computer meets the following requirements
 
 - **Make sure its Ubuntu 20.04 LTS and not 18.04.5 LTS and not 22.04 LTS** 
 - **Make sure the Ubuntu storage size is at least 200GB.**
