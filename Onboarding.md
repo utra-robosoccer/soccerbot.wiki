@@ -25,7 +25,7 @@ _**All communication will be on discord so if you are not active, then there is 
 #### Setting up the software
 One of the most perilous things of the project. Video Tutorial is available here (TODO, Jason)
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
-  - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/) and attempt to sign in to soccer@utra.ca (Password: utra2016). I will need to authorize you to sign in again through email.
+  - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/)
   - Download and login to discord on your computer and set it to autostart on login
 - [Setup the source code locally](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local))
 - [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
