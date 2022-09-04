@@ -47,7 +47,6 @@ Note: Only 1 mentor can be matched max 2 mentee at a time
 * Jason -> Amy
 * Jonathan -> Nobody
 * Alex -> Justin
-* Alex -> Adrian
 * Alex -> Charles
 * Alex -> Boya
 * Nam -> Humayra
