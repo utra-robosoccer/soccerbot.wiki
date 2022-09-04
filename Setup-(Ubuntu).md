@@ -10,7 +10,7 @@ Robot Software is quite CPU/GPU heavy and you need a lot of system resources to 
 - **Make sure its Ubuntu 20.04 LTS and not 18.04.5 LTS and not 22.04 LTS** 
 - **Make sure the Ubuntu storage size is at least 200GB.**
 - At least an 8 core machine with 16 GB RAM is needed
-- GPU must be Nvidia based and capable of running CUDA
+- GPU must be Nvidia based and capable of running CUDA (https://developer.nvidia.com/cuda-gpus#compute)
 
 The Ubuntu image download is located here https://releases.ubuntu.com/20.04/
 #### For Dual Boot
