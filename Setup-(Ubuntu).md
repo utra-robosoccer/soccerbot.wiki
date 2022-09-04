@@ -10,7 +10,8 @@ The recommendation is to Dual Boot or have an entire computer dedicated to Ubunt
 - **Make sure its Ubuntu 20.04 LTS and not 18.04.5 LTS and not 22.04 LTS** 
 - **Make sure the Ubuntu storage size is at least 200GB.**
 - The Ubuntu image download is located here https://releases.ubuntu.com/20.04/
-
+- At least an 8 core machine with 16 GB RAM is needed
+- GPU must be Nvidia based and capable of running CUDA
 #### For Dual Boot
 - https://opensource.com/article/18/5/dual-boot-linux  
 - https://ubuntu.com/download/desktop
