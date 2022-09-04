@@ -9,7 +9,7 @@
 _**All communication will be on discord so if you are not active, then there is no way to communicate with the team**_
 
 * Download the discord app on your phone and computer and sign in to keep updated with the team
-* Like our Facebook page https://www.facebook.com/UTRARobosoccer/
+* Like our Facebook page https://www.facebook.com/UTRcARobosoccer/
 * Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
 * Check out our website http://utrahumanoid.ca/
 * Recommended mobile apps to install
@@ -18,8 +18,8 @@ _**All communication will be on discord so if you are not active, then there is 
 
 ## Software Onboarding
 #### Accounts
-- You need a github account, if not create one, and ask your mentor to add you to the utra organization (https://github.com/orgs/utra-robosoccer/teams/utra)
-- You need a docker account, create one and login on your computer
+- You need a github account, if not create one, and after that ask your mentor to add you to the utra organization (https://github.com/orgs/utra-robosoccer/teams/utra)
+- You need a docker account, create one and login on your computer, and ask your mentor to add your docker account to the docker organization
 - You need a discord account
 
 #### Setting up the software
