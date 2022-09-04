@@ -13,7 +13,7 @@ Robot Software is quite CPU/GPU heavy and you need a lot of system resources to 
 - GPU must be Nvidia based and capable of running CUDA (https://developer.nvidia.com/cuda-gpus#compute)
 
 #### For Dual Boot
-- https://opensource.com/article/18/5/dual-boot-linux  
+- https://ubuntu.com/tutorials/create-a-usb-stick-on-windows
 - Ubuntu image to download https://releases.ubuntu.com/20.04/
 #### For Virtual Machine (D
 - VM Emulator https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
