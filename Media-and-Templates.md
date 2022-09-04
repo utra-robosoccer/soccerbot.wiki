@@ -1,3 +1,6 @@
+# Advertisements folder (edit with LibreOffice)
+https://drive.google.com/drive/folders/1hUPy1pwq4B5xdHVE6ktQOJ8fGUUyna55?usp=sharing
+
 ### Marketing Locations
 - BA, SF, EX and other department bulletin boards
 - Facebook pages (ECE 1TX, Engsci 1TX, Mech 1TX)
@@ -20,13 +23,13 @@ Hello *,
 
 Welcome to UTRA Robosoccer,
 
-Sorry for the late reply, can you join us on discord here and say hi to me (my name is vuwij)
+We do all of our communication on discord, so can you join us on discord here and say hi in the General chat?
+Please make sure you have discord installed as a mobile and desktop app have notifications on so we can keep in contact. We won't try to contact you on any other platform.
 
-Just do the General Onboarding 5 steps for now,
+Just do the General Onboarding 5 steps for now, if you are interested in software, take a look at the tutorials that are prepared.
 https://github.com/utra-robosoccer/soccer_ws/wiki/Onboarding
 
-Don't worry about it, I'll assign you a mentor who you can learn from. Send me a message there and let's schedule a time to chat.
-
+You will soon be paired with a mentor and will be working closely with that mentor.
 
 See you soon,  
-Jason
+Person
