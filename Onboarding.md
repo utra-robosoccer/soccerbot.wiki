@@ -11,7 +11,6 @@ _**All communication will be on discord so if you are not active, then there is 
 * Download the discord app on your phone and computer and sign in to keep updated with the team
 * Like our Facebook page https://www.facebook.com/UTRcARobosoccer/
 * Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
-* Check out our website http://utrahumanoid.ca/
 * Recommended mobile apps to install
   * Discord mobile app (so we can reach you)
   * Github mobile app (so that you can see PRs and respond to github review requests)
