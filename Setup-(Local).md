@@ -116,7 +116,7 @@ ant
 Creating and configuring your build
 ```bash
 # Running the build (can be done from anywhere in the workspace
-catkin build
+catkin build soccerbot
 ```
 
 Running the software locally (for docker see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
