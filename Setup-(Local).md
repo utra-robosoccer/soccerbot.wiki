@@ -58,6 +58,7 @@ Create a catkin workspace, download the meta repo and its submodules:
 ```
 mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
 catkin init
+catkin config --cmake-args -DCMAKE_BUILD_TYPE=Debug # For Debug builds
 cd src
 git clone --recurse-submodules git@github.com:utra-robosoccer/soccerbot.git
 ```
@@ -114,12 +115,7 @@ ant
 
 Creating and configuring your build
 ```bash
-# Configuration for the build
-cd ~/catkin_ws
-catkin init
-catkin config --cmake-args -DCMAKE_BUILD_TYPE=Debug # For Debug builds
-
-# Actually running the build (can be done from anywhere in the workspace
+# Running the build (can be done from anywhere in the workspace
 catkin build
 ```
 
