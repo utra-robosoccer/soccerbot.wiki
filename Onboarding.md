@@ -22,7 +22,7 @@
 #### Setting up the software
 One of the most perilous things of the project. I recommend to watch the video tutorials while doing the setup to understand how things work
 
-Instructions
+_Instructions_
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
   - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/)
   - Download and login to discord on your computer and set it to autostart on login
