@@ -11,7 +11,7 @@
 
 ##### Python Intepreter
 - Use the System Intepretor
-  - Go to File > Setting > Project:xxxx > Python Interpreter > Show All > Add > System Intepreter and choose /usr/bin/python3.8
+  - Go to File > Setting > Project:xxxx > Python Interpreter > Show All > Add > Add local intepreter > System Intepreter and choose /usr/bin/python3.8
   - Click on the gear > show all > Select python 3.8 > Show paths for the selected interpreter (5th button from the left) > Add the Intepreter Paths (Replace $USER with your computer user)
     ```bash
     /opt/ros/noetic/lib/python3/dist-packages
