@@ -1,17 +1,15 @@
 ## General Onboarding
-* Join the following discord channels
+* Download the discord app on your phone and computer and sign in to keep updated with the team
+  _**All communication will be on discord so if you are not active, then there is no way to communicate with the team**_
+  * Join the following discord channels
   * Main UTRA Robosoccer discord https://discord.gg/UuVE5G7
   * Webots discord (for webots questions) https://discord.gg/Vf8JrBYcN9
   * Robocup discord https://discord.gg/ymGbhwXWEw
   * Change your nickname to your actual name
   * Send a friend request to the executive director (see https://github.com/utra-robosoccer/soccerbot/wiki) and he will match you with a mentor
-
-_**All communication will be on discord so if you are not active, then there is no way to communicate with the team**_
-
-* Download the discord app on your phone and computer and sign in to keep updated with the team
-* Like our Facebook page https://www.facebook.com/UTRcARobosoccer/
+* Like our Facebook page https://www.facebook.com/UTRARobosoccer/
 * Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
-* Recommended mobile apps to install
+* Install mobile apps to communicate with the team
   * Discord mobile app (so we can reach you)
   * Github mobile app (so that you can see PRs and respond to github review requests)
 
@@ -19,10 +17,10 @@ _**All communication will be on discord so if you are not active, then there is 
 #### Accounts
 - You need a github account, if not create one, and after that ask your mentor to add you to the utra organization (https://github.com/orgs/utra-robosoccer/teams/utra)
 - You need a docker account, create one and login on your computer, and ask your mentor to add your docker account to the docker organization
-- You need a discord account
+- You need a discord account, after downloading the discord app, log in with that account and keep discord on so we can contact you through discord
 
 #### Setting up the software
-One of the most perilous things of the project. Video Tutorial is available here (TODO, Jason)
+One of the most perilous things of the project. There are video tutorials
 
 Instructions
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
