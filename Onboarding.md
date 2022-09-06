@@ -23,12 +23,15 @@ _**All communication will be on discord so if you are not active, then there is 
 
 #### Setting up the software
 One of the most perilous things of the project. Video Tutorial is available here (TODO, Jason)
+
+Instructions
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
   - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/)
   - Download and login to discord on your computer and set it to autostart on login
 - [Setup the source code locally](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local))
-- [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
+  - Video Tutorial https://www.youtube.com/watch?v=N7EU7cwKCAo
 - [Set your pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm))
+- [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
 
 #### Learning
 - Understand Robotics geometry concepts (Rotations (quaternions, euler coordinates, matrix transformations), Projections, multiplying transformations)
