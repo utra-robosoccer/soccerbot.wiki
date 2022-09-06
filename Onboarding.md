@@ -27,7 +27,7 @@ _Instructions_
   - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/)
   - Download and login to discord on your computer and set it to autostart on login
 - [Setup the source code locally](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local))
-  - Video Tutorial [![Videos](https://img.youtube.com/vi/N7EU7cwKCAo/0.jpg)](https://www.youtube.com/watch?v=N7EU7cwKCAo "Everything Is AWESOME")
+  - Video Tutorial https://www.youtube.com/watch?v=N7EU7cwKCAo
 - [Set your pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm))
   - Video Tutorial https://www.youtube.com/watch?v=w9ikf_1DIro
 - [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
