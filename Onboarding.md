@@ -51,6 +51,6 @@ _Instructions_
     - Soccerbot Code Overview 4 - Control Pipeline (TODO, Jonathan)
     - Git Tutorial 1 - Working with git, pull requests, and Github Action CI (https://youtu.be/AAT6e1GbDiw)
     - Git Tutorial 2 - Project Management and Issues on GitHub and how to use GitHub effectively (https://youtu.be/r4YVn-LnFk0)
-    - Git Tutorial 3 - Actions, CI and debugging the CI
+    - Git Tutorial 3 - Actions, CI and debugging the CI (https://youtu.be/gCJ9-mffSYA)
 - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
 
