@@ -40,8 +40,8 @@ _Instructions_
 - [Read the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
 - Understand the software architecture diagram (https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
 - Video Tutorials
-    - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, Nodes (https://youtu.be/7rLXC4xvSGw) 
-    - ROS Tutorial 2 - Practical Intro to ROS Part 2 - Basic Computer Vision  (https://youtu.be/2-Taue1Ue_8)
+    - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes (https://youtu.be/7rLXC4xvSGw) 
+    - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  (https://youtu.be/2-Taue1Ue_8)
     - ROS Tutorial 3 - ROS Python libraries, Pytest (TODO, Jason)
     - ROS Tutorial 4 - Debugging by attaching to processes (TODO, Jason)
     - ROS Tutorial 5 - Debugging with rosbags (TODO, Jason)
