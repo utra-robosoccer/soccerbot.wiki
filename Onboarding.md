@@ -45,8 +45,10 @@ _Instructions_
     - ROS Tutorial 3 - ROS Python libraries, Pytest (https://youtu.be/JcGnTDql3JU)
     - ROS Tutorial 4 - Debugging by attaching to processes (https://youtu.be/Saz17Zc9RUs)
     - ROS Tutorial 5 - Debugging with rosbags (TODO, Jason)
-    - ROS Tutorial 6 - Working with Webots (TODO, Jonathan)
-
+    - Soccerbot Code Overview 1 - Webots and Game Controller (TODO, Jonathan)
+    - Soccerbot Code Overview 2 - Computer Vision Pipeline (TODO, Jonathan)
+    - Soccerbot Code Overview 3 - Strategy Pipeline (TODO, Jonathan)
+    - Soccerbot Code Overview 4 - Control Pipeline (TODO, Jonathan)
     - Git Tutorial 1 - Working with git, pull requests, and Github Action CI (https://youtu.be/AAT6e1GbDiw)
     - Git Tutorial 2 - Project Management and Issues on GitHub and how to use GitHub effectively (https://youtu.be/r4YVn-LnFk0)
     - Git Tutorial 3 - Actions, CI and debugging the CI
