@@ -48,9 +48,9 @@ _Instructions_
     - Git Tutorial 1 - Working with git, pull requests, and Github Action CI (https://youtu.be/AAT6e1GbDiw)
     - Git Tutorial 2 - Project Management and Issues on GitHub and how to use GitHub effectively (https://youtu.be/r4YVn-LnFk0)
     - Git Tutorial 3 - Actions, CI and debugging the CI (https://youtu.be/gCJ9-mffSYA)
-    - Soccerbot Code Overview 1 - Webots and Game Controller (TODO, Jonathan)
-    - Soccerbot Code Overview 2 - Computer Vision Pipeline (TODO, Jonathan)
-    - Soccerbot Code Overview 3 - Strategy Pipeline (TODO, Jonathan)
-    - Soccerbot Code Overview 4 - Control Pipeline (TODO, Jonathan)
+    - Understanding Soccerbot Code 1 - Webots and Game Controller (TODO, Jonathan)
+    - Understanding Soccerbot Code 2 - Computer Vision Pipeline (TODO, Jonathan)
+    - Understanding Soccerbot Code 3 - Strategy Pipeline (TODO, Jonathan)
+    - Understanding Soccerbot Code 4 - Control Pipeline (TODO, Jonathan)
 - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
 
