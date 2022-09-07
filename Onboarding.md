@@ -38,7 +38,6 @@ _Instructions_
   - Quaternions - https://www.youtube.com/watch?v=zjMuIxRvygQ
   - Transformation matrices - https://www.youtube.com/watch?v=4Y1_y9DI_Hw
 - [Read the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
-- Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
 - Understand the software architecture diagram (https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
 - Video Tutorials
     - ROS Tutorial 1 - URDF, SDF, Nodes (https://www.youtube.com/watch?v=7rLXC4xvSGw&ab_channel=UTRARobosoccer) 
@@ -50,3 +49,4 @@ _Instructions_
     - ROS Tutorial 7 - Debugging with rosbags (TODO, Jonathan)
     - Git Tutorial 1 - Working with git, pull requests, and Github Action CI (TODO, Jason)
     - Git Tutorial 2 - Project Management and Issues on GitHub and how to use GitHub effectively (TODO, Jason)
+- Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
