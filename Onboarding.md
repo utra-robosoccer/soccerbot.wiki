@@ -42,7 +42,7 @@ _Instructions_
 - Video Tutorials
     - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes (https://youtu.be/7rLXC4xvSGw) 
     - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  (https://youtu.be/2-Taue1Ue_8)
-    - ROS Tutorial 3 - ROS Python libraries, Pytest (TODO, Jason)
+    - ROS Tutorial 3 - ROS Python libraries, Pytest (https://youtu.be/JcGnTDql3JU)
     - ROS Tutorial 4 - Debugging by attaching to processes (TODO, Jason)
     - ROS Tutorial 5 - Debugging with rosbags (TODO, Jason)
     - ROS Tutorial 6 - Working with Webots (TODO, Jonathan)
