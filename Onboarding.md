@@ -47,6 +47,6 @@ _Instructions_
     - ROS Tutorial 5 - Debugging by writing unit tests and using breakpoints (TODO, Jonathan)
     - ROS Tutorial 6 - Debugging by attaching to processes (TODO, Jonathan)
     - ROS Tutorial 7 - Debugging with rosbags (TODO, Jonathan)
-    - Git Tutorial 1 - Working with git, pull requests, and Github Action CI (TODO, Jason)
+    - Git Tutorial 1 - Working with git, pull requests, and Github Action CI (https://www.youtube.com/watch?v=AAT6e1GbDiw&feature=youtu.be)
     - Git Tutorial 2 - Project Management and Issues on GitHub and how to use GitHub effectively (TODO, Jason)
 - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
