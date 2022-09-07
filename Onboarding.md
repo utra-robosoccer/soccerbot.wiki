@@ -42,11 +42,11 @@ _Instructions_
 - Video Tutorials
     - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, Nodes (https://youtu.be/7rLXC4xvSGw) 
     - ROS Tutorial 2 - Practical Intro to ROS Part 2 - Basic Computer Vision  (https://youtu.be/2-Taue1Ue_8)
-    - ROS Tutorial 3 - Understanding ROS Python and importing libraries (TODO, Jason)
-    - ROS Tutorial 4 - Working with Webots (TODO, Jonathan)
-    - ROS Tutorial 5 - Debugging by writing unit tests and using breakpoints (TODO, Jonathan)
-    - ROS Tutorial 6 - Debugging by attaching to processes (TODO, Jonathan)
-    - ROS Tutorial 7 - Debugging with rosbags (TODO, Jonathan)
+    - ROS Tutorial 3 - ROS Python libraries, Pytest (TODO, Jason)
+    - ROS Tutorial 4 - Debugging by attaching to processes (TODO, Jason)
+    - ROS Tutorial 5 - Debugging with rosbags (TODO, Jason)
+    - ROS Tutorial 6 - Working with Webots (TODO, Jonathan)
+
     - Git Tutorial 1 - Working with git, pull requests, and Github Action CI (https://youtu.be/AAT6e1GbDiw)
     - Git Tutorial 2 - Project Management and Issues on GitHub and how to use GitHub effectively (https://youtu.be/r4YVn-LnFk0)
 - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
