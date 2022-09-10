@@ -30,6 +30,7 @@
     - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
     - Do a quick skim over the rulebook (https://humanoid.robocup.org/materials/rules/)
 - Video Tutorials (Complete playlist https://youtube.com/playlist?list=PLLgA_SIipbdwj_D7oYs_murQf_kxABOB2)
+    - Real World Competition Bangkok 2022 - CITBrains vs Rhoban (https://www.youtube.com/watch?v=zXyxvgWSAdQ&ab_channel=CITBrains)
     - Robot Concepts - Rotations and Quaternions - (https://youtu.be/zjMuIxRvygQ)
     - Robot Concepts - Transformation matrices in robotics - (https://youtu.be/4Y1_y9DI_Hw)
     - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes (https://youtu.be/7rLXC4xvSGw) 
@@ -45,7 +46,7 @@
     - Git Tutorial 3 - Actions, CI and debugging the CI (https://youtu.be/gCJ9-mffSYA)
     - Git Tutorial 4 - How to deal with submodules [git submodule ...] (https://youtu.be/_ZDveRCPKuA)
     - Git Tutorial 5 - I fucked up, now what do I do, [git stash, clean, reset, revert]  (https://youtu.be/Z9gMd4_ADqc)
-    - Sample Competition From last year - Starkit vs MRL-HSL (https://youtu.be/_9q26QjDluw)
+    - Sample Virtual Competition From last year - Starkit vs MRL-HSL (https://youtu.be/_9q26QjDluw)
     - Understanding Soccerbot Code 1 - Webots and Game Controller (https://youtu.be/bfsJFwryga4)
     - Understanding Soccerbot Code 2 - Computer Vision Pipeline (TODO, Jonathan)
     - Understanding Soccerbot Code 3 - Localization Pipeline (TODO, Jonathan)
