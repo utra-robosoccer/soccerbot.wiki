@@ -51,7 +51,7 @@ _Instructions_
     - Git Tutorial 4 - How to deal with submodules [git submodule ...] (TODO - Jason)
     - Git Tutorial 5 - I fucked up, now what do I do, [git submodule ...]  (TODO - Jason)
     - Sample Competition From last year - Starkit vs MRL-HSL (https://youtu.be/_9q26QjDluw)
-    - Understanding Soccerbot Code 1 - Webots and Game Controller (TODO, Jonathan)
+    - Understanding Soccerbot Code 1 - Webots and Game Controller (https://youtu.be/bfsJFwryga4)
     - Understanding Soccerbot Code 2 - Computer Vision Pipeline (TODO, Jonathan)
     - Understanding Soccerbot Code 3 - Localization Pipeline (TODO, Jonathan)
     - Understanding Soccerbot Code 4 - Strategy Pipeline (TODO, Jonathan)
