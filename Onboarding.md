@@ -20,29 +20,26 @@
 - You need a discord account, after downloading the discord app, log in with that account and keep discord on so we can contact you through discord
 
 #### Setting up the software
-One of the most perilous things of the project. I recommend to watch the video tutorials while doing the setup to understand how things work
+One of the most perilous things of the project. You can do this while doing the Learning section
 
 _Instructions_
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
   - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/)
   - Download and login to discord on your computer and set it to autostart on login
-- [Setup the source code locally](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local))
-  - Video Tutorial https://www.youtube.com/watch?v=N7EU7cwKCAo
-- [Set your pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm))
-  - Video Tutorial https://www.youtube.com/watch?v=w9ikf_1DIro
-- [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
-  - Video Tutorial https://youtu.be/QLhW7dL9Ic8
 
-#### Learning
+#### Learning and setting up the software
 - Reading
     - [Do the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
-    - Understand the software architecture diagram (https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
+    - Understand the software architecture (https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
     - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
 - Video Tutorials (Complete playlist https://youtube.com/playlist?list=PLLgA_SIipbdwj_D7oYs_murQf_kxABOB2)
     - Robot Concepts - Rotations and Quaternions - (https://youtu.be/zjMuIxRvygQ)
     - Robot Concepts - Transformation matrices in robotics - (https://youtu.be/4Y1_y9DI_Hw)
     - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes (https://youtu.be/7rLXC4xvSGw) 
     - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  (https://youtu.be/2-Taue1Ue_8)
+    - [Setting up the software 1 - Local setup](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)) - https://www.youtube.com/watch?v=N7EU7cwKCAo
+    - [Setting up the software 2 - Pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm)) - https://www.youtube.com/watch?v=w9ikf_1DIro
+    - [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker)) - https://youtu.be/QLhW7dL9Ic8
     - ROS Tutorial 3 - ROS Python libraries, Pytest (https://youtu.be/JcGnTDql3JU)
     - ROS Tutorial 4 - Debugging by attaching to processes (https://youtu.be/Saz17Zc9RUs)
     - ROS Tutorial 5 - Debugging with rosbags (https://youtu.be/7zRTeEY8EWM)
