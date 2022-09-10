@@ -51,3 +51,4 @@
     - Understanding Soccerbot Code 4 - Strategy Pipeline (TODO, Jonathan)
     - Understanding Soccerbot Code 5 - Control Pipeline (TODO, Jonathan)
 
+## Robot Onboarding
