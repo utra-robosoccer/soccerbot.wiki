@@ -35,7 +35,7 @@ _Instructions_
 
 #### Learning
 - Reading
-    - [Read the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
+    - [Do the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
     - Understand the software architecture diagram (https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
     - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
 - Video Tutorials (Complete playlist https://youtube.com/playlist?list=PLLgA_SIipbdwj_D7oYs_murQf_kxABOB2)
