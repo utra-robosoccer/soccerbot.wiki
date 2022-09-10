@@ -49,7 +49,7 @@
     - Sample Virtual Competition From last year - Starkit vs MRL-HSL (https://youtu.be/_9q26QjDluw)
     - Understanding Soccerbot Code 1 - Webots and Game Controller (https://youtu.be/bfsJFwryga4)
     - Understanding Soccerbot Code 2 - Computer Vision Pipeline (TODO, Jonathan)
-    - Understanding Soccerbot Code 3 - Localization Pipeline (TODO, Jonathan)
+    - Understanding Soccerbot Code 3 - Localization Pipeline (https://youtu.be/JwFqQIDc-Jc)
     - Understanding Soccerbot Code 4 - Strategy Pipeline (TODO, Jonathan)
     - Understanding Soccerbot Code 5 - Control Pipeline (TODO, Jonathan)
 
