@@ -49,6 +49,7 @@ _Instructions_
     - Git Tutorial 2 - Project Management and Issues on GitHub and how to use GitHub effectively (https://youtu.be/r4YVn-LnFk0)
     - Git Tutorial 3 - Actions, CI and debugging the CI (https://youtu.be/gCJ9-mffSYA)
     - Git Tutorial 4 - How to deal with submodules (TODO - Jason)
+    - Git Tutorial 5 - I fucked up, now what do I do (TODO - Jason)
     - Sample Competition From last year - Starkit vs MRL-HSL (https://youtu.be/_9q26QjDluw)
     - Understanding Soccerbot Code 1 - Webots and Game Controller (TODO, Jonathan)
     - Understanding Soccerbot Code 2 - Computer Vision Pipeline (TODO, Jonathan)
