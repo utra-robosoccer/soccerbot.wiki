@@ -51,7 +51,7 @@
     - Understanding Soccerbot Code 2 - Computer Vision Pipeline (TODO, Jonathan)
     - Understanding Soccerbot Code 3 - Localization Pipeline (https://youtu.be/JwFqQIDc-Jc)
     - Understanding Soccerbot Code 4 - Strategy Pipeline (TODO, Jonathan)
-    - Understanding Soccerbot Code 5 - Control Pipeline (TODO, Jonathan)
+    - Understanding Soccerbot Code 5 - Control Pipeline (TODO, Jason)
 
 ## Mechanical Onboarding
 #### Get Fusion 360
