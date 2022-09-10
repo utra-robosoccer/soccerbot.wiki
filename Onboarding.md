@@ -39,7 +39,7 @@ _Instructions_
   - Transformation matrices - https://www.youtube.com/watch?v=4Y1_y9DI_Hw
 - [Read the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
 - Understand the software architecture diagram (https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
-- Video Tutorials
+- Video Tutorials (Complete playlist https://youtube.com/playlist?list=PLLgA_SIipbdwj_D7oYs_murQf_kxABOB2)
     - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes (https://youtu.be/7rLXC4xvSGw) 
     - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  (https://youtu.be/2-Taue1Ue_8)
     - ROS Tutorial 3 - ROS Python libraries, Pytest (https://youtu.be/JcGnTDql3JU)
