@@ -34,11 +34,13 @@ _Instructions_
   - Video Tutorial https://youtu.be/QLhW7dL9Ic8
 
 #### Learning
-- [Read the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
-- Understand the software architecture diagram (https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
+- Reading
+    - [Read the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
+    - Understand the software architecture diagram (https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
+    - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
 - Video Tutorials (Complete playlist https://youtube.com/playlist?list=PLLgA_SIipbdwj_D7oYs_murQf_kxABOB2)
     - Robot Concepts - Rotations and Quaternions - (https://youtu.be/zjMuIxRvygQ)
-    - Robot Concepts - Transformation matrices - (https://youtu.be/4Y1_y9DI_Hw)
+    - Robot Concepts - Transformation matrices in robotics - (https://youtu.be/4Y1_y9DI_Hw)
     - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes (https://youtu.be/7rLXC4xvSGw) 
     - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  (https://youtu.be/2-Taue1Ue_8)
     - ROS Tutorial 3 - ROS Python libraries, Pytest (https://youtu.be/JcGnTDql3JU)
@@ -55,5 +57,4 @@ _Instructions_
     - Understanding Soccerbot Code 3 - Localization Pipeline (TODO, Jonathan)
     - Understanding Soccerbot Code 4 - Strategy Pipeline (TODO, Jonathan)
     - Understanding Soccerbot Code 5 - Control Pipeline (TODO, Jonathan)
-- Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
 
