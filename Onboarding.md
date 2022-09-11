@@ -64,4 +64,3 @@
 #### Read the documentation of the robot, and get an overview of the design and the rules.
 - https://drive.google.com/drive/folders/1jEmxCBgA9EnplJdfefU6PDawssxL868T?usp=sharing
 
-## Robot Onboarding
