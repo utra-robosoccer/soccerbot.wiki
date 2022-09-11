@@ -22,6 +22,7 @@
 - You need a docker account, create one and login on your computer, and ask your mentor to add your docker account to the docker organization
 - You need a discord account, after downloading the discord app, log in with that account and keep discord on so we can contact you through discord
 
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRphKVlJmScGHKo042Wy-rQwZ8XkMd5rvNdcnoRzci_B6kv6rdXKfslpz52pIKs6cz3718hX6d8G5wm/embed?start=false&loop=false&delayms=60000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 
 #### Learning and setting up the software
 - Reading
