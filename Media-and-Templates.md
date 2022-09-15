@@ -33,3 +33,6 @@ You will soon be paired with a mentor and will be working closely with that ment
 
 See you soon,  
 Person
+
+Appointment booking for software team members
+(https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3RMtW0cHIbH3KIFsNO0Zc7e2EXW8Dt6LMpAAlNFDuE-ApHCdy_BKGFYgBdtggeVKatBqqWTy2h)
