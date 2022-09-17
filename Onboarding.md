@@ -51,7 +51,7 @@
     - Understanding Soccerbot Code 1 - Webots and Game Controller (https://youtu.be/bfsJFwryga4)
     - Understanding Soccerbot Code 2 - Computer Vision Pipeline (TODO, Jonathan)
     - Understanding Soccerbot Code 3 - Localization Pipeline (https://youtu.be/JwFqQIDc-Jc)
-    - Understanding Soccerbot Code 4 - Strategy Pipeline (TODO, Jonathan)
+    - Understanding Soccerbot Code 4 - Strategy Pipeline (https://youtu.be/dp2z-O_6g1s)
     - Understanding Soccerbot Code 5 - Control Pipeline (https://youtu.be/h_SGoccqtUI)
 
 ## Mechanical Onboarding
