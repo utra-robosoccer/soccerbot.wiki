@@ -45,14 +45,8 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 Note: Only 1 mentor can be matched max 2 mentees at a time
 
 **Mentor -> Mentee**
-* Jason -> Alex
 * Jason -> Jonathan
 * Jason -> Amy
-* Jonathan -> Nobody
-* Alex -> Justin
-* Alex -> Charles
-* Alex -> Boya
-* Nam -> Humayra
 * Nam -> Michelle Xu
 * Michelle Xu -> Kyla
 * Michelle Xu -> Josephxpin
