@@ -28,18 +28,21 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * VP Marketing - Recruiting
 
 ##### Robot Team
-* Robot Hardware Lead - Michelle Xu
-* Electrical and Embedded Lead - Jeff (Recruiting)
+* Robot Hardware Lead (2) - Michelle Xu
+* Electrical and Embedded Lead (2) - Jeff (Recruiting)
 * Mechanical Lead - Recruiting
 
 ##### Software Team
-* Robot Software Lead - Jonathan Spraggett, Eric Wang (Recruiting)
-* AI Strategy Lead - Alex Alexiev
-* AI Controls Lead - Jason Wang
-* AI Perception Lead - Recruiting
+* Robot Software Lead - Jonathan Spraggett
+* Strategy Lead (2) - (Recruiting)
+* Controls Lead (2) - (Recruiting)
+* Localization Lead (2) - (Recruiting)
+* Computer Vision Lead (2) - (Recruiting)
+* Simulation Lead (2) - (Recruiting)
+
 
 #### Member Mentorship Structure (who do you ask for questions)
-Note: Only 1 mentor can be matched max 2 mentee at a time
+Note: Only 1 mentor can be matched max 2 mentees at a time
 
 **Mentor -> Mentee**
 * Jason -> Alex
