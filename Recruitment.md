@@ -100,7 +100,7 @@ UTRA Robosoccer is happy to accept anyone from any discipline and country to joi
   - Strong motivation to work and an eagerness to learn
   - Good ability to manage time.
 
-#### AI Strategy Lead
+#### Strategy Lead
 - Can be from any software related discipline
 - Uses and learns reinforcement learning or other AI methods to coordinate team strategy
 - Works with robot communication to have effective team strategy
@@ -111,7 +111,7 @@ UTRA Robosoccer is happy to accept anyone from any discipline and country to joi
   - Strong motivation to work and an eagerness to learn
   - Good ability to manage time.
 
-#### AI Controls Lead
+#### Controls Lead
 - Can be from any software related discipline
 - Uses and learns reinforcement learning and classical control and path planning techniques to improve walking and kicking, blocking and other actions
 - Basic understanding of controls is required
@@ -122,7 +122,7 @@ UTRA Robosoccer is happy to accept anyone from any discipline and country to joi
   - Strong motivation to work and an eagerness to learn
   - Good ability to manage time.
 
-#### AI Perception Lead
+#### Perception Lead
 - Can be from any software related discipline
 - Uses and learns neural networks or other deep learning techniques coupled with opencv to localize objects detected by the robot
 - Basic understanding of geometry is required
@@ -132,6 +132,11 @@ UTRA Robosoccer is happy to accept anyone from any discipline and country to joi
   - Python coding experience
   - Strong motivation to work and an eagerness to learn
   - Good ability to manage time.
+
+#### Simulation Lead
+- Can be from any software related discipline
+- Makes general improvements to the software
+- Some understanding of communication systems and simulators
 
 #### Software Team Member
 - Can be from any discipline
