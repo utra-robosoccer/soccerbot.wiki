@@ -30,6 +30,7 @@
     - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
     - Do a quick skim over the rulebook (https://humanoid.robocup.org/materials/rules/)
 - Video Tutorials (Complete playlist https://youtube.com/playlist?list=PLLgA_SIipbdwj_D7oYs_murQf_kxABOB2)
+    - Introduction and Welcome - (https://youtu.be/rnRYIpMj38o)
     - Real World Competition Bangkok 2022 - CITBrains vs Rhoban (https://www.youtube.com/watch?v=zXyxvgWSAdQ&ab_channel=CITBrains)
     - Robot Concepts - Rotations and Quaternions - (https://youtu.be/zjMuIxRvygQ)
     - Robot Concepts - Transformation matrices in robotics - (https://youtu.be/4Y1_y9DI_Hw)
