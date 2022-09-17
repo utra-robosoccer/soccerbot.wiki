@@ -26,13 +26,13 @@ Welcome to UTRA Robosoccer,
 We do all of our communication on discord, so can you join us on discord here and say hi in the General chat?
 Please make sure you have discord installed as a mobile and desktop app have notifications on so we can keep in contact. We won't try to contact you on any other platform.
 
-Just do the General Onboarding 5 steps for now, if you are interested in software, take a look at the tutorials that are prepared.
+Just do the General Onboardingfor now, if you are interested in software, take a look at the tutorials that are prepared.
 https://github.com/utra-robosoccer/soccer_ws/wiki/Onboarding
 
-You will soon be paired with a mentor and will be working closely with that mentor.
+Please book a meeting with me so we can chat and get to know each other
+https://calendar.app.google/sNj6gNuEVXdHZQnj7
+
+I'll will pair you with mentor and then assign you a role in the team.
 
 See you soon,  
 Person
-
-Appointment booking for software team members
-(https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3RMtW0cHIbH3KIFsNO0Zc7e2EXW8Dt6LMpAAlNFDuE-ApHCdy_BKGFYgBdtggeVKatBqqWTy2h)
