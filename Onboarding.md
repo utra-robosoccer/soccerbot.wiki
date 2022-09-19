@@ -23,35 +23,44 @@
 - Ask your mentor to give you an access token for docker
 
 #### Learning and setting up the software
+I recommend doing the tutorials in the following order, in the middle of the tutorials it will show you how to setup the code. You can skip any videos if you already know it (etc git, ros)
+
 - Reading
     - [Do the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
     - Understand the software architecture (https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
     - Read the basic GIT, Docker, ROS reference in the right menubar in this wiki
     - Do a quick skim over the rulebook (https://humanoid.robocup.org/materials/rules/)
 - Video Tutorials (Complete playlist https://youtube.com/playlist?list=PLLgA_SIipbdwj_D7oYs_murQf_kxABOB2)
-    - Introduction and Welcome - (https://youtu.be/rnRYIpMj38o)
-    - Real World Competition Bangkok 2022 - CITBrains vs Rhoban (https://www.youtube.com/watch?v=zXyxvgWSAdQ&ab_channel=CITBrains)
-    - Robot Concepts - Rotations and Quaternions - (https://youtu.be/zjMuIxRvygQ)
-    - Robot Concepts - Transformation matrices in robotics - (https://youtu.be/4Y1_y9DI_Hw)
-    - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes (https://youtu.be/7rLXC4xvSGw) 
-    - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  (https://youtu.be/2-Taue1Ue_8)
+    - Introduction and Welcome - https://youtu.be/rnRYIpMj38o
+    - Real World Competition Bangkok 2022 - CITBrains vs Rhoban https://youtu.be/zXyxvgWSAdQ
+    - Robot Concepts - Rotations and Quaternions - https://youtu.be/zjMuIxRvygQ
+    - Robot Concepts - Transformation matrices in robotics - https://youtu.be/4Y1_y9DI_Hw
+    - Pycharm Tutorial 1 - https://youtu.be/56bPIGf4us0
+    - Pycharm Tutorial 2 - https://youtu.be/sRGpvbhOhQs
+    - Python OOP 1 - Intro - https://youtu.be/v_Jp11xqCzg
+    - Python OOP 2 - Classes - https://youtu.be/jQiUOV15IRI
+    - Python OOP 3 - Inheritance - https://youtu.be/H2SQrZK2nvM
+    - Python OOP 4 - Overriding Methods - https://youtu.be/39m3rstTN8w
+    - Python OOP 5 - Static Methods and class methods https://youtu.be/MpuOuZKWUWw
+    - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes https://youtu.be/7rLXC4xvSGw
+    - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  https://youtu.be/2-Taue1Ue_8
     - [Setting up the software 1 - Local setup](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)) - https://www.youtube.com/watch?v=N7EU7cwKCAo
     - [Setting up the software 2 - Pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm)) - https://www.youtube.com/watch?v=w9ikf_1DIro
     - [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker)) - https://youtu.be/QLhW7dL9Ic8
-    - ROS Tutorial 3 - ROS Python libraries, Pytest (https://youtu.be/JcGnTDql3JU)
-    - ROS Tutorial 4 - Debugging by attaching to processes (https://youtu.be/Saz17Zc9RUs)
-    - ROS Tutorial 5 - Debugging with rosbags (https://youtu.be/7zRTeEY8EWM)
-    - Git Tutorial 1 - Working with git, pull requests, and Github Action CI (https://youtu.be/AAT6e1GbDiw)
-    - Git Tutorial 2 - Project Management and Issues on GitHub and how to use GitHub effectively (https://youtu.be/r4YVn-LnFk0)
-    - Git Tutorial 3 - Actions, CI and debugging the CI (https://youtu.be/gCJ9-mffSYA)
-    - Git Tutorial 4 - How to deal with submodules [git submodule ...] (https://youtu.be/_ZDveRCPKuA)
-    - Git Tutorial 5 - I fucked up, now what do I do, [git stash, clean, reset, revert]  (https://youtu.be/Z9gMd4_ADqc)
-    - Sample Virtual Competition From last year - Starkit vs MRL-HSL (https://youtu.be/_9q26QjDluw)
-    - Understanding Soccerbot Code 1 - Webots and Game Controller (https://youtu.be/bfsJFwryga4)
+    - ROS Tutorial 3 - ROS Python libraries, Pytest https://youtu.be/JcGnTDql3JU
+    - ROS Tutorial 4 - Debugging by attaching to processes https://youtu.be/Saz17Zc9RUs
+    - ROS Tutorial 5 - Debugging with rosbags https://youtu.be/7zRTeEY8EWM
+    - Git Tutorial 1 - Working with git, pull requests, and Github Action CI https://youtu.be/AAT6e1GbDiw
+    - Git Tutorial 2 - Project Management and Issues on GitHub and how to use GitHub effectively https://youtu.be/r4YVn-LnFk0
+    - Git Tutorial 3 - Actions, CI and debugging the CI https://youtu.be/gCJ9-mffSYA
+    - Git Tutorial 4 - How to deal with submodules [git submodule ...] https://youtu.be/_ZDveRCPKuA
+    - Git Tutorial 5 - I fucked up, now what do I do, [git stash, clean, reset, revert]  https://youtu.be/Z9gMd4_ADqc
+    - Sample Virtual Competition From last year - Starkit vs MRL-HSL https://youtu.be/_9q26QjDluw
+    - Understanding Soccerbot Code 1 - Webots and Game Controller https://youtu.be/bfsJFwryga4
     - Understanding Soccerbot Code 2 - Computer Vision Pipeline (TODO)
-    - Understanding Soccerbot Code 3 - Localization Pipeline (https://youtu.be/JwFqQIDc-Jc)
-    - Understanding Soccerbot Code 4 - Strategy Pipeline (https://youtu.be/dp2z-O_6g1s)
-    - Understanding Soccerbot Code 5 - Control Pipeline (https://youtu.be/h_SGoccqtUI)
+    - Understanding Soccerbot Code 3 - Localization Pipeline https://youtu.be/JwFqQIDc-Jc
+    - Understanding Soccerbot Code 4 - Strategy Pipeline https://youtu.be/dp2z-O_6g1s
+    - Understanding Soccerbot Code 5 - Control Pipeline https://youtu.be/h_SGoccqtUI
 
 ## Mechanical Onboarding
 #### Get Fusion 360
