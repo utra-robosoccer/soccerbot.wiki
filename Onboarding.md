@@ -20,7 +20,7 @@
   - Download and login to discord on your computer and set it to autostart on login
 - You need a github account, if not create one, and after that ask your mentor to add you to the utra organization (https://github.com/orgs/utra-robosoccer/teams/utra)
 - You need a discord account, after downloading the discord app, log in with that account and keep discord on so we can contact you through discord
-
+- Ask your mentor to give you an access token for docker
 
 #### Learning and setting up the software
 - Reading
