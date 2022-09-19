@@ -35,8 +35,6 @@ I recommend doing the tutorials in the following order, in the middle of the tut
     - Real World Competition Bangkok 2022 - CITBrains vs Rhoban https://youtu.be/zXyxvgWSAdQ
     - Robot Concepts - Rotations and Quaternions - https://youtu.be/zjMuIxRvygQ
     - Robot Concepts - Transformation matrices in robotics - https://youtu.be/4Y1_y9DI_Hw
-    - Pycharm Tutorial 1 - https://youtu.be/56bPIGf4us0
-    - Pycharm Tutorial 2 - https://youtu.be/sRGpvbhOhQs
     - Python OOP 1 - Intro - https://youtu.be/v_Jp11xqCzg
     - Python OOP 2 - Classes - https://youtu.be/jQiUOV15IRI
     - Python OOP 3 - Inheritance - https://youtu.be/H2SQrZK2nvM
@@ -46,6 +44,9 @@ I recommend doing the tutorials in the following order, in the middle of the tut
     - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  https://youtu.be/2-Taue1Ue_8
     - [Setting up the software 1 - Local setup](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)) - https://www.youtube.com/watch?v=N7EU7cwKCAo
     - [Setting up the software 2 - Pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm)) - https://www.youtube.com/watch?v=w9ikf_1DIro
+    - Pycharm Tutorial 1 - https://youtu.be/56bPIGf4us0
+    - Pycharm Tutorial 2 (Debugging) - https://youtu.be/sRGpvbhOhQs
+    - Pycharm Code With Me - https://youtu.be/Lq0fCMCK-Yw
     - [Setup the source code using docker](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker)) - https://youtu.be/QLhW7dL9Ic8
     - ROS Tutorial 3 - ROS Python libraries, Pytest https://youtu.be/JcGnTDql3JU
     - ROS Tutorial 4 - Debugging by attaching to processes https://youtu.be/Saz17Zc9RUs
