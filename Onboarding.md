@@ -23,7 +23,7 @@
 - Ask your mentor to give you an access token for docker
 
 #### Learning and setting up the software
-I recommend doing the tutorials in the following order, in the middle of the tutorials it will show you how to setup the code. You can skip any videos if you already know it (etc git, ros)
+I recommend doing the tutorials in the following order, in the middle of the tutorials it will show you how to setup the code. _You can skip any videos_ if you already know it (etc git, ros)
 
 - Reading
     - [Do the Beginner section for the ROS tutorials (Steps 1-18) (Python only)] (http://wiki.ros.org/ROS/Tutorials)
