@@ -35,6 +35,7 @@ echo "xhost +local:docker" >> ~/.bashrc && source ~/.bashrc
 
 ### Running Instructions
 ```bash
+docker login -u utrasoccer # Use password obtained from a mentor
 docker-compose pull # Use docker-compose build if you want to build locally
 docker-compose up
 # docker-compose -f docker-compose.full.yaml up # To run a full game also comment out the ports in friendly in docker-compose.yaml
