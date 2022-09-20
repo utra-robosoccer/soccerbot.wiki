@@ -9,7 +9,7 @@
 ### Meetings
 Saturdays 1 pm, Myhal Basement
 
-Check the discord active_member's channel for up-to-date information. Meetings are in the Myhal Basement (Host: Jonathan). If meetings are canceled it will be announced Friday night or Saturday
+_Check the discord active_member's channel for up-to-date information. Meetings are in the Myhal Basement (Host: Jonathan). If meetings are canceled it will be announced Friday night or Saturday_
 
 ## Current People
 #### Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
