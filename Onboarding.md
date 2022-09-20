@@ -11,7 +11,7 @@
 * Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
 * Install mobile apps to communicate with the team
   * Discord mobile app (so we can reach you)
-  * Github mobile app (so that you can see PRs and respond to github review requests)
+  * Github mobile app (software only) (so that you can see PRs and respond to github review requests)
 
 ## Software Onboarding
 #### Getting a computer and the right accounts
