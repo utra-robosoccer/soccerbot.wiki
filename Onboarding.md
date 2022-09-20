@@ -42,8 +42,8 @@ I recommend doing the tutorials in the following order, in the middle of the tut
     - Python OOP 3 - Inheritance - https://youtu.be/H2SQrZK2nvM
     - Python OOP 4 - Overriding Methods - https://youtu.be/39m3rstTN8w
     - Python OOP 5 - Static Methods and class methods https://youtu.be/MpuOuZKWUWw
-    - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes https://youtu.be/7rLXC4xvSGw
-    - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  https://youtu.be/2-Taue1Ue_8
+    - ROS Tutorial 1 - Practical Intro to ROS Part 1 - URDF, SDF, ROS Nodes https://youtu.be/7rLXC4xvSGw (very long, skim through)
+    - ROS Tutorial 2 - Practical Intro to ROS Part 2 - OpenCV and Navigation  https://youtu.be/2-Taue1Ue_8 (very long, skim through)
     - [Setting up the software 1 - Local setup](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)) - https://www.youtube.com/watch?v=N7EU7cwKCAo
     - [Setting up the software 2 - Pycharm IDE](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Pycharm)) - https://www.youtube.com/watch?v=w9ikf_1DIro
     - Pycharm Code With Me - https://youtu.be/Lq0fCMCK-Yw
