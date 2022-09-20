@@ -70,7 +70,7 @@ I recommend doing the tutorials in the following order, in the middle of the tut
 ## Mechanical Onboarding
 #### Get Fusion 360
 - Download student Fusion 360 with UofT student account for free (https://www.autodesk.com/campaigns/education/fusion-360)
-- Accpect the invitation link for the Robosoccor folder
+- Accept the invitation link for the Robosoccer folder
 
 #### Learn the basics of Fusion 360
 - There are lists of Fusion 360 tutorials in the pinned messages in hardware support.
