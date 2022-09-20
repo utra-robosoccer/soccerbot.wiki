@@ -44,20 +44,14 @@ Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLj
 - Purchasing flight tickets and itinerary for travel to Robocup
 - Time Commitment: 0 hours a week, busier during trip planning and when needed
 
-#### VP Webmaster
+#### Webmaster
 - Can be from any discipline
-- Manages UTRAHumanoid website
-- Manages Emails Accounts
+- Manages Documentation and the website
 - Time Commitment: Busy only during the start of the semester, afterwards 0 hours a week
-
-
-#### Admin Team Member
-- Can be from any discipline
-- Role and specialization will be assigned later
 
 ## Robot Team
 
-#### Robot Hardware Lead
+#### Hardware Lead
 - ECE, Mech, Engsci discipline
 - Chief integrator for embedded/electrical and mechanical design (needs to know and work on both)
 - Work with Exec Dir to keep track of deadlines
@@ -86,10 +80,6 @@ Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLj
 - Can be from any discipline
 - Time commitment: 5-10 hours per week
 
-#### Robot Team Member
-- Can be from any discipline
-- Role and specialization will be assigned later
-
 ## Software Team
 
 #### Robot Software Lead
@@ -108,7 +98,6 @@ Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLj
 - Can be from any software related discipline
 - Uses and learns reinforcement learning or other AI methods to coordinate team strategy
 - Works with robot communication to have effective team strategy
-- Previous experience or course not required
 - Requirements
   - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
   - Python coding experience
@@ -119,18 +108,25 @@ Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLj
 - Can be from any software related discipline
 - Uses and learns reinforcement learning and classical control and path planning techniques to improve walking and kicking, blocking and other actions
 - Basic understanding of controls is required
-- Previous experience or course not required
 - Requirements
   - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
   - Python coding experience
   - Strong motivation to work and an eagerness to learn
   - Good ability to manage time.
 
-#### Perception Lead
+#### Localization Lead
+- Can be from any software related discipline
+- Basic understanding of geometry is required, can work with transformations
+- Requirements
+  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+  - Python coding experience
+  - Strong motivation to work and an eagerness to learn
+  - Good ability to manage time.
+
+#### Computer Vision Lead
 - Can be from any software related discipline
 - Uses and learns neural networks or other deep learning techniques coupled with opencv to localize objects detected by the robot
 - Basic understanding of geometry is required
-- Previous experience or course not required
 - Requirements
   - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
   - Python coding experience
