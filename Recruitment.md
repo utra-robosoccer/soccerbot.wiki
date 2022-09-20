@@ -6,6 +6,7 @@ UTRA Robosoccer is happy to accept anyone from any discipline and country to joi
 - Check out the available positions here (https://github.com/utra-robosoccer/soccerbot/wiki) [3 min]
 - Read the position descriptions below
 - Fill out the form here (https://forms.gle/3HNN2pbgYCJNixCq9) [1 min]
+- Click here to book a meeting with Jason to introduce yourself (https://calendar.app.google/sNj6gNuEVXdHZQnj7) [1 min]
 - Do the 5 general onboarding steps here (https://github.com/utra-robosoccer/soccerbot/wiki/Onboarding) [3 min]
 
 ***
