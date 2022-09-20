@@ -7,7 +7,7 @@
   * Robocup discord https://discord.gg/ymGbhwXWEw
   * Change your nickname to your actual name
 * Click here to book a meeting with Jason to introduce yourself (https://calendar.app.google/sNj6gNuEVXdHZQnj7)
-* Like our Facebook page https://www.facebook.com/UTRARobosoccer/
+* Read our team history on our website https://utra-robosoccer.github.io/soccerbot/
 * Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
 * Install mobile apps to communicate with the team
   * Discord mobile app (so we can reach you)
