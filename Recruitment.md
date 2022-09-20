@@ -8,7 +8,9 @@ UTRA Robosoccer is happy to accept anyone from any discipline and country to joi
 - Click here to book a meeting with Jason to introduce yourself (https://calendar.app.google/sNj6gNuEVXdHZQnj7) [1 min]
 - Do the 5 general onboarding steps here (https://github.com/utra-robosoccer/soccerbot/wiki/Onboarding) [3 min]
 
+
 ![image](https://user-images.githubusercontent.com/2901616/191274254-dbae1524-837f-4ff5-918f-cf93ea29bead.png)
+Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
 
 ***
 ## Administrative Team
