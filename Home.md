@@ -31,6 +31,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Robot Hardware Lead (2) - Michelle Xu
 * Electrical and Embedded Lead (2) - Jeff (Recruiting)
 * Mechanical Lead - Recruiting
+* Team Members - Alicia, Jinali
 
 ##### Software Team
 * Robot Software Lead - Jonathan Spraggett
