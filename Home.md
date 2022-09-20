@@ -9,16 +9,13 @@
 ### Meetings
 Saturdays 1 pm, Myhal Basement
 
-_Check the discord active_member's channel for up-to-date information. Meetings are in the Myhal Basement (Host: Jonathan). If meetings are canceled it will be announced Friday night or Saturday_
-
-## Current People
-#### Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
-![image](https://user-images.githubusercontent.com/2901616/158069699-6197f4bf-6e7b-45c2-9244-af412844f0d4.png)
+_Check the discord active_member's channel for up-to-date information. Meetings are in the Myhal Basement (Host: Jonathan). If meetings are canceled it will be announced Friday night or Saturday morning_
 
 ##### Joining our team
 We are always accepting people to join our team from any field and any discipline. Please see the recruitment positions here. You can join our team at any time of the year.
 https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
+## Current People
 ##### Administrative Team
 * Executive Director - Amy Loh
 * VP Webmaster - Recruiting
