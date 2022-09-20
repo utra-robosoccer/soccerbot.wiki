@@ -23,7 +23,7 @@ Welcome to UTRA Robosoccer,
 
 We do all of our communication on discord, so can you join us on discord here and say hi in the General chat? Please make sure you have discord installed as a mobile and desktop app have notifications on so we can keep in contact. We won't try to contact you on any other platform.
 
-Our regular meetings are 1pm in Myhal Center, however, most software members do not need to meet at that time and can work remotely. Other meetings will be created ad-hoc when needed, so make sure you are checking the discord's active-members chat.
+Our regular meetings are Saturday 1pm in Myhal Center, however, most software members do not need to meet at that time and can work remotely. Other meetings will be created ad-hoc when needed, so make sure you are checking the discord's active-members chat.
 
 Just a reminder that this is the onboarding page, make sure you do the General onboarding, you can start watching the software tutorial videos that have been prepared. https://github.com/utra-robosoccer/soccer_ws/wiki/Onboarding
 
