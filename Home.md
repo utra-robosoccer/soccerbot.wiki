@@ -7,7 +7,7 @@
 - [Passwords and Access](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
 
 ### Meetings
-Saturdays 1 pm, Myhal Basement
+**Saturdays 1 pm, Myhal Basement**
 
 _Check the discord active_member's channel for up-to-date information. Meetings are in the Myhal Basement (Host: Jonathan). If meetings are canceled it will be announced Friday night or Saturday morning_
 
