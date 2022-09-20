@@ -35,7 +35,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 ##### Software Team
 * Robot Software Lead - Jonathan Spraggett
 * Strategy Lead (2) - (Recruiting)
-* Controls Lead (2) - (Recruiting)
+* Controls Lead (2) - Gavin Gu
 * Localization Lead (2) - (Recruiting)
 * Computer Vision Lead (2) - (Recruiting)
 * Simulation Lead (2) - (Recruiting)
