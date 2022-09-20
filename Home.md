@@ -6,12 +6,10 @@
 - [Meeting Minutes](https://drive.google.com/drive/u/0/folders/0B11VBYB0FpPhSzRtMWpxU2k1aVU)
 - [Passwords and Access](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
 
-### Core Values
-- Simplicity
-- Stability
-- Self-regulation
-- Security
-- Speed
+### Meetings
+Saturdays 1 pm, Myhal Basement
+
+Check the discord active_member's channel for up-to-date information. Meetings are in the Myhal Basement (Host: Jonathan). If meetings are canceled it will be announced Friday night or Saturday
 
 ## Current People
 #### Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLjmC2IbsJBbq8UorVuEcV7s-GY96-zk/edit#slide=id.p)
@@ -42,19 +40,3 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Simulation Lead (2) - (Recruiting)
 * TBD - Edwin Chacko
 
-
-#### Member Mentorship Structure (who do you ask for questions)
-Note: Only 1 mentor can be matched max 2 mentees at a time
-
-**Mentor -> Mentee**
-* Jason -> Jonathan
-* Jason -> Amy
-* Nam -> Michelle Xu
-* Michelle Xu -> Kyla
-* Michelle Xu -> Josephxpin
-
-
-#### Meetings
-Saturdays 1 pm, Myhal Basement
-
-Check the discord active_member's channel for up-to-date information. Meetings are in the Myhal Basement (Host: Jonathan). If meetings are canceled it will be announced Friday night or Saturday
