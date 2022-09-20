@@ -137,8 +137,3 @@ Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLj
 - Can be from any software related discipline
 - Makes general improvements to the software
 - Some understanding of communication systems and simulators
-
-#### Software Team Member
-- Can be from any discipline
-- Python coding experience
-- Role and specialization will be assigned later
