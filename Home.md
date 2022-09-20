@@ -1,10 +1,8 @@
 ### Welcome 
 - [Discord](https://discord.gg/h7pRRgzMng)
 - [Website](https://utrahumanoid.ca)
-- [Facebook](https://www.facebook.com/UTRARobosoccer/?ref=br_rs)
 - [Google Drive](https://drive.google.com/drive/u/0/folders/0B8OHQTLVTR6GTnlfRkFGZk5EQVU)
-- [Meeting Minutes](https://drive.google.com/drive/u/0/folders/0B11VBYB0FpPhSzRtMWpxU2k1aVU)
-- [Passwords and Access](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
+- [Passwords and Access Information](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
 
 ### Meetings
 **Saturdays 1 pm, Myhal Basement**
