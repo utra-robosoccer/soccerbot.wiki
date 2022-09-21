@@ -33,5 +33,5 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Localization Lead (2) - (Recruiting)
 * Computer Vision Lead (2) - (Recruiting)
 * Simulation Lead (2) - (Recruiting)
-* TBD - Edwin Chacko
+* TBD - Edwin Chacko, John Wolf
 
