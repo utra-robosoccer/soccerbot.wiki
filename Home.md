@@ -16,7 +16,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 ## Current People
 ##### Administrative Team
 * Executive Director - Amy Loh
-* VP Webmaster - Recruiting
+* Webmaster - Recruiting
 * VP External - Recruiting
 * VP Marketing - Recruiting
 
