@@ -22,7 +22,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 ##### Robot Team
 * Mechanical Lead - Michelle Xu
-* Mechanical Team Members - Alicia, Jinali
+* Mechanical Team Members - Alicia, Jinali, Tristan
 * Electrical and Embedded Lead (2) - Jeff (Recruiting)
 * Electrical and Embedded Team Members - (Recruiting)
 
