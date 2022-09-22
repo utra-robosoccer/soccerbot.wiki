@@ -83,26 +83,20 @@ Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLj
 ## Software Team
 
 #### Robot Software Lead
-- Can be from any software related discipline
-- Does the overall integration for all the software components,
-- Will be familiar in a wide range of topics (AI, Computer Vision, Control)
-- Will work on any component that needs working on
-- Work with Exec Dir to keep track of deadlines
+Does the overall integration for all the software components,
+- Will be familiar with a wide range of topics (AI, Computer Vision, Control)
+
 - Requirements
-  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+  - Can be from any software-related discipline
   - Python coding experience
-  - Strong motivation to work and an eagerness to learn
-  - Good ability to manage time.
 
 #### Strategy Lead
-- Can be from any software related discipline
+Converts robot and ball locations to goals for the robot to follow
 - Uses and learns reinforcement learning or other AI methods to coordinate team strategy
 - Works with robot communication to have effective team strategy
 - Requirements
-  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+  - Can be from any software-related discipline
   - Python coding experience
-  - Strong motivation to work and an eagerness to learn
-  - Good ability to manage time.
 
 #### Controls Lead
 - Can be from any software related discipline
