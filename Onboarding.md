@@ -73,7 +73,14 @@ I recommend doing the tutorials in the following order, in the middle of the tut
 - Accept the invitation link for the Robosoccer folder
 
 #### Learn the basics of Fusion 360
-- There are lists of Fusion 360 tutorials in the pinned messages in hardware support.
+- (Fusion Tutorial 1) https://www.youtube.com/watch?v=S6OUkn2Cksg
+- (Fusion Tutorial 2) https://www.youtube.com/watch?v=j-CKrG_VCl0
+- (Fusion Tutorial 4) https://www.youtube.com/watch?v=A5bc9c3S12g
+- (Fusion Tutorial 5) https://www.youtube.com/watch?v=HXRMzJWo0-Q
+- (Fusion Tutorial 6) https://www.youtube.com/watch?v=zS8dYA_Iluc
+- Beginner webinar - https://www.youtube.com/watch?v=VbSkwvZyU_0
+- Assemblies 1 - https://www.youtube.com/watch?v=HBJMgkzkaas
+- Assemblies 2 - https://www.youtube.com/watch?v=t41QmQszcbE
 
 #### Read the documentation of the robot, and get an overview of the design and the rules.
 - https://drive.google.com/drive/folders/1jEmxCBgA9EnplJdfefU6PDawssxL868T?usp=sharing
