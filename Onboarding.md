@@ -78,7 +78,7 @@ I recommend doing the tutorials in the following order, in the middle of the tut
 - (Fusion Tutorial 4) https://www.youtube.com/watch?v=A5bc9c3S12g
 - (Fusion Tutorial 5) https://www.youtube.com/watch?v=HXRMzJWo0-Q
 - (Fusion Tutorial 6) https://www.youtube.com/watch?v=zS8dYA_Iluc
-- Beginner webinar - https://www.youtube.com/watch?v=VbSkwvZyU_0
+- Beginner webinar (Optional) - https://www.youtube.com/watch?v=VbSkwvZyU_0
 - Assemblies 1 - https://www.youtube.com/watch?v=HBJMgkzkaas
 - Assemblies 2 - https://www.youtube.com/watch?v=t41QmQszcbE
 
