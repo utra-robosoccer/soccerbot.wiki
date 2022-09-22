@@ -83,51 +83,38 @@ Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLj
 ## Software Team
 
 #### Robot Software Lead
-Does the overall integration for all the software components,
-- Will be familiar with a wide range of topics (AI, Computer Vision, Control)
+Does the overall integration for all the software components.
 
-- Requirements
-  - Can be from any software-related discipline
-  - Python coding experience
+Requirements
+- Can be from any software-related discipline
+- Python coding experience
 
 #### Strategy Lead
-Converts robot and ball locations to goals for the robot to follow
-- Uses and learns reinforcement learning or other AI methods to coordinate team strategy
-- Works with robot communication to have effective team strategy
+Converts robot and ball locations to goals for the robot to follow using RL and other AI
 - Requirements
   - Can be from any software-related discipline
   - Python coding experience
 
 #### Controls Lead
-- Can be from any software related discipline
-- Uses and learns reinforcement learning and classical control and path planning techniques to improve walking and kicking, blocking and other actions
-- Basic understanding of controls is required
-- Requirements
-  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+Converts robot goal to motor angles using RL and classical control and path planning
+Requirements
+  - Basic understanding of controls is required
   - Python coding experience
-  - Strong motivation to work and an eagerness to learn
-  - Good ability to manage time.
 
 #### Localization Lead
-- Can be from any software related discipline
-- Basic understanding of geometry is required, can work with transformations
+Locates the robot's position using computer vision and localization techniques
 - Requirements
-  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+  - Basic understanding of probability and geometry is required
   - Python coding experience
-  - Strong motivation to work and an eagerness to learn
-  - Good ability to manage time.
 
-#### Computer Vision Lead
-- Can be from any software related discipline
-- Uses and learns neural networks or other deep learning techniques coupled with opencv to localize objects detected by the robot
-- Basic understanding of geometry is required
+#### Localization Lead
+Locates other robots and the ball using computer vision and neural networks
 - Requirements
-  - Note: Knowledge of algorithms is not required, as long as you have a motivation to learn
+  - Basic understanding of probability and geometry is required
   - Python coding experience
-  - Strong motivation to work and an eagerness to learn
-  - Good ability to manage time.
 
 #### Simulation Lead
-- Can be from any software related discipline
-- Makes general improvements to the software
-- Some understanding of communication systems and simulators
+Creates and improves the simulation environment for the software
+- Requirements
+  - Basic understanding of geometry and some understanding of communication systems and networks
+  - Python coding experience
