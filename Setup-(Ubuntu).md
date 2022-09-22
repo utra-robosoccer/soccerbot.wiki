@@ -16,9 +16,9 @@ Robot Software is quite CPU/GPU heavy and you need a lot of system resources to 
 - https://ubuntu.com/tutorials/create-a-usb-stick-on-windows
 - https://ubuntu.com/tutorials/create-a-usb-stick-on-macos
 - Ubuntu image to download https://releases.ubuntu.com/20.04/
-#### For Virtual Machine (D
+#### For Virtual Machine (Not recommended)
 - VM Emulator https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html
-- Ubuntu Desktop https://releases.ubuntu.com/20.04.4/ Download the Desktop image
+- Ubuntu Desktop https://releases.ubuntu.com/20.04/ Download the Desktop image
 - Make sure when you setup the Virtual Machine, move the .iso into the virtual machine files and also enable more CPU for the virtual machine. 50% of your CPU is good
 - Configuring Virtual Machine Hardware
   - After setting up a virtual machine on VMware, you can head to "Edit virtual machine settings" under the power button for your virtual machine. You can use the settings to dedicate certain resources such as RAM, storage, and video memory but the values will depend on your hardware.
