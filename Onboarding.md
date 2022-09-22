@@ -75,9 +75,9 @@ I recommend doing the tutorials in the following order, in the middle of the tut
 #### Learn the basics of Fusion 360
 - (Fusion Tutorial 1) https://www.youtube.com/watch?v=S6OUkn2Cksg
 - (Fusion Tutorial 2) https://www.youtube.com/watch?v=j-CKrG_VCl0
-- (Fusion Tutorial 4) https://www.youtube.com/watch?v=A5bc9c3S12g
-- (Fusion Tutorial 5) https://www.youtube.com/watch?v=HXRMzJWo0-Q
-- (Fusion Tutorial 6) https://www.youtube.com/watch?v=zS8dYA_Iluc
+- (Fusion Tutorial 3) https://www.youtube.com/watch?v=A5bc9c3S12g
+- (Fusion Tutorial 4) https://www.youtube.com/watch?v=HXRMzJWo0-Q
+- (Fusion Tutorial 5) https://www.youtube.com/watch?v=zS8dYA_Iluc
 - Beginner webinar (Optional) - https://www.youtube.com/watch?v=VbSkwvZyU_0
 - Assemblies 1 - https://www.youtube.com/watch?v=HBJMgkzkaas
 - Assemblies 2 - https://www.youtube.com/watch?v=t41QmQszcbE
