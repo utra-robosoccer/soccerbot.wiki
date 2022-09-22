@@ -16,7 +16,8 @@ https://drive.google.com/drive/folders/1hUPy1pwq4B5xdHVE6ktQOJ8fGUUyna55?usp=sha
   - Jpg format (300kb)
   - Email Vp Comm the image find contact here (https://skule.ca/humans)
 
-
+### Onboarding Strategy Document
+https://docs.google.com/document/d/1CzkZNB5BXiVFcNOxuOvck3932OhITNRQllAjEvLAloc/edit
 
 ### Onboarding Email
 Welcome to UTRA Robosoccer,
