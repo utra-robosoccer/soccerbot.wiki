@@ -23,8 +23,8 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 ##### Robot Team
 * Mechanical Lead (2) - Michelle Xu, (Recruiting)
 * Mechanical Team Members - Alicia, Jinali, Tristan
-* Electrical and Embedded Lead (2) - Jeff (Recruiting)
-* Electrical and Embedded Team Members - (Recruiting)
+* Electrical Lead(2) - Jeff (Recruiting)
+* Electrical Team Members - (Recruiting)
 
 ##### Software Team
 * Robot Software Lead (2) - Jonathan Spraggett, Jason Wang
@@ -33,5 +33,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Localization Lead (2) - (Recruiting)
 * Computer Vision Lead (2) - (Recruiting)
 * Simulation Lead (2) - (Recruiting)
+* Embedded Lead (2) - (Recruiting)
 * TBD - Edwin Chacko, John Wolf
 
