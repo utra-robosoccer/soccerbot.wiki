@@ -21,13 +21,13 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * VP Marketing - Recruiting
 
 ##### Robot Team
-* Mechanical Lead - Michelle Xu
+* Mechanical Lead (2) - Michelle Xu, (Recruiting)
 * Mechanical Team Members - Alicia, Jinali, Tristan
 * Electrical and Embedded Lead (2) - Jeff (Recruiting)
 * Electrical and Embedded Team Members - (Recruiting)
 
 ##### Software Team
-* Robot Software Lead - Jonathan Spraggett
+* Robot Software Lead (2) - Jonathan Spraggett, Jason Wang
 * Strategy Lead (2) - (Recruiting)
 * Controls Lead (2) - Gavin Gu
 * Localization Lead (2) - (Recruiting)
