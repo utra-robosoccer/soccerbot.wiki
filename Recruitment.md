@@ -84,37 +84,30 @@ Organizational Structure (https://docs.google.com/presentation/d/109oxu11AEvHkLj
 
 #### Robot Software Lead
 Does the overall integration for all the software components.
-
-Requirements
 - Can be from any software-related discipline
 - Python coding experience
 
 #### Strategy Lead
 Converts robot and ball locations to goals for the robot to follow using RL and other AI
-- Requirements
-  - Can be from any software-related discipline
-  - Python coding experience
+- Can be from any software-related discipline
+- Python coding experience
 
 #### Controls Lead
 Converts robot goal to motor angles using RL and classical control and path planning
-Requirements
-  - Basic understanding of controls is required
-  - Python coding experience
+- Basic understanding of controls is required
+- Python coding experience
 
 #### Localization Lead
 Locates the robot's position using computer vision and localization techniques
-- Requirements
-  - Basic understanding of probability and geometry is required
-  - Python coding experience
+- Basic understanding of probability and geometry is required
+- Python coding experience
 
 #### Localization Lead
 Locates other robots and the ball using computer vision and neural networks
-- Requirements
   - Basic understanding of probability and geometry is required
   - Python coding experience
 
 #### Simulation Lead
 Creates and improves the simulation environment for the software
-- Requirements
-  - Basic understanding of geometry and some understanding of communication systems and networks
-  - Python coding experience
+- Basic understanding of geometry and some understanding of communication systems and networks
+- Python coding experience
