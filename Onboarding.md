@@ -66,6 +66,8 @@ I recommend doing the tutorials in the following order, in the middle of the tut
     - Understanding Soccerbot Code 3 - Localization Pipeline https://youtu.be/JwFqQIDc-Jc
     - Understanding Soccerbot Code 4 - Strategy Pipeline https://youtu.be/dp2z-O_6g1s
     - Understanding Soccerbot Code 5 - Control Pipeline https://youtu.be/h_SGoccqtUI
+    - Understanding Soccerbot Code 6 - Object Detection https://youtu.be/pjOoMTzA_8E
+
 
 ## Mechanical Onboarding
 #### Get Fusion 360
