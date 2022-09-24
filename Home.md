@@ -27,7 +27,9 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Electrical Team Members - (Recruiting)
 
 ##### Software Team
-* Robot Software Lead (2) - Jonathan Spraggett, Jason Wang
+* Robot Software Lead (2) 
+  - Jonathan Spraggett [Book a meeting](https://calendar.google.com/calendar/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ))
+  - Jason Wang
 * Strategy Lead (2) - (Recruiting)
 * Controls Lead (2) - Gavin Gu
 * Localization Lead (2) - (Recruiting)
