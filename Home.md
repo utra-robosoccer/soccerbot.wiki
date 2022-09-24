@@ -35,6 +35,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Localization Lead (2) - (Recruiting)
 * Computer Vision Lead (2) - (Recruiting)
   - Nam Nguyen [Book a meeting](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
+  - Joanne
 * Simulation Lead (2) - (Recruiting)
 * Embedded Lead (2) - (Recruiting)
 * TBD - Edwin Chacko, John Wolf
