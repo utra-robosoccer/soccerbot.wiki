@@ -57,7 +57,7 @@ I recommend doing the tutorials in the following order, in the middle of the tut
     - Git Tutorial 4 - How to deal with submodules [git submodule ...] https://youtu.be/_ZDveRCPKuA
     - Git Tutorial 5 - I fucked up, now what do I do, [git stash, clean, reset, revert]  https://youtu.be/Z9gMd4_ADqc
     - Docker Introduction - https://youtu.be/_dfLOzuIg2o
-    - Docker Tutorial 1 - Dockerfile, docker images, layer caching, debugging docker builds (TODO)
+    - Docker Tutorial 1 - Dockerfile, docker images, layer caching, debugging docker builds - https://youtu.be/Txf8Clu2qkY
     - Docker Tutorial 2 - Docker Compose, Docker Compose inheritance (TODO)
     - Docker Tutorial 3 - Debugging with docker (TODO)
     - Sample Virtual Competition From last year - Starkit vs MRL-HSL https://youtu.be/_9q26QjDluw
