@@ -11,6 +11,7 @@ docker image ls # list all of the docker images that are built
 docker rm $(docker ps -aq) # Remove all not running docker containers
 docker stop $(docker ps -aq) # Stop all not running docker containers
 docker system prune --all # Delete all docker images
+docker run -it <docker image id> bash # Start a docker image as a container
 docker exec -it <docker image id> bash # SSH into a docker image to see whats going on inside it
 docker tag old_image_name new_image_name
 
