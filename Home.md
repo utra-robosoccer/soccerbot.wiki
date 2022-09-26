@@ -14,6 +14,8 @@ We are always accepting people to join our team from any field and any disciplin
 https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 ## Current People
+[Detailed Team Member Information](https://docs.google.com/spreadsheets/d/1G8NfZtlObvJ95pt9xNTpRNiM2Nlu8lepTCf7Jh9sGIY/edit?usp=sharing)
+
 ##### Administrative Team
 * Executive Director - Amy Loh
 * Webmaster - Recruiting
@@ -27,6 +29,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Electrical Team Members - (Recruiting)
 
 ##### Software Team
+
 * Robot Software Lead (2) 
   - Jonathan Spraggett [Book a meeting](https://calendar.google.com/calendar/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
   - Jason Wang [Book a meeting](https://calendar.app.google/vwNDDQHFr2SZZF9d7)
@@ -41,4 +44,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Nicholas Au
 * Embedded Lead (2) - (Recruiting)
 * TBD - Edwin Chacko, John Wolf
+
+
 
