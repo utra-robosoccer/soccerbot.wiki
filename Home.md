@@ -34,13 +34,14 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Jonathan Spraggett [Book a meeting](https://calendar.google.com/calendar/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
   - Jason Wang [Book a meeting](https://calendar.app.google/vwNDDQHFr2SZZF9d7)
 * Strategy Lead (2) - (Recruiting)
-* Controls Lead (2) - Gavin Gu
+* Controls Lead (2) - (Recruiting)
+  - Gavin Gu
 * Localization Lead (2) - (Recruiting)
 * Computer Vision Lead (2) - (Recruiting)
   - Nam Nguyen [Book a meeting](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
   - Joanne
   - Cathy
-* Simulation Lead (2)
+* Simulation Lead (2) - (Recruiting)
   - Nicholas Au
 * Embedded Lead (2) - (Recruiting)
 * TBD - Edwin Chacko, John Wolf, Victor, Kate, Vraj, Frank Lu, Daniel Chen
