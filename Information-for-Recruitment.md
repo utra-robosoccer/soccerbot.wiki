@@ -33,16 +33,16 @@ Just a reminder to please book a meeting with me so we can chat and get to know 
 I will soon pair you with a mentor and then assign you a role in the team.
 
 ### Onboarding Process for software
-##### First day
+##### First week
 - Make sure they have completed the General Onboarding https://github.com/utra-robosoccer/soccerbot/wiki/Onboarding
 - Make sure to add them on github and provide all credentials
 - Introduce the team (home page)
 - Add them on discord, assign role as Software and ask them to introduce themselves in active member's channel
 - Explain discord channels and active-members channel
-- Instruct them to complete the entire software onboarding process
+- Instruct them to complete the entire software onboarding process by the first week
 
-##### Second day
-- Group pairings, once they decided on a team add their role in the wiki here (https://github.com/utra-robosoccer/soccerbot/wiki)
+##### Second week
+- Put people into subsystem groups, once they decided on a team add their role in the wiki here (https://github.com/utra-robosoccer/soccerbot/wiki)
 - Ask someone in the group to be the group lead and set up a meeting inviting you
 - Going through the code and getting familiar with git issues
   - Read the entire subsection of the code, then for the next week create a google slides/powerpoint presentation with the following slides
@@ -54,4 +54,14 @@ I will soon pair you with a mentor and then assign you a role in the team.
      - Do not make any changes to the actual code, unless you see an obvious error
   - Create 5 issues with the code, anywhere you have trouble understanding a code, right-click the code, open in github, and create a new issue and add it to the soccerbot project. Ask the questions in the meeting for the next week
 
- 
+##### Third week
+- Add all the issues on the GitHub projects
+- Among the issues on the GitHub projects, ask members to pick 
+  - A short-term issue that can be solved in less than a week
+  - Pick the long-term issue/project that needs to be completed within the semester
+    - Split the long-term issue into subtasks
+    - Assign different members the subtasks
+    - Add a completion date for each of the subtasks
+
+### Unonboarding process for software
+- 
