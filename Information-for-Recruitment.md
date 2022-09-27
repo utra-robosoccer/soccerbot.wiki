@@ -31,3 +31,27 @@ Just a reminder that this is the onboarding page, make sure you do the General o
 Just a reminder to please book a meeting with me so we can chat and get to know each other. If you have already booked, you don't need to book again. https://calendar.app.google/sNj6gNuEVXdHZQnj7
 
 I will soon pair you with a mentor and then assign you a role in the team.
+
+### Onboarding Process for software
+##### First day
+- Make sure they have completed the General Onboarding https://github.com/utra-robosoccer/soccerbot/wiki/Onboarding
+- Make sure to add them on github and provide all credentials
+- Introduce the team (home page)
+- Add them on discord, assign role as Software and ask them to introduce themselves in active member's channel
+- Explain discord channels and active-members channel
+- Instruct them to complete the entire software onboarding process
+
+##### Second day
+- Group pairings, once they decided on a team add their role in the wiki here (https://github.com/utra-robosoccer/soccerbot/wiki)
+- Ask someone in the group to be the group lead and set up a meeting inviting you
+- Going through the code
+  - Read the entire subsection of the code, then for the next week create a google slides/powerpoint presentation with the following slides
+     - Inheritance structure of the code (see [UML diagram](https://en.wikipedia.org/wiki/Class_diagram))
+     - Flow chart of the code see [Flow Chart](https://en.wikipedia.org/wiki/Flowchart)
+  - While going through the code, create a Pull Request with the following fixes
+     - Remove all unnecessary imports
+     - Fix any typos and bad docstring
+     - Do not make any changes to the actual code, unless you see an obvious error
+  - Create 5 issues with the code, anywhere you have trouble understanding a code, right-click the code, open in github, and create a new issue and add it to the soccerbot project. Ask the questions in the meeting for the next week
+
+ 
