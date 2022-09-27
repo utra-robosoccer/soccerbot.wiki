@@ -64,4 +64,5 @@ I will soon pair you with a mentor and then assign you a role in the team.
     - Add a completion date for each of the subtasks
 
 ### Unonboarding process for software
-- 
+- Create a meeting with the lead for the team explaining your reason to leave the team
+- Fill out this form https://forms.gle/RSD66acjBmF1Qk98A. It will ask you do add yourself as an alumni and remove yourself from the team member's page
