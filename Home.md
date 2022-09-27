@@ -3,7 +3,8 @@
 - [Website](https://utrahumanoid.ca)
 - [Google Drive](https://drive.google.com/drive/u/0/folders/0B8OHQTLVTR6GTnlfRkFGZk5EQVU)
 - [Passwords and Access Information](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
-
+- [Software Architecture]
+(https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing)
 ### Meetings
 **Saturdays 1 pm, Myhal Basement**
 
