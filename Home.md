@@ -22,7 +22,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * VP External - Recruiting
 * VP Marketing - Recruiting
 
-##### Robot Team
+##### Hardware/Robot Team
 * Mechanical Lead (2) - Michelle Xu, (Recruiting)
 * Mechanical Team Members - Alicia, Jinali, Tristan
 * Electrical Lead(2) - Jeff (Recruiting)
