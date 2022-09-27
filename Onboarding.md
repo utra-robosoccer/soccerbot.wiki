@@ -23,7 +23,7 @@
 - Ask your mentor to give you an access token for docker
 
 #### Learning and setting up the software
-I recommend doing the tutorials in the following order, in the middle of the tutorials it will show you how to setup the code. _You can skip any videos_ if you already know it (etc git, ros)
+I recommend doing the tutorials and readings in the following order, in the middle of the tutorials it will show you how to setup the code. _You can skip any videos_ if you already know it (etc git, ros)
 
 - Video Tutorials (Complete playlist https://youtube.com/playlist?list=PLLgA_SIipbdwj_D7oYs_murQf_kxABOB2)
     - Introduction and Welcome - https://youtu.be/rnRYIpMj38o
