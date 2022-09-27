@@ -44,7 +44,7 @@ I will soon pair you with a mentor and then assign you a role in the team.
 ##### Second day
 - Group pairings, once they decided on a team add their role in the wiki here (https://github.com/utra-robosoccer/soccerbot/wiki)
 - Ask someone in the group to be the group lead and set up a meeting inviting you
-- Going through the code
+- Going through the code and getting familiar with git issues
   - Read the entire subsection of the code, then for the next week create a google slides/powerpoint presentation with the following slides
      - Inheritance structure of the code (see [UML diagram](https://en.wikipedia.org/wiki/Class_diagram))
      - Flow chart of the code see [Flow Chart](https://en.wikipedia.org/wiki/Flowchart)
