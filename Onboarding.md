@@ -35,6 +35,7 @@ I recommend doing the tutorials in the following order, in the middle of the tut
     - Real World Competition Bangkok 2022 - CITBrains vs Rhoban https://youtu.be/zXyxvgWSAdQ
     - Robot Concepts - Rotations and Quaternions - https://youtu.be/zjMuIxRvygQ
     - Robot Concepts - Transformation matrices in robotics - https://youtu.be/4Y1_y9DI_Hw
+    - Ubuntu Terminal Tutorial - https://www.youtube.com/watch?v=vhZLTp6N4XA
     - Pycharm Tutorial 1 - https://youtu.be/56bPIGf4us0
     - Pycharm Tutorial 2 (Debugging) - https://youtu.be/sRGpvbhOhQs
     - Python OOP 1 - Intro - https://youtu.be/v_Jp11xqCzg
