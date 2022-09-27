@@ -43,7 +43,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Simulation Lead (2)
   - Nicholas Au
 * Embedded Lead (2) - (Recruiting)
-* TBD - Edwin Chacko, John Wolf, Victor, KAte
+* TBD - Edwin Chacko, John Wolf, Victor, Kate
 
 
 
