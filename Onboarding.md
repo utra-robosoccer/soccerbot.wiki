@@ -33,6 +33,8 @@ Please doing the tutorials and readings in the following suggested order, in the
     - Ubuntu Basics - Terminal Navigation - https://www.youtube.com/watch?v=vhZLTp6N4XA
     - Ubuntu Basics - Vim - https://www.youtube.com/watch?v=ggSyF1SVFr4
     - Ubuntu Basics - SSH - https://www.youtube.com/watch?v=v45p_kJV9i4
+    - Ubuntu Basics - Python packaging https://www.youtube.com/watch?v=aEB_EcgTiQo
+    - Ubuntu Basics - Apt https://www.youtube.com/watch?v=ECWKViCaI_A
     - ROS Reading 1 (Read Tutorial 1-2) -  http://wiki.ros.org/ROS/Tutorials
     - Pycharm Tutorial 1 - https://youtu.be/56bPIGf4us0
     - Pycharm Tutorial 2 (Debugging) - https://youtu.be/sRGpvbhOhQs
