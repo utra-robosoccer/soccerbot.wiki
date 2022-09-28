@@ -35,6 +35,7 @@ I will soon pair you with a mentor and then assign you a role in the team.
 ### Onboarding Process for software
 ##### First week
 - Make sure they have completed the General Onboarding https://github.com/utra-robosoccer/soccerbot/wiki/Onboarding
+- Mark them as met by bolding their name (https://docs.google.com/spreadsheets/d/1G8NfZtlObvJ95pt9xNTpRNiM2Nlu8lepTCf7Jh9sGIY/edit#gid=330974925)
 - Make sure to add them on github and provide all credentials
 - Introduce the team (home page)
 - Add them on discord, assign role as Software and ask them to introduce themselves in active member's channel
