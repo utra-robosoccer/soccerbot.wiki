@@ -60,7 +60,7 @@ I will soon pair you with a mentor and then assign you a role in the team.
 - Among the issues on the GitHub projects, ask members to pick 
   - A short-term issue that can be solved in less than a week
   - Pick the long-term issue/project that needs to be completed within the semester
-    - Split the long-term issue into subtasks
+    - Split the long-term project into subtasks
     - Assign different members the subtasks
     - Add a completion date for each of the subtasks
 
