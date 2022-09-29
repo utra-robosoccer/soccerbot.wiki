@@ -53,7 +53,7 @@ I will soon pair you with a mentor and then assign you a role in the team.
      - Remove all unnecessary imports
      - Fix any typos and bad docstring
      - Do not make any changes to the actual code, unless you see an obvious error
-  - Create 5 issues with the code, anywhere you have trouble understanding a code, right-click the code, open in github, and create a new issue and add it to the soccerbot project. Ask the questions in the meeting for the next week
+  - Create 5 TODO/issues with the code, you can find the TODO's marked in the project, anywhere you have trouble understanding a code, right-click the code, open in github, and create a new issue and add it to the soccerbot project. Ask the questions in the meeting for the next week
 
 ##### Third week
 - Add all the issues on the GitHub projects
