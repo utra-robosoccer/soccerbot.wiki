@@ -18,7 +18,7 @@ sudo usermod -aG docker $USER
 echo "export COMPOSE_DOCKER_CLI_BUILD=1" >> ~/.bashrc
 echo "export DOCKER_BUILDKIT=1" >> ~/.bashrc
 
-# Log in and log back out
+# At this point you MUST Log in and log back out for the permission settings for docker to work
 ```
 
 #### Install docker NVIDIA tools
