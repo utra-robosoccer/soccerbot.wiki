@@ -14,6 +14,3 @@
 6. Can the battery be replaced easily and efficiently
 7. If a cable breaks within the torso how easy is it to debug it, do we have to take apart the entire robot just to debug a single cable
 8. Where are the antennas going to be
-
-### Current Issues
-https://docs.google.com/document/d/1v9_0eAL_0j_rXhatdg2tMEq1BrNS7GckZD8pKp7Gfog/edit?usp=sharing
