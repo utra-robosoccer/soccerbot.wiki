@@ -97,6 +97,16 @@ Please doing the tutorials and readings in the following suggested order, in the
 - Assemblies 1 - https://www.youtube.com/watch?v=HBJMgkzkaas
 - Assemblies 2 - https://www.youtube.com/watch?v=t41QmQszcbE
 
-## Leadership/Project Management Onboarding
+#### Optional
+
+- Inspiration for mechanical design 
+  - https://cad.onshape.com/documents/8c6aa9a8917f764cb7039c2d/w/af71e5083243affec9ac82a8/e/e42d9814ef6f704f62b6758c
+  - https://cad.onshape.com/documents/41654e89e61a392d020b728c/w/d555ceec170d351622b789de/e/4c9a04a707c36ac7ad2ca0f8
+  - https://github.com/citbrains/SUSTAINA-OP
+  - https://docs.google.com/spreadsheets/d/1ECw1uBIZzGKDpe6Ha7dLHuoZp3Pj9tPpAxSt-wzEHno/edit#gid=0
+  - https://viewer.autodesk.com/id/dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3Q6YTM2MHZpZXdlci90NjM3OTQwMTQ0MDQyMzMxNzk5XzlmMzI1OTFmLTRhODEtNGYzNy1hZDY1LTNmOTU3MmRlNTQyMS5jb2xsYWJvcmF0aW9u?sheetId=ZDY3OTY3NGYtODRkMy00Yzk0LWEwN2QtMjJhN2Q3ODQ2Mjgy 
+
+
+## Leadership Onboarding
 - Read through and go through the list of issues in the tasks and make sure you understand them completely or ask someone who knows about the issues (etc past leads) - https://github.com/utra-robosoccer/soccerbot/projects
 - Understand prioritization from Eisenhower matrix - https://www.youtube.com/watch?v=tT89OZ7TNwc
