@@ -81,13 +81,14 @@ Please doing the tutorials and readings in the following suggested order, in the
 
 
 ## Mechanical Onboarding
+**Videos and readings**
 - Real World Competition Bangkok 2022 - CITBrains vs Rhoban https://youtu.be/zXyxvgWSAdQ
 - Go through the documents in https://github.com/utra-robosoccer/soccerbot/wiki/Mechanical
 - Do a quick skim over the rulebook (https://humanoid.robocup.org/materials/rules/)
 - Look through main mechanical google drive https://drive.google.com/drive/folders/1jEmxCBgA9EnplJdfefU6PDawssxL868T?usp=sharing
 - Watch Project Management and Issues on GitHub and how to use GitHub effectively https://youtu.be/r4YVn-LnFk0
 
-#### Learn the basics of Fusion 360
+**Learn the basics of Fusion 360**
 - Download student Fusion 360 with UofT student account for free (https://www.autodesk.com/campaigns/education/fusion-360)
 - Accept the invitation link for the Robosoccer folder from the project manager
 - (Fusion Tutorial 1) https://www.youtube.com/watch?v=S6OUkn2Cksg
@@ -99,14 +100,12 @@ Please doing the tutorials and readings in the following suggested order, in the
 - Assemblies 1 - https://www.youtube.com/watch?v=HBJMgkzkaas
 - Assemblies 2 - https://www.youtube.com/watch?v=t41QmQszcbE
 
-#### Optional
-
-- Inspiration for mechanical design 
-  - https://cad.onshape.com/documents/8c6aa9a8917f764cb7039c2d/w/af71e5083243affec9ac82a8/e/e42d9814ef6f704f62b6758c
-  - https://cad.onshape.com/documents/41654e89e61a392d020b728c/w/d555ceec170d351622b789de/e/4c9a04a707c36ac7ad2ca0f8
-  - https://github.com/citbrains/SUSTAINA-OP
-  - https://docs.google.com/spreadsheets/d/1ECw1uBIZzGKDpe6Ha7dLHuoZp3Pj9tPpAxSt-wzEHno/edit#gid=0
-  - https://viewer.autodesk.com/id/dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3Q6YTM2MHZpZXdlci90NjM3OTQwMTQ0MDQyMzMxNzk5XzlmMzI1OTFmLTRhODEtNGYzNy1hZDY1LTNmOTU3MmRlNTQyMS5jb2xsYWJvcmF0aW9u?sheetId=ZDY3OTY3NGYtODRkMy00Yzk0LWEwN2QtMjJhN2Q3ODQ2Mjgy 
+**Inspiration from other teams**
+- https://cad.onshape.com/documents/8c6aa9a8917f764cb7039c2d/w/af71e5083243affec9ac82a8/e/e42d9814ef6f704f62b6758c
+- https://cad.onshape.com/documents/41654e89e61a392d020b728c/w/d555ceec170d351622b789de/e/4c9a04a707c36ac7ad2ca0f8
+- https://github.com/citbrains/SUSTAINA-OP
+- https://docs.google.com/spreadsheets/d/1ECw1uBIZzGKDpe6Ha7dLHuoZp3Pj9tPpAxSt-wzEHno/edit#gid=0
+- https://viewer.autodesk.com/id/dXJuOmFkc2sub2JqZWN0czpvcy5vYmplY3Q6YTM2MHZpZXdlci90NjM3OTQwMTQ0MDQyMzMxNzk5XzlmMzI1OTFmLTRhODEtNGYzNy1hZDY1LTNmOTU3MmRlNTQyMS5jb2xsYWJvcmF0aW9u?sheetId=ZDY3OTY3NGYtODRkMy00Yzk0LWEwN2QtMjJhN2Q3ODQ2Mjgy 
 
 
 ## Leadership Onboarding
