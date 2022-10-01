@@ -108,6 +108,9 @@ Please doing the tutorials and readings in the following suggested order, in the
 
 
 ## Leadership Onboarding
+- Obtain access to all the passwords document from the previous lead
+- Go through the list of team members, see the Detailed Team Member Information link and know who is in your team. Meet with everyone and get to know each other
+  - https://github.com/utra-robosoccer/soccerbot/wiki
 - Read through and go through the list of issues in the tasks and make sure you understand them completely or ask someone who knows about the issues (etc past leads) - https://github.com/utra-robosoccer/soccerbot/projects
   - Issues in the projects are linked to issues on the issue page in github (https://github.com/utra-robosoccer/soccerbot/issues)
 - Understand prioritization from Eisenhower matrix - https://www.youtube.com/watch?v=tT89OZ7TNwc
