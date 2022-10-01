@@ -14,14 +14,16 @@
   * Github mobile app (software only) (so that you can see PRs and respond to github review requests)
 
 ## Software Onboarding
-#### Getting a computer and the right accounts
+**Getting a computer and the right accounts**
+
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
   - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/)
   - Download and login to discord on your computer and set it to autostart on login
 - You need a github account, if not create one, and after that ask your mentor to add you to the utra organization (https://github.com/orgs/utra-robosoccer/teams/utra)
 - You need a discord account, after downloading the discord app, log in with that account and keep discord on so we can contact you through discord
 
-#### Learning and setting up the software
+**Learning and setting up the software**
+
 Please doing the tutorials and readings in the following suggested order, in the middle of the tutorials it will show you how to setup the code. If you watch the playlist don't forget to do the readings in between as well. You can skip any videos_ if you already know it (etc git, ros)
 
 - Video Tutorials (Complete playlist https://youtube.com/playlist?list=PLLgA_SIipbdwj_D7oYs_murQf_kxABOB2)
