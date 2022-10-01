@@ -79,6 +79,7 @@ Please doing the tutorials and readings in the following suggested order, in the
 
 
 ## Mechanical Onboarding
+- Real World Competition Bangkok 2022 - CITBrains vs Rhoban https://youtu.be/zXyxvgWSAdQ
 - Go through the documents in https://github.com/utra-robosoccer/soccerbot/wiki/Mechanical
 - Do a quick skim over the rulebook (https://humanoid.robocup.org/materials/rules/)
 - Look through main mechanical google drive https://drive.google.com/drive/folders/1jEmxCBgA9EnplJdfefU6PDawssxL868T?usp=sharing
@@ -95,3 +96,7 @@ Please doing the tutorials and readings in the following suggested order, in the
 - Beginner webinar (Optional) - https://www.youtube.com/watch?v=VbSkwvZyU_0
 - Assemblies 1 - https://www.youtube.com/watch?v=HBJMgkzkaas
 - Assemblies 2 - https://www.youtube.com/watch?v=t41QmQszcbE
+
+## Leadership/Project Management Onboarding
+- Read through and go through the list of issues in the tasks and make sure you understand them completely or ask someone who knows about the issues (etc past leads) - https://github.com/utra-robosoccer/soccerbot/projects
+- Understand prioritization from Eisenhower matrix - https://www.youtube.com/watch?v=tT89OZ7TNwc
