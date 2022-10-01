@@ -34,8 +34,6 @@ I will soon pair you with a mentor and then assign you a role in the team.
 
 ### Onboarding Process for software
 
-![image](https://user-images.githubusercontent.com/2901616/193401937-e35a8eb9-590b-415e-85d2-9dd7a3c2fa6c.png)
-
 ##### First week
 - Make sure they have completed the General Onboarding https://github.com/utra-robosoccer/soccerbot/wiki/Onboarding
 - Mark them as met by bolding their name (https://docs.google.com/spreadsheets/d/1G8NfZtlObvJ95pt9xNTpRNiM2Nlu8lepTCf7Jh9sGIY/edit#gid=330974925)
