@@ -88,6 +88,7 @@ Please doing the tutorials and readings in the following suggested order, in the
 - Do a quick skim over the rulebook (https://humanoid.robocup.org/materials/rules/)
 - Look through main mechanical google drive https://drive.google.com/drive/folders/1jEmxCBgA9EnplJdfefU6PDawssxL868T?usp=sharing
 - Watch Project Management and Issues on GitHub and how to use GitHub effectively https://youtu.be/r4YVn-LnFk0
+- Skim through the current list of hardware issues https://github.com/orgs/utra-robosoccer/projects/10
 
 **Learn the basics of Fusion 360**
 - Download student Fusion 360 with UofT student account for free (https://www.autodesk.com/campaigns/education/fusion-360)
