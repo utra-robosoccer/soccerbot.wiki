@@ -78,6 +78,7 @@ Please doing the tutorials and readings in the following suggested order, in the
         - Do a quick skim over the rulebook (https://humanoid.robocup.org/materials/rules/)
         - Understanding Soccerbot Code 4 - Strategy Pipeline https://youtu.be/dp2z-O_6g1s
         - Understanding Soccerbot Code 5 - Control Pipeline https://youtu.be/h_SGoccqtUI
+    - Skim through the current list of issues with software https://github.com/orgs/utra-robosoccer/projects/8
 
 
 ## Mechanical Onboarding
