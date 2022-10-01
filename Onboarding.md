@@ -3,9 +3,10 @@
   _**All communication will be on discord so if you are not active, then there is no way to communicate with the team**_
   * Join the following discord channels
   * Main UTRA Robosoccer discord https://discord.gg/UuVE5G7
+    * Change your nickname to your actual name
   * Webots discord (for webots questions) https://discord.gg/Vf8JrBYcN9
   * Robocup discord https://discord.gg/ymGbhwXWEw
-  * Change your nickname to your actual name
+    * Change your nickname to [UTRA] Actual Name
 * Click here to book a meeting with Jason to introduce yourself (https://calendar.app.google/sNj6gNuEVXdHZQnj7)
 * Read our team history on our website https://utra-robosoccer.github.io/soccerbot/
 * Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
