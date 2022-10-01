@@ -102,7 +102,7 @@ Please doing the tutorials and readings in the following suggested order, in the
 - Assemblies 1 - https://www.youtube.com/watch?v=HBJMgkzkaas
 - Assemblies 2 - https://www.youtube.com/watch?v=t41QmQszcbE
 
-**Inspiration from other teams**
+**Look at CAD designs from other teams**
 - https://cad.onshape.com/documents/8c6aa9a8917f764cb7039c2d/w/af71e5083243affec9ac82a8/e/e42d9814ef6f704f62b6758c
 - https://cad.onshape.com/documents/41654e89e61a392d020b728c/w/d555ceec170d351622b789de/e/4c9a04a707c36ac7ad2ca0f8
 - https://github.com/citbrains/SUSTAINA-OP
