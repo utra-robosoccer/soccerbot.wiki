@@ -79,11 +79,14 @@ Please doing the tutorials and readings in the following suggested order, in the
 
 
 ## Mechanical Onboarding
-#### Get Fusion 360
-- Download student Fusion 360 with UofT student account for free (https://www.autodesk.com/campaigns/education/fusion-360)
-- Accept the invitation link for the Robosoccer folder
+- Go through the documents in https://github.com/utra-robosoccer/soccerbot/wiki/Mechanical
+- Do a quick skim over the rulebook (https://humanoid.robocup.org/materials/rules/)
+- Look through main mechanical google drive https://drive.google.com/drive/folders/1jEmxCBgA9EnplJdfefU6PDawssxL868T?usp=sharing
+- Watch Project Management and Issues on GitHub and how to use GitHub effectively https://youtu.be/r4YVn-LnFk0
 
 #### Learn the basics of Fusion 360
+- Download student Fusion 360 with UofT student account for free (https://www.autodesk.com/campaigns/education/fusion-360)
+- Accept the invitation link for the Robosoccer folder from the project manager
 - (Fusion Tutorial 1) https://www.youtube.com/watch?v=S6OUkn2Cksg
 - (Fusion Tutorial 2) https://www.youtube.com/watch?v=j-CKrG_VCl0
 - (Fusion Tutorial 3) https://www.youtube.com/watch?v=A5bc9c3S12g
@@ -92,7 +95,3 @@ Please doing the tutorials and readings in the following suggested order, in the
 - Beginner webinar (Optional) - https://www.youtube.com/watch?v=VbSkwvZyU_0
 - Assemblies 1 - https://www.youtube.com/watch?v=HBJMgkzkaas
 - Assemblies 2 - https://www.youtube.com/watch?v=t41QmQszcbE
-
-#### Read the documentation of the robot, and get an overview of the design and the rules.
-- https://drive.google.com/drive/folders/1jEmxCBgA9EnplJdfefU6PDawssxL868T?usp=sharing
-
