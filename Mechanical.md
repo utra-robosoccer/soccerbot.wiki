@@ -4,6 +4,7 @@
 - List of Materials and Parts and Cost of entire robot (https://docs.google.com/spreadsheets/d/1f50n-Cb1WvxPsNqFFJosX_BVSa4P3GokcGwf14dQwMk/edit#gid=0)
 - Mechanical Design Spec https://docs.google.com/document/d/12NObuCet2QOMFk199p7RQQ_puPuqh6UeXVkCfcik1J8/edit
 - Joint Angle https://docs.google.com/spreadsheets/d/1KgIYwm3fNen8yjLEa-FEWq-GnRUnBjyg4z64nZ2uBv8/edit#gid=0
+- Passing Criterion https://docs.google.com/spreadsheets/d/1ECw1uBIZzGKDpe6Ha7dLHuoZp3Pj9tPpAxSt-wzEHno/edit#gid=0
 
 ### Lessons Learned from previous years
 1. Are all the screws reachable from a screwdriver
