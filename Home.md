@@ -46,6 +46,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Simulation/CI Lead (2) - (Recruiting)
   - Nicholas Au
 * Embedded Lead (2) - (Recruiting)
+  - Aaron Lio
 * TBD - Edwin Chacko, John Wolf, Victor, Kate, Vraj, Frank Lu, Daniel Chen
 
 
