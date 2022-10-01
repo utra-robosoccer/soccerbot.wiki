@@ -110,3 +110,4 @@ Please doing the tutorials and readings in the following suggested order, in the
 ## Leadership Onboarding
 - Read through and go through the list of issues in the tasks and make sure you understand them completely or ask someone who knows about the issues (etc past leads) - https://github.com/utra-robosoccer/soccerbot/projects
 - Understand prioritization from Eisenhower matrix - https://www.youtube.com/watch?v=tT89OZ7TNwc
+- Scrum - https://www.youtube.com/watch?v=2Vt7Ik8Ublw
