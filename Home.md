@@ -37,6 +37,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Jason Wang [Book a meeting](https://calendar.app.google/vwNDDQHFr2SZZF9d7)
 * Strategy Lead (2) - (Recruiting)
   - Daniel Chen
+  - Kate
 * Controls Lead (2) - (Recruiting)
   - Gavin Gu
 * Localization Lead (2) - (Recruiting)
@@ -49,7 +50,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Nicholas Au
 * Embedded Lead (2) - (Recruiting)
   - Aaron Lio
-* TBD - Edwin Chacko, John Wolf, Victor, Kate, Frank Lu
+* TBD - Edwin Chacko, John Wolf, Victor, Frank Lu
 
 
 
