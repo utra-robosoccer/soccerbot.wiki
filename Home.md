@@ -40,6 +40,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Kate
 * Controls Lead (2) - (Recruiting)
   - Gavin Gu
+  - Edward Li
 * Localization Lead (2) - (Recruiting)
   - Vraj
 * Computer Vision Lead (2) - (Recruiting)
