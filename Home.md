@@ -44,7 +44,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Localization Lead (2) - (Recruiting)
   - Vraj
 * Computer Vision Lead (2) - (Recruiting)
-  - Nam Nguyen [Book a meeting](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
+  - Nam Nguyen (Mentor) [Book a meeting](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
   - Joanne
   - Cathy (Ruoheng)
 * Simulation/CI Lead (2) - (Recruiting)
