@@ -6,8 +6,6 @@ Basic docker commands
 ```bash
 docker system prune # Clean everything
 
-docker ps # list all of the docker containers that are running
-
 # Images
 docker system prune --all # Delete all docker images
 docker pull <docker image name> # Pull a docker image
@@ -16,6 +14,7 @@ docker image ls # list all of the docker images that are built
 docker run -it <docker image id> bash # Start a docker image as a container
 
 # Containers
+docker ps # list all of the docker containers that are running
 docker rm $(docker ps -aq) # Remove all not running docker containers
 docker stop $(docker ps -aq) # Stop all not running docker containers
 docker exec -it <docker image id> bash # SSH into a docker image to see whats going on inside it
