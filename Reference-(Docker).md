@@ -7,15 +7,20 @@ Basic docker commands
 docker system prune # Clean everything
 
 docker ps # list all of the docker containers that are running
+
+# Images
+docker system prune --all # Delete all docker images
 docker pull <docker image name> # Pull a docker image
+docker tag old_image_name new_image_name
 docker image ls # list all of the docker images that are built
+docker run -it <docker image id> bash # Start a docker image as a container
+
+# Containers
 docker rm $(docker ps -aq) # Remove all not running docker containers
 docker stop $(docker ps -aq) # Stop all not running docker containers
-docker system prune --all # Delete all docker images
-docker run -it <docker image id> bash # Start a docker image as a container
 docker exec -it <docker image id> bash # SSH into a docker image to see whats going on inside it
-docker tag old_image_name new_image_name
 
+# Docker compose
 docker-compose build # Build all docker images
 docker-compose pull # Takes images from dockerhub
 docker-compose push # Push all docker
