@@ -7,10 +7,10 @@ Basic docker commands
 docker system prune # Clean everything
 
 # Images
+docker image ls # list all of the docker images that are built
 docker system prune --all # Delete all docker images
 docker pull <docker image name> # Pull a docker image
 docker tag old_image_name new_image_name
-docker image ls # list all of the docker images that are built
 docker run -it <docker image id> bash # Start a docker image as a container
 
 # Containers
