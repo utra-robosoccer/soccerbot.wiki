@@ -14,7 +14,7 @@ We are always accepting people to join our team from any field and any disciplin
 https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 ## Current People
-[Detailed Team Member Information](https://docs.google.com/spreadsheets/d/1G8NfZtlObvJ95pt9xNTpRNiM2Nlu8lepTCf7Jh9sGIY/edit?usp=sharing)
+[Detailed Team Member List](https://docs.google.com/spreadsheets/d/1G8NfZtlObvJ95pt9xNTpRNiM2Nlu8lepTCf7Jh9sGIY/edit?usp=sharing)
 
 ##### Administrative Team
 * Executive Director - Amy Loh
