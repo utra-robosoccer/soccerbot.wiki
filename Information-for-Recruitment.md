@@ -42,6 +42,7 @@ I will soon pair you with a mentor and then assign you a role in the team.
 - Add them on discord, assign role as Software and ask them to introduce themselves in active member's channel
 - Explain discord channels and active-members channel
 - Instruct them to complete the entire software onboarding process by the first week
+- Add their name to the Home page
 
 ##### Second week
 - Put people into subsystem groups, once they decided on a team add their role in the wiki here (https://github.com/utra-robosoccer/soccerbot/wiki)
