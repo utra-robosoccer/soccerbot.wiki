@@ -21,8 +21,8 @@ docker stop $(docker ps -aq) # Stop all not running docker containers
 docker exec -it <docker image id> bash # SSH into a docker image to see whats going on inside it
 
 # Identify service with port and kill it
-ps -aux | grep <PORT> && kill -9 <PID>
-sudo netstat -tulpn | grep <PORT> && kill -9 <PID>
+ps -aux | grep <PORT> && sudo kill -9 <PID>
+sudo netstat -tulpn | grep <PORT> && sudo kill -9 <PID>
 
 # Docker compose
 docker-compose build # Build all docker images
