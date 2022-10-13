@@ -25,5 +25,4 @@ sudo echo "deb http://deb.anydesk.com/ all main" > /etc/apt/sources.list.d/anyde
 sudo apt update
 sudo apt install anydesk
 ```
-
-
+Obtain password from https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#
