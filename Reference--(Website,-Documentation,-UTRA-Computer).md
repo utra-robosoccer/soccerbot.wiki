@@ -17,7 +17,7 @@ make html
 ```
 Open the HTML in _build/html/index.html to see your page
 
-### Access UTRA Computer
+### Access UTRA Computer (Anydesk)
 http://deb.anydesk.com/howto.html
 ```bash
 sudo wget -qO - https://keys.anydesk.com/repos/DEB-GPG-KEY | sudo apt-key add -
