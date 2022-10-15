@@ -1,15 +1,11 @@
-Documentation and Website https://utra-robosoccer.github.io/soccerbot/
+### Documentation and Website
 
-Autodocumentation workflow https://github.com/utra-robosoccer/soccerbot/blob/master/.github/workflows/auto_documentation.yml
-
-Syntax
-- https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html
-- https://myst-parser.readthedocs.io/en/latest/syntax/syntax.html
-
-Global configuration
-- https://docs.readthedocs.io/en/stable/config-file/index.html
-
-Add new content
+- Website https://utra-robosoccer.github.io/soccerbot/
+- Auto documentation workflow - https://github.com/utra-robosoccer/soccerbot/blob/master/.github/workflows/auto_documentation.yml
+- Syntax
+  - https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html
+  - https://myst-parser.readthedocs.io/en/latest/syntax/syntax.html
+- Add new content
 ```bash
 cd docs
 pip3 install -r requirements.txt
@@ -17,7 +13,7 @@ make html
 ```
 Open the HTML in _build/html/index.html to see your page
 
-### Access UTRA Computer (Anydesk)
+### Setup AnyDesk (Access UTRA Computer)
 http://deb.anydesk.com/howto.html
 ```bash
 sudo wget -qO - https://keys.anydesk.com/repos/DEB-GPG-KEY | sudo apt-key add -
