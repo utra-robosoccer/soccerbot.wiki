@@ -17,8 +17,7 @@
 **Getting a computer and the right accounts**
 
 - [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
-  - Download Teamviewer (On Ubuntu for Specialist Members) (https://www.teamviewer.com/en-us/download/)
-  - Download and login to discord on your computer and set it to autostart on login
+  - Setup Anydesk for support (https://github.com/utra-robosoccer/soccerbot/wiki/Reference--(Website,-Documentation,-UTRA-Computer))
 - You need a github account, if not create one, and after that ask your mentor to add you to the utra organization (https://github.com/orgs/utra-robosoccer/teams/utra)
 - You need a discord account, after downloading the discord app, log in with that account and keep discord on so we can contact you through discord
 
