@@ -49,11 +49,13 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Joanne
   - Cathy (Ruoheng)
   - Adam Mong
+  - Victor
+  - Saksham
 * Simulation/CI Lead (2) - (Recruiting)
   - Nicholas Au
 * Embedded Lead (2) - (Recruiting)
   - Aaron Lio
-* TBD - Edwin Chacko, Victor, Frank Lu, Saksham
+* TBD - Edwin Chacko, Frank Lu
 
 
 
