@@ -194,13 +194,14 @@ On your computer, go into walking_tests.py, and then execute a test by clicking 
 ##### Robot Walking tuning process
 - Set the simulation speed to be very slow so you can actually see the walking more carefully (For the real robot, have someone hold a slow-motion camera to see the effects of the parameters)
 - The robot needs to land in the ready position without a problem
-  - Set the initial torso_height (How high the torso will be while spawning)
-  - Set the hip_height (How high the torso is while walking)
+  - Set the torso_height (How high the torso will be while spawning)
 - Set body_step_size to an arbitrarily small number (but not 0 because it will crash) so that it will walk in place.
   - Tune foot separation, step speed, step height so that after a long period of time of walking, the robot will land on each foot nicely and will be synchronized.
 - Increase body_step_size little by little so that it will start to inch forward
   - Tune torso x position so that the torso is centered during the entire walk
-  - Adjust PID feedback for the arm so that it rebalances itself if leaning too forward and backwards.
+- Adjust PID feedback for pre-walk procedure so it reaches a flat line as quickly as possible
+- Adjust PID feedback for during walk procedure so that the yaw offset for the robot is as small as possible
+
 
 ### Additional
 > #### Bez-3-specific steps
