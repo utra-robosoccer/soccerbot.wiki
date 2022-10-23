@@ -201,6 +201,7 @@ On your computer, go into walking_tests.py, and then execute a test by clicking 
   - Tune torso x position so that the torso is centered during the entire walk
 - Adjust PID feedback for pre-walk procedure so it reaches a flat line as quickly as possible
 - Adjust PID feedback for during walk procedure so that the yaw offset for the robot is as small as possible
+- Calibrate the movement robot. Use calibration.py to create a graph between the desired and actual movement and for simulation this will automatically update the file. For real robot need to run it bit by bit and create a graph.
 
 
 ### Additional
