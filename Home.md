@@ -38,6 +38,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Strategy Lead (2) - (Recruiting)
   - Daniel Chen
   - Kate
+  - Sunny Yuan
 * Controls Lead (2) - (Recruiting)
   - Gavin Gu
   - Edward Li
