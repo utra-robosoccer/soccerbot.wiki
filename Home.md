@@ -35,6 +35,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Robot Software Lead (2) 
   - Jonathan Spraggett [Book a meeting](https://calendar.google.com/calendar/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
   - Jason Wang [Book a meeting](https://calendar.app.google/vwNDDQHFr2SZZF9d7)
+  - Nam Nguyen [Book a meeting](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
 * Strategy Lead (2) - (Recruiting)
   - Daniel Chen
   - Kate
@@ -46,7 +47,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Vraj
   - John Wolf
 * Computer Vision Lead (3) - (Recruiting)
-  - Nam Nguyen (Mentor) [Book a meeting](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
   - Joanne
   - Cathy (Ruoheng)
   - Adam Mong
