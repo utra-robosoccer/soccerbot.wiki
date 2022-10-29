@@ -1,5 +1,5 @@
 ### Welcome 
-- [Discord](https://discord.gg/h7pRRgzMng)
+- [Discord](https://discord.gg/C678zK5wGA)
 - [Website](https://utrahumanoid.ca)
 - [Google Drive](https://drive.google.com/drive/u/0/folders/0B8OHQTLVTR6GTnlfRkFGZk5EQVU)
 - [Passwords and Access Information](https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#)
