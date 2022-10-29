@@ -32,29 +32,29 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 ##### Software Team
 
-* Robot Software Lead (2) 
+* Robot Software Lead
   - Jonathan Spraggett [Book a meeting](https://calendar.google.com/calendar/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
   - Jason Wang [Book a meeting](https://calendar.app.google/vwNDDQHFr2SZZF9d7)
   - Nam Nguyen [Book a meeting](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
-* Strategy Lead (2) - (Recruiting)
+* Strategy Lead
   - Daniel Chen
   - Kate
   - Sunny Yuan
-* Controls Lead (2) - (Recruiting)
+* Controls Lead
   - Gavin Gu
   - Edward Li
-* Localization Lead (2) - (Recruiting)
+* Localization Lead
   - Vraj
   - John Wolf
-* Computer Vision Lead (3) - (Recruiting)
+* Computer Vision Lead
   - Joanne
   - Cathy (Ruoheng)
   - Adam Mong
   - Victor
   - Saksham
-* Simulation/CI Lead (2) - (Recruiting)
+* Simulation/CI Lead
   - Nicholas Au
-* Embedded Lead (2) - (Recruiting)
+* Embedded Lead
   - Aaron Lio
 * TBD - Edwin Chacko, Frank Lu, Shivesh
 
