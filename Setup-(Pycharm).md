@@ -36,7 +36,7 @@
 >     /home/$USER/catkin_ws -> /root/catkin_ws
 >     ```
 
-##### Optional
+##### Other settings (suggested)
   - Install the *.launch file plugins. Look up duckietown/hatchery from the third party repositories in Preferences/Plugins
 
 ##### Debugging
