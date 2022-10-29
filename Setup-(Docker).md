@@ -1,5 +1,5 @@
 ### Setup Instructions
-The docker setup is only available for people with NVIDIA-capable GPUs. TO verify this, run ```nvidia-smi``` and verify if you have any problems
+The docker setup is only available for people with NVIDIA-capable GPUs. TO verify this, run ```nvidia-smi``` and verify if you have any problems. If you haven't installed it, go to Software & Updates >> Additional Drivers and install the recommended NVIDIA driver
 
 #### Make sure you have cloned the source Code
 https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)
