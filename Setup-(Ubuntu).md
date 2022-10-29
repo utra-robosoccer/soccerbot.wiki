@@ -28,4 +28,6 @@ Robot Software is quite CPU/GPU heavy and you need a lot of system resources to 
 >   - Finally, head on to display and use the maximum amount available for graphics memory. Finally, check the box for "Accelerate 3D Graphics" and save your settings (IMPORTANT).
 
 #### Verify that your system will work
-- Check that nvidia drivers are installed using ```nvidia-smi```, otherwise follow instructions here https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-fossa-linux
+- Check that nvidia drivers are installed using ```nvidia-smi```, 
+- If you haven't installed it, go to Software & Updates >> Additional Drivers and install the recommended NVIDIA driver
+- Additional instructions here if that doesn't work https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-fossa-linux
