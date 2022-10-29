@@ -27,7 +27,8 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Tristan Gauntley
   - Ishu
 * Mechanical Team Members - Michelle, Alicia, Jinali, Jemima, Nam
-* Electrical Lead(2) - Jeff (Recruiting)
+* Electrical Lead
+  - Jeff (Recruiting)
 * Electrical Team Members - (Recruiting)
 
 ##### Software Team
