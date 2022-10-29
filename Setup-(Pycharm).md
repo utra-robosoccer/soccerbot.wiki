@@ -4,7 +4,7 @@
 - Change the theme to the white theme
 - Open Pycharm, go to File > Open and open the repository name (soccerbot)
 
-> ##### (Optional) Auto Sync using settings repository
+> (Optional) Auto Sync using settings repository
 > - Click File > Manage IDE Settings > Settings Repository
 > - If the option is disabled, you need to diable cloud sync File > Manage IDE Settings > IDE Settings Sync > Disable
 > - Set https://github.com/utra-robosoccer/soccerbot_pycharm_settings.git as the Upstream URL and then click Overwrite Local
