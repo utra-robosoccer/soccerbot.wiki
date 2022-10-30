@@ -10,6 +10,7 @@
 > - Set https://github.com/utra-robosoccer/soccerbot_pycharm_settings.git as the Upstream URL and then click Overwrite Local
 
 ##### Python Intepreter
+- _Note: Do not use the virtualenv intepreter (ROS uses the system intepreter and it will cause inconsistency when running the code_
 - Use the System Intepretor
   - Go to File > Setting > Project:xxxx > Python Interpreter > Show All > Add > Add local intepreter > System Intepreter and choose /usr/bin/python3.8
   - Click File > Setting > Project:xxxx > Python Interpreter > Show All > Python 3.8 > Show paths for the selected interpreter (5th button from the left) > Add the Intepreter Paths (Replace $USER with your computer user)
