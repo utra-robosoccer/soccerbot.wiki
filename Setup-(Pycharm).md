@@ -1,4 +1,5 @@
 ### Pycharm Professional
+- _Note: Do not install Pycharm using snap, it will give a different version of pycharm_
 - Get the Jetbrains student membership (https://www.jetbrains.com/student/) or use the UTRA account https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit
 - Use Jetbrains installer (https://www.jetbrains.com/toolbox/app/) and install Pycharm Professional (or Pycharm Community if you don't have the license)
 - Change the theme to the white theme
