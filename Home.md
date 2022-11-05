@@ -49,7 +49,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - John Wolf
 * Computer Vision Lead
   - Joanne
-  - Cathy (Ruoheng)
   - Adam Mong
   - Victor
   - Saksham
@@ -57,7 +56,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Nicholas Au
 * Embedded Lead
   - Aaron Lio
-* TBD - Edwin Chacko, Frank Lu, Shivesh
+* TBD - Shivesh
 
 
 
