@@ -23,3 +23,20 @@ cd /etc/apt/sources.list.d
 rm -rf <unnecessary package lists>
 
 ```
+
+**Network Issues**
+```
+# Identify processes in a system using a certain port
+sudo netstat -tulpn | grep <port>
+
+# Ping
+ping <ip address>
+
+# Check if a certain port is open at a certain IP address
+telnet <ip address> <port>
+
+# Check packets
+sudo apt-get install wireshark
+sudo wireshark
+# In the wireshark command do a filter such as udp.port=<port_id> to get packets
+```
