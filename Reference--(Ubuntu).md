@@ -14,4 +14,12 @@ sudo apt autoclean
 
 # Install specific version of a package
 sudo apt install packagename=package_version
+
+# Check ubuntu package list version
+sudo vim /etc/apt/sources.list
+
+# Remove unnecessary ubuntu package lists
+cd /etc/apt/sources.list.d
+rm -rf <unnecessary package lists>
+
 ```
