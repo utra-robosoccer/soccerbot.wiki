@@ -1,0 +1,17 @@
+# dpkg Package issues
+
+```
+# Force remove package
+sudo dpkg --remove --force-remove-reinstreq <package name>
+
+# Search all ubuntu packages
+dpkg -l | grep <package name>
+
+# Upgrade and update
+sudo apt update
+sudo apt upgrade
+sudo apt autoclean
+
+# Install specific version of a package
+sudo apt install packagename=package_version
+```

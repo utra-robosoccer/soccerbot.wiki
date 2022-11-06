@@ -1,1 +1,0 @@
-sudo dpkg --remove --force-remove-reinstreq libgtk-3-dev
