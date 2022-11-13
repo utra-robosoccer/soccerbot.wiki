@@ -79,6 +79,7 @@ Please doing the tutorials and readings in the following suggested order, in the
     - Sample Virtual Competition From last year - Starkit vs MRL-HSL https://youtu.be/_9q26QjDluw
     - Soccerbot Code
         - Read the software architecture - https://docs.google.com/presentation/d/10DKYteySkw8dYXDMqL2Klby-Kq4FlJRnc4XUZyJcKsw/edit?usp=sharing
+        - Read the coding conventions - https://github.com/utra-robosoccer/soccerbot/wiki/Coding-Conventions
         - Understanding Soccerbot Code 1 - Webots and Game Controller https://youtu.be/bfsJFwryga4
         - Understanding Soccerbot Code 2 - Computer Vision Pipeline https://youtu.be/pjOoMTzA_8E
         - Understanding Soccerbot Code 3 - Localization Pipeline https://youtu.be/JwFqQIDc-Jc
