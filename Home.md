@@ -50,7 +50,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Computer Vision Lead
   - Joanne
   - Adam Mong
-  - Victor
+  - Victor (inactive)
   - Saksham
 * Simulation/CI Lead
   - Nicholas Au
