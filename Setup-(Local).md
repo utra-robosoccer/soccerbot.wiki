@@ -79,9 +79,7 @@ Installing dependencies
 # Pip dependencies
 cd ~/catkin_ws/src/soccerbot/
 pip3 install --upgrade pip
-pip3 install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu117
-# Nvidia 3000+ additional instructions (Ref: https://discuss.pytorch.org/t/need-help-trouble-with-cuda-capability-sm-86/120235/38)
-# pip3 install torch==1.12.1+cu116 torchvision==0.13.1+cu116 -f https://download.pytorch.org/whl/torch_stable.html
+pip3 install -r requirements.txt -f https://download.pytorch.org/whl/torch_stable.html
 pre-commit install # Will setup your pre-commit, will format and check all files on commit
 
 # Rosdep dependencies
