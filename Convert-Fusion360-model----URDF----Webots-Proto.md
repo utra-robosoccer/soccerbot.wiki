@@ -1,0 +1,19 @@
+all of this could probably be dockerized!
+
+Step 1:
+- download this fork locally and add utility to Fusion360 https://github.com/SpaceMaster85/fusion2urdf
+- this utility will generate URDF file from your Fusion model
+- best practice: keep components that are rigidly attached in separate assembly file, then in main assembly file use the subassemblies. The main assembly will have mostly rotational joints, the utility will only pick up the rotational joints while others will be ignored, which is good because we want less joints in our final urdf
+- what scale to use in fusion????
+- the utility will generate URDF and STL files
+
+Step 2:
+- the generated collision mesh are complex
+- to simplify we can use this script: https://github.com/bit-bots/simplify_urdf_collision
+- the collision will be approximated to a box which will run much faster in simulation
+- the script will output URDF file with modified bounding boxes
+
+Step 3:
+- simpify STL files so that simulation can render robot faster
+- use trimesh for this
+
