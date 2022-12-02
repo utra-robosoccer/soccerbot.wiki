@@ -1,4 +1,4 @@
-refer to this issue: https://github.com/utra-robosoccer/soccerbot/issues/218
+related issue: https://github.com/utra-robosoccer/soccerbot/issues/218
 all of this could probably be dockerized!
 
 Step 1:
@@ -16,7 +16,17 @@ Step 2:
 
 Step 3:
 - simpify STL files so that simulation can render robot faster
-- use trimesh for this
+- use open3d for that: http://www.open3d.org/docs/release/getting_started.html
 
 Step 4:
 - generate proto model
+- use: https://github.com/cyberbotics/urdf2webots
+
+Step 5:
+- After running automation script some manual steps still need to be done in proto file (we should write scripts for this)
+- add pressure sensor on the feet
+- add imu sensor
+- add camera sensor
+- add motor parameters (torque, speed)
+- add jersey colors and numbers based on the team we are playing
+- specify joint limits (is this optional?)
