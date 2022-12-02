@@ -17,6 +17,7 @@ Step 2:
 Step 3:
 - simpify STL files so that simulation can render robot faster
 - use open3d for that: http://www.open3d.org/docs/release/getting_started.html
+- can also use this: https://github.com/MyMiniFactory/Fast-Quadric-Mesh-Simplification
 
 Step 4:
 - generate proto model
