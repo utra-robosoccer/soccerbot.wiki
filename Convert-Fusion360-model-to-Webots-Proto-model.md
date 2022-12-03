@@ -3,10 +3,13 @@ all of this could probably be dockerized!
 
 Step 1:
 - download this fork locally and add utility to Fusion360 https://github.com/SpaceMaster85/fusion2urdf
-- this utility will generate URDF file from your Fusion model
-- best practice: keep components that are rigidly attached in separate assembly file, then in main assembly file use the subassemblies. The main assembly will have mostly rotational joints, the utility will only pick up the rotational joints while others will be ignored, which is good because we want less joints in our final urdf
-- Make sure for project unit use Meters (M). This affects how STL files are generated and can mess up the scaling of the next steps in the process
-- the utility will generate URDF and STL files
+- this utility will generate URDF and stl files from your Fusion model
+- best practice: 
+  - keep components that are rigidly attached in separate assembly file, then in main assembly file use the subassemblies. The main assembly will have mostly rotational joints, the utility will only pick up the rotational joints while others will be ignored, which is good because we want less joints in our final urdf
+  - add hand markers (small rectangular prisms) at the end of the hand
+  - make sure bez is facing x direction
+  - origin should be in the middle of torso, y axis going through the arms
+- You need to generate project in Meters (m) and Millimeters (mm). m is needed for the urdf files, mm is needed for stl files
 
 Step 2:
 - the generated collision mesh are complex
