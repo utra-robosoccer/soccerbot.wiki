@@ -45,7 +45,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Gavin Gu
   - Edward Li
 * Localization Lead
-  - Vraj
   - John Wolf
 * Computer Vision Lead
   - Joanne
