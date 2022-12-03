@@ -22,6 +22,7 @@ Step 3:
 Step 4:
 - generate proto model
 - use: https://github.com/cyberbotics/urdf2webots
+- command `python3 -m urdf2webots.importer --input=bez2_description/urdf/bez2_simple.urdf --output=bez2_description/urdf/Bez2.proto`
 
 Step 5:
 - After running automation script some manual steps still need to be done in proto file (we should write scripts for this)
