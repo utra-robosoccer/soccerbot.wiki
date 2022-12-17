@@ -55,7 +55,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Nicholas Au
 * Embedded Lead
   - Aaron Lio
-* TBD - Shivesh
+* TBD - 
 
 
 
