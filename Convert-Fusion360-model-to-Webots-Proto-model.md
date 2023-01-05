@@ -16,6 +16,7 @@ Step 2:
 - to simplify we can use this script: https://github.com/bit-bots/simplify_urdf_collision
 - the collision will be approximated to a box which will run much faster in simulation
 - the script will output URDF file with modified bounding boxes
+- `python3 simplify_urdf_collision/src/simplify_urdf_collision/simplify.py -r soccerbot/bez2_description/urdf/bez2.urdf soccerbot/bez2_description/urdf/bez2_simple.urdf`
 
 Step 3:
 - simpify STL files so that simulation can render robot faster
