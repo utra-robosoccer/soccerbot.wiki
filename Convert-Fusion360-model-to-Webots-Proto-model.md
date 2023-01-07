@@ -9,7 +9,7 @@ Step 1:
   - add hand markers (small rectangular prisms) at the end of the hand
   - make sure bez is facing x direction
   - origin should be in the middle of torso, y axis going through the arms
-- You need to generate project in Meters (m) and Millimeters (mm). m is needed for the urdf files, mm is needed for stl files
+- You need to generate project in Meters (m) and Millimeters (mm). m is needed for the urdf files, Take the smaller files needed for stl files
 
 Step 2:
 - the generated collision mesh are complex
