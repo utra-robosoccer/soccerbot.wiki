@@ -46,13 +46,11 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Edward Li
 * Localization Lead
   - John Wolf
+  - Cassey Shao
 * Computer Vision Lead
   - Joanne
   - Adam Mong
-  - Victor (inactive)
-  - Saksham
 * Simulation/CI Lead
-  - Nicholas Au
 * Embedded Lead
   - Aaron Lio
 * TBD - 
