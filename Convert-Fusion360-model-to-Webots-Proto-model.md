@@ -9,6 +9,7 @@ Step 1:
   - add hand markers (small rectangular prisms) at the end of the hand
   - make sure bez is facing x direction
   - origin should be in the middle of torso, y axis going through the arms
+  - the order of links matters! run pybullet pytest to see in what order pybullet is reading the links. That's what the control code expects. If it's not done in fusion, then the links have to be manually moved around in the URDF file
 - You need to generate project in Meters (m) and Millimeters (mm). m is needed for the urdf files, Take the smaller files needed for stl files
 
 Step 2:
