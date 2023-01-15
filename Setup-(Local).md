@@ -110,7 +110,7 @@ make -jX # Where X is the number of cores (etc -j12)
 
 # Building the controllers
 cd ~/catkin_ws/src/soccerbot/external/hlvs_webots
-pip3 install -r requirements.txt
+pip3 install -r controllers/referee/requirements.txt
 sudo apt-get install protobuf-compiler libprotobuf-dev libjpeg9-dev
 export WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots
 make
