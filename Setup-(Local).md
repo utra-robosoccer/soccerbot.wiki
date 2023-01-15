@@ -93,7 +93,6 @@ Building Webots and Game Controller
 ```
 # Building webots
 cd ~/catkin_ws/src/soccerbot/external/webots
-git checkout Utra_R2022b # Make sure you are on branch: Utra_R2022b
 git submodule sync
 git submodule update --init --recursive
 git-lfs pull
