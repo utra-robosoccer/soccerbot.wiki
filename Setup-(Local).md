@@ -8,7 +8,7 @@ sudo snap install discord spotify chromium
 sudo apt-get install -y python3-pip vim git git-lfs
 sudo snap install pre-commit --classic
 ```
-- Install CUDA, CUDNN (If your computer has a Nvidia GPU, otherwise it is highly recommended to get a computer with an Nvidia GPU)
+- Install CUDA, CUDNN (If your computer has an Nvidia GPU, otherwise it is highly recommended to get a computer with an Nvidia GPU)
   - CUDA Ref: https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=20.04&target_type=deb_network
   - CUDNN Ref: https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#installlinux
 ```bash
@@ -63,7 +63,7 @@ cd src
 git clone --recurse-submodules git@github.com:utra-robosoccer/soccerbot.git
 ```
 
-To update and sync the submodules to the latest version of branch, run this inside the soccerbot folder
+To update and sync the submodules to the latest version of the branch, run this inside the soccerbot folder
 ```bash
 git pull
 git checkout <desired_branch>
@@ -93,16 +93,25 @@ Building Webots and Game Controller
 ```
 # Building webots
 cd ~/catkin_ws/src/soccerbot/external/webots
+git checkout Utra_R2022b # Make sure you are on branch: Utra_R2022b
+git submodule sync
+git submodule update --init --recursive
+git-lfs pull
+git submodule foreach git-lfs pull
 sudo scripts/install/linux_compilation_dependencies.sh
+sudo scripts/install/linux_optional_compilation_dependencies.sh
+cat WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots >> ~/.bashrc
+source ~/.bashrc
 git clean -xfd
 make clean
-make -jX # Where X is number or cores (etc -j12)
+make -jX # Where X is the number of cores (etc -j12)
 
-# Building Referee code
-cd ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup/controllers/referee
+# try ./webots to test if the installation is done correctly
+
+# Building the controllers
+cd ~/catkin_ws/src/soccerbot/external/hlvs_webots
 pip3 install -r requirements.txt
-sudo apt-get install protobuf-compiler libprotobuf-dev # libjpeg9-dev
-cd  ~/catkin_ws/src/soccerbot/external/webots/projects/samples/contests/robocup
+sudo apt-get install protobuf-compiler libprotobuf-dev libjpeg9-dev
 export WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots
 make
 
