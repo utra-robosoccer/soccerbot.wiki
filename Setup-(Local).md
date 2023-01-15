@@ -100,7 +100,7 @@ git-lfs pull
 git submodule foreach git-lfs pull
 sudo scripts/install/linux_compilation_dependencies.sh
 sudo scripts/install/linux_optional_compilation_dependencies.sh
-cat WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots >> ~/.bashrc
+echo WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots >> ~/.bashrc
 source ~/.bashrc
 git clean -xfd
 make clean
