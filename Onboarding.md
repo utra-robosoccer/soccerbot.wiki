@@ -1,7 +1,7 @@
 ## General Onboarding
 * Download the discord app on your phone and computer and join the following discord channels
   _**All communication will be on discord so if you are not active, then there is no way to communicate with the team**_
-  * Main UTRA Robosoccer discord https://discord.gg/UuVE5G7
+  * Main UTRA Robosoccer discord https://discord.gg/vm3jveS32x
     * Change your nickname to your actual name
   * Robocup discord https://discord.gg/ymGbhwXWEw
     * Change your nickname to [UTRA] Actual Name
