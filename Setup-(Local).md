@@ -98,9 +98,9 @@ git submodule update --init --recursive
 git-lfs pull
 git submodule foreach git-lfs pull
 sudo scripts/install/linux_compilation_dependencies.sh
-source ~/.bashrc
 git clean -xfd
 make clean
+export WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots
 make -jX # Where X is the number of cores (etc -j12)
 
 # try ./webots to test if the installation is done correctly
