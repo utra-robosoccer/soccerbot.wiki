@@ -53,7 +53,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Simulation/CI Lead
 * Embedded Lead
   - Aaron Lio
-* TBD - 
+* TBD - Uzma Ferdous
 
 
 
