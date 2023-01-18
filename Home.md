@@ -41,6 +41,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Daniel Chen
   - Kate
   - Sunny Yuan
+  - Tanushanth
 * Controls Lead
   - Gavin Gu
   - Edward Li
