@@ -29,6 +29,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Mechanical Team Members - Michelle, Alicia, Jinali, Jemima, Nam, Amogh, Lisa
 * Electrical Lead
   - Jeff (Recruiting)
+  - Zheng Chen
 * Electrical Team Members - (Recruiting)
 
 ##### Software Team
