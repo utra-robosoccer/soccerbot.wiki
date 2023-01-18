@@ -9,6 +9,10 @@
 
 _Check the discord active_member's channel for up-to-date information. Meetings are in the Myhal Basement (Host: Jonathan). If meetings are canceled it will be announced Friday night or Saturday morning_
 
+**Daily Worksessions**
+
+_There will be a poll every week to see who can attend on which days, and if announced then a work session will be held on those days (Host: Jason)_
+
 ##### Joining our team
 We are always accepting people to join our team from any field and any discipline. Please see the recruitment positions here. You can join our team at any time of the year.
 https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
