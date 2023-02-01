@@ -30,7 +30,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Mechanical Lead (2)
   - Tristan Gauntley
   - Ishu
-* Mechanical Team Members - Michelle, Alicia, Jinali, Jemima, Nam, Amogh, Lisa
+* Mechanical Team Members - Michelle, Alicia, Jinali, Jemima, Nam, Amogh, Lisa, Marjan
 * Electrical Lead
   - Jeff (Recruiting)
   - Zheng Chen
@@ -52,7 +52,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Edward Li
 * Localization Lead
   - John Wolf
-  - Cassey Shao
 * Computer Vision Lead
   - Joanne
   - Adam Mong
