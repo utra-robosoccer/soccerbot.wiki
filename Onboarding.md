@@ -1,4 +1,5 @@
 ## General Onboarding
+* If you haven't done so already fill in the recruitment form by reading here https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Download the discord app on your phone and computer and join the following discord channels
   _**All communication will be on discord so if you are not active, then there is no way to communicate with the team**_
   * Main UTRA Robosoccer discord https://discord.gg/vm3jveS32x
