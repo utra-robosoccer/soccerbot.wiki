@@ -1,6 +1,6 @@
 
 ## How to Join Us
-UTRA Robosoccer is happy to accept anyone from any discipline and country to join our team. We accept people 24/7
+UTRA Robosoccer is happy to accept anyone from any discipline and country to join our team. We accept people 24/7/365
 - **Warning - before joining the team as a software member, you must understand that you might need to  invest money into a computer or laptop that is capable of running our simulation if your computer specifications are not good enough**  See required specifications here (https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
 - Check out the available positions here (https://github.com/utra-robosoccer/soccerbot/wiki) [3 min]
 - Read the position descriptions below
