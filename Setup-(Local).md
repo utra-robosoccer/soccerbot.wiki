@@ -120,14 +120,25 @@ ant
 
 ### Building and Running
 
+```bash
+# Running the build (can be done from anywhere in the workspace
+catkin build soccerbot
+```
+
 Creating and configuring your build
 ```bash
 # Running the build (can be done from anywhere in the workspace
 catkin build soccerbot
 ```
 
+Setting the correct environmental variables
+```
+echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+echo "export ROS_PYTHON_LOG_CONFIG_FILE=/home/$USER/catkin_ws/src/soccerbot/soccerbot/config/rosconsole.conf" >> ~/.bashrc
+```
+
 Running the software locally (for docker see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
 ```bash
-source ~/catkin_ws/devel/setup.bash # You can add this into your ~/.bashrc so you don't have to do it every time
+source ~/.bashrc
 roslaunch soccerbot soccerbot_multi.launch
 ```
