@@ -101,7 +101,7 @@ sudo scripts/install/linux_compilation_dependencies.sh
 git clean -xfd
 make clean
 export WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots
-make -jX # Where X is the number of cores (etc -j12), don't use all cores, use # of cores - 2 at most
+make -jX # Where X is the number of cores (etc -j12), don't use all cores, use htop to determine number of cores
 
 # try ./webots to test if the installation is done correctly
 
