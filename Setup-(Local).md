@@ -133,7 +133,7 @@ catkin build soccerbot
 
 Setting the correct environmental variables
 ```
-echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+echo "source /home/$USER/catkin_ws/devel/setup.bash" >> ~/.bashrc
 ```
 
 Running the software locally (for docker see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
