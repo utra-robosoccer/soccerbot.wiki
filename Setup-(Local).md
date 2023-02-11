@@ -118,7 +118,7 @@ cd ~/catkin_ws/src/soccerbot/external/GameController
 ant
 ```
 
-Fixing python logging in tests
+Fixing ros logging in pytests
 ```
 mkdir -p /home/$USER/.ros/config && cd /home/$USER/.ros/config
 ln -s /opt/ros/noetic/etc/ros/python_logging.conf
