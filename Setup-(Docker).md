@@ -9,8 +9,10 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)
 curl -sSL https://get.docker.com/ | sh
 sudo groupadd docker
 sudo usermod -aG docker $USER
-echo "export DOCKER_BUILDKIT=1" >> ~/.bashrc
 # Login and then log back out
+
+# Setup buildx configuration
+docker buildx create --name soccer && docker buildx use soccer
 ```
 
 #### Install docker NVIDIA tools
