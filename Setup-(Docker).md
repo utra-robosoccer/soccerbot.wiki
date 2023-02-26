@@ -7,20 +7,8 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)
 #### Install docker (https://docs.docker.com/engine/install/ubuntu/)
 ```bash
 curl -sSL https://get.docker.com/ | sh
-```
-
-#### Install docker-compose (https://docs.docker.com/compose/install/)
-```bash
-sudo apt-get install -y curl
-sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-sudo chmod +x /usr/local/bin/docker-compose
-sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 sudo groupadd docker
 sudo usermod -aG docker $USER
-echo "export COMPOSE_DOCKER_CLI_BUILD=1" >> ~/.bashrc
-echo "export DOCKER_BUILDKIT=1" >> ~/.bashrc
-
-# At this point you MUST Log in and log back out for the permission settings for docker to work
 ```
 
 #### Install docker NVIDIA tools
@@ -38,15 +26,15 @@ echo "xhost +local:docker" >> ~/.bashrc && source ~/.bashrc
 ### Running Instructions
 ```bash
 docker login -u utrasoccer # Password dckr_pat_r8_EwMV7RmiYNG2VbnculJUqc1w
-docker-compose pull # Use docker-compose build if you want to build locally
-docker-compose up
-# docker-compose -f docker-compose.full.yaml up # To run a full game also comment out the ports in friendly in docker-compose.yaml
+docker compose pull # Use docker-compose build if you want to build locally
+docker compose up
+# docker compose -f docker-compose.full.yaml up # To run a full game also comment out the ports in friendly in docker-compose.yaml
 ```
 
 ### Notes
-- To run just simulator run docker-compose up simulator
+- To run just simulator run docker compose up simulator
 - You never need to build the images a second time as all the code is mounted
-- To run the full game run docker-compose -f docker-compose.full.yaml up
+- To run the full game run docker compose -f docker-compose.full.yaml up
 - To avoid opening rviz everytime, run the following
 ```bash
 sudo rm /opt/ros/noetic/share/rviz/default.rviz
