@@ -98,10 +98,6 @@ curl https://raw.githubusercontent.com/RoboCup-Humanoid-TC/GameController/56c21b
 curl -sSL https://get.docker.com/ | sh
 ```
 
-###### Install docker-compose using pip install method (https://docs.docker.com/compose/install/)
-```bash
-sudo python3 -m pip install docker-compose
-```
 
 ##### Run docker on sd card (https://help.firewalla.com/hc/en-us/community/posts/4491452568851-Moving-docker-to-SD-card-on-Firewalla-Purple)
 - Find sd card device name ```cd /dev``` then ```ls```
@@ -163,11 +159,11 @@ sudo systemctl enable temp.service
 
 ##### Pull and Run the ARM image
 ```bash
-docker-compose -f docker-compose.robot.yaml pull
-docker-compose -f docker-compose.robot.yaml up
+docker compose -f docker-compose.robot.yaml pull
+docker compose -f docker-compose.robot.yaml up
 ```
-- The source code is mounted in the docker image, if you need to make some changes, you just simply edit the files and then do ```docker-compose -f docker-compose.robot.yaml down``` and ```docker-compose -f docker-compose.robot.yaml up```
-- The only times you need to rebuild the image are when you introduce new dependencies or modify C code, for this do ```docker-compose -f docker-compose.robot.yaml build``` for a rebuild
+- The source code is mounted in the docker image, if you need to make some changes, you just simply edit the files and then do ```docker compose -f docker-compose.robot.yaml down``` and ```docker compose -f docker-compose.robot.yaml up```
+- The only times you need to rebuild the image are when you introduce new dependencies or modify C code, for this do ```docker compose -f docker-compose.robot.yaml build``` for a rebuild
 
 ### Testing
 ##### Calibration
@@ -186,7 +182,7 @@ export ROS_IP=<your computer ip>
 export ROS_MASTER_URI=http://<your computer ip>:11311
 ```
 - Verify creating a publisher and subscriber on robot and your computer using ```rostopic pub```, ```rostopic echo``` and verify that the nodes can connect to each other using ```rosnode info <subscriber/publisher> node
-- On the robot, set the environmental variable is docker-compose.robot.yaml TEST_WALKING to true and start the docker container ```docker-compose -f docker-compose.robot.yaml up```
+- On the robot, set the environmental variable is docker-compose.robot.yaml TEST_WALKING to true and start the docker container ```docker compose -f docker-compose.robot.yaml up```
 - On Pycharm, run test_walking.py, and in Debug/Run Configurations, add the environmental variable ```ROS_MASTER_URI=http://<your computer ip>:11311``` and ```export ROS_IP=<your computer ip>```
 
 On your computer, go into walking_tests.py, and then execute a test by clicking the play button
@@ -216,5 +212,5 @@ On your computer, go into walking_tests.py, and then execute a test by clicking 
 > 8. On the robot, test leg servo responses using `python ~/dev/ncs/tester.py /dev/ttyUSB*`: expect packets to come back looking like `[False, [(False, 0, b'\x00\x00\x00\xcf'), (False, 1, b'\x01\x00\x00\xa4'), ...]]`, check that there are 12 responses per packet
 >   - Note: In the late-June 2022 incarnation of the robot there is no servo 4, it is expected that its packet is missing.
 > 9. On the robot, `setserial /dev/ttyUSB* low_latency`
-> 10. On the robot, in `~/catkin_ws/src/soccerbot` run `docker-compose -f docker-compose.robot.yaml up`
+> 10. On the robot, in `~/catkin_ws/src/soccerbot` run `docker compose -f docker-compose.robot.yaml up`
 > 11. Run the walking test on the main PC with the robot suspended above the ground, expect leg motors to move
