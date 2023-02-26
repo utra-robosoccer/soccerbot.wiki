@@ -25,9 +25,9 @@ ps -aux | grep <PORT> && sudo kill -9 <PID>
 sudo netstat -tulpn | grep <PORT> && sudo kill -9 <PID>
 
 # Docker compose
-docker-compose build # Build all docker images
-docker-compose pull # Takes images from dockerhub
-docker-compose push # Push all docker
-docker-compose up # Start the containers specified in this file
+docker compose build # Build all docker images
+docker compose pull # Takes images from dockerhub
+docker compose push # Push all docker
+docker compose up # Start the containers specified in this file
 
 ```
