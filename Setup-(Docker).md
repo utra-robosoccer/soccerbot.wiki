@@ -25,6 +25,10 @@ sudo apt-get update
 sudo apt-get install -y nvidia-container-runtime nvidia-container-toolkit mesa-utils
 sudo systemctl restart docker
 echo "xhost +local:docker" >> ~/.bashrc && source ~/.bashrc
+
+# Edit the following file /etc/nvidia-container-runtime/config.toml and set (ref: https://qiita.com/k_ikasumipowder/items/5e71208b7c7ae3e4fe7c)
+no-cgroups = false
+
 ```
 
 ### Running Instructions
