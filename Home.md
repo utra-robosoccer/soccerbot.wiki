@@ -32,7 +32,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Ishu
 * Mechanical Team Members - Michelle, Alicia, Jinali, Jemima, Nam, Amogh, Lisa, Marjan
 * Electrical Lead
-  - Jeff (Recruiting)
   - Zheng Chen
 * Electrical Team Members - (Recruiting)
 
@@ -46,7 +45,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Daniel Chen
   - Kate
   - Sunny Yuan
-  - Tanushanth
 * Controls Lead
   - Gavin Gu
   - Edward Li
@@ -54,11 +52,8 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - John Wolf
 * Computer Vision Lead
   - Joanne
-  - Adam Mong
 * Simulation/CI Lead
 * Embedded Lead
   - Aaron Lio
-* TBD - Uzma Ferdous
-
 
 
