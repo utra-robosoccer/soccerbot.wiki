@@ -6,7 +6,7 @@ sudo snap install discord spotify chromium
 
 # Code dependencies
 sudo apt-get install -y python3-pip vim git git-lfs
-sudo snap install pre-commit --classic
+pip install pre-commit
 ```
 - Install CUDA, CUDNN (If your computer has an Nvidia GPU, otherwise it is highly recommended to get a computer with an Nvidia GPU)
   - CUDA Ref: https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=20.04&target_type=deb_network
@@ -76,7 +76,7 @@ git submodule foreach git-lfs pull
 ### Installation
 Installing dependencies
 ```bash
-# Pip dependencies
+# Pip dependencies and precommit
 cd ~/catkin_ws/src/soccerbot/
 pip3 install --upgrade pip
 pip3 install -r requirements.txt -f https://download.pytorch.org/whl/torch_stable.html
