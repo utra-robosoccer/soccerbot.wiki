@@ -15,6 +15,7 @@ Robot Software is quite CPU/GPU heavy and you need a lot of system resources to 
 #### For Dual Boot
 - https://ubuntu.com/tutorials/create-a-usb-stick-on-windows
 - https://ubuntu.com/tutorials/create-a-usb-stick-on-macos
+  - External Nvidia GPU for Mac https://support.apple.com/en-us/HT208544 
 - Ubuntu image to download https://releases.ubuntu.com/20.04/
 
 > #### For Virtual Machine (Not recommended)
