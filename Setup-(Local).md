@@ -6,7 +6,7 @@ sudo snap install discord spotify chromium
 
 # Code dependencies
 sudo apt-get install -y python3-pip vim git git-lfs
-pip install pre-commit
+pip3 install pre-commit
 ```
 - Install CUDA, CUDNN (If your computer has an Nvidia GPU, otherwise it is highly recommended to get a computer with an Nvidia GPU)
   - CUDA Ref: https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=20.04&target_type=deb_network
