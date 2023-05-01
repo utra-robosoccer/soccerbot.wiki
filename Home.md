@@ -21,7 +21,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 [Detailed Team Member List](https://docs.google.com/spreadsheets/d/1G8NfZtlObvJ95pt9xNTpRNiM2Nlu8lepTCf7Jh9sGIY/edit?usp=sharing)
 
 ##### Administrative Team
-* Executive Director - Amy Loh
+* Executive Director - Amy Loh, Alicia
 * Webmaster - Recruiting
 * VP External - Recruiting
 * VP Marketing - Recruiting
@@ -30,7 +30,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Mechanical Lead (2)
   - Tristan Gauntley
   - Ishu
-* Mechanical Team Members - Michelle, Alicia, Jinali, Jemima, Nam, Amogh, Lisa, Marjan
+* Mechanical Team Members - Michelle, Jinali, Jemima, Nam, Amogh, Lisa, Marjan
 * Electrical Lead
   - Zheng Chen
 * Electrical Team Members - (Recruiting)
