@@ -5,7 +5,7 @@
   * Main UTRA Robosoccer discord https://discord.gg/vm3jveS32x
     * Change your nickname to your actual name
   * Robocup discord https://discord.gg/ymGbhwXWEw
-    * Change your nickname to [UTRA] Actual Name
+    * Change your nickname to Actual Name [UTRA]
   * Webots discord (for webots questions) https://discord.gg/Vf8JrBYcN9
 * Click here to book a meeting with Jason to introduce yourself (https://calendar.app.google/sNj6gNuEVXdHZQnj7)
 * Read our team history on our website https://utra-robosoccer.github.io/soccerbot/
