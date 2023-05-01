@@ -46,7 +46,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Kate
   - Sunny Yuan
 * Controls Lead
-  - Gavin Gu
   - Edward Li
 * Localization Lead
   - John Wolf
