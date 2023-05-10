@@ -11,6 +11,7 @@ Robot Software is quite CPU/GPU heavy and you need a lot of system resources to 
 - **Make sure the Ubuntu storage size is at least 200GB.**
 - At least an 8 core machine with 16 GB RAM is needed
 - GPU must be Nvidia based and capable of running CUDA (https://developer.nvidia.com/cuda-gpus#compute)
+  - External Nvidia GPU might be an option (https://www.amazon.com/external-gpu/s?k=external+gpu)
 
 #### For Dual Boot
 - https://ubuntu.com/tutorials/create-a-usb-stick-on-windows
