@@ -1,4 +1,8 @@
 ### Robot Model
+##### Bez 1.0
+- MX28 x 12 (legs) + AX12 x 6 motors
+- Current Usage 1.4A x 12 = 16.8A + Jetson
+
 ##### Bez 2.0
 - Link to CAD Model https://a360.co/3NAeySB
 - List of Materials and Parts and Cost of entire robot (https://docs.google.com/spreadsheets/d/1f50n-Cb1WvxPsNqFFJosX_BVSa4P3GokcGwf14dQwMk/edit#gid=0)
