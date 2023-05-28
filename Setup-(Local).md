@@ -132,12 +132,6 @@ ln -s /opt/ros/noetic/etc/ros/python_logging.conf
 catkin build soccerbot
 ```
 
-Creating and configuring your build
-```bash
-# Running the build (can be done from anywhere in the workspace
-catkin build soccerbot
-```
-
 Setting the correct environmental variables
 ```
 echo "source /home/$USER/catkin_ws/devel/setup.bash" >> ~/.bashrc
