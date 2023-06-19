@@ -47,7 +47,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
   - Sunny Yuan
 * Controls Lead
   - Edward Li
-  - Ali Mahdavifar
 * Localization Lead
   - John Wolf
 * Computer Vision Lead
@@ -55,4 +54,3 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Simulation/CI Lead
 * Embedded Lead
   - Aaron Lio
-* TBA (Vignesh)
