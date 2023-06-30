@@ -35,6 +35,7 @@ sudo sh \
 wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
 sudo apt-get update
 sudo apt-get install -y python3-catkin-tools
+sudo apt-get install -y nano
 ```
 
 ##### Setup auto ssh on personal computer, this will make it so you don't need to enter the password every time
@@ -127,7 +128,7 @@ mkdir ~/stuff
 ```
 
 - Create the script by pasting the below in the .sh
-- ```vim ~/stuff/sdcard_docker.sh```
+- ```sudo nano ~/stuff/sdcard_docker.sh```
 ```bash
 #!/bin/bash
 
@@ -139,10 +140,10 @@ sudo bash -c 'cat << UPDATECONFIG > /etc/docker/daemon.json
 UPDATECONFIG'
 sudo systemctl restart docker
 ```
-- Run ```chmod 774 ~/stuff/sdcard_docker.sh```
+- Run ```sudo chmod 774 ~/stuff/sdcard_docker.sh```
 
 ##### Create automatic launch (https://askubuntu.com/questions/814/how-to-run-scripts-on-start-up)
-- Run ```cd /etc/systemd/system/``` then ```sudo vim temp.service```
+- Run ```cd /etc/systemd/system/``` then ```sudo nano temp.service```
 - Paste the following code 
 ```
 [Unit]
@@ -161,9 +162,10 @@ WantedBy=default.target
 sudo systemctl daemon-reload
 sudo systemctl enable temp.service
 ```
-
+- Reboot the Tx2
 ##### Pull and Run the ARM image
 ```bash
+cd ~/catkin_ws/src/soccerbot/
 docker compose -f docker-compose.robot.yaml pull
 docker compose -f docker-compose.robot.yaml up
 ```
