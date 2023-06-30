@@ -29,6 +29,12 @@ df -h
 sudo apt-get install apt-utils python3-pip
 pip3 install --upgrade setuptools
 sudo apt-get install -y curl
+sudo sh \
+    -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" \
+        > /etc/apt/sources.list.d/ros-latest.list'
+wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install -y python3-catkin-tools
 ```
 
 ##### Setup auto ssh on personal computer, this will make it so you don't need to enter the password every time
@@ -79,7 +85,6 @@ mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
 catkin init
 cd src
 git clone git@github.com:utra-robosoccer/soccerbot.git
-git submodule update external/navigation
 git-lfs pull
 
 ```
