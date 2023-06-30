@@ -26,7 +26,7 @@ df -h
 
 ##### Install necessary packages
 ```
-sudo apt-get install apt-utils python3-pip
+sudo apt-get -y install apt-utils python3-pip
 pip3 install --upgrade setuptools
 sudo apt-get install -y curl
 sudo sh \
@@ -34,8 +34,7 @@ sudo sh \
         > /etc/apt/sources.list.d/ros-latest.list'
 wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
 sudo apt-get update
-sudo apt-get install -y python3-catkin-tools
-sudo apt-get install -y nano
+sudo apt-get install -y python3-catkin-tools nano git-lfs
 ```
 
 ##### Setup auto ssh on personal computer, this will make it so you don't need to enter the password every time
@@ -86,6 +85,7 @@ mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
 catkin init
 cd src
 git clone git@github.com:utra-robosoccer/soccerbot.git
+cd ~/catkin_ws/src/soccerbot/
 git-lfs pull
 
 ```
@@ -102,6 +102,8 @@ curl https://raw.githubusercontent.com/RoboCup-Humanoid-TC/GameController/56c21b
 ###### Install docker (https://docs.docker.com/engine/install/ubuntu/)
 ```bash
 curl -sSL https://get.docker.com/ | sh
+sudo groupadd docker
+sudo usermod -aG docker $USER
 ```
 
 
