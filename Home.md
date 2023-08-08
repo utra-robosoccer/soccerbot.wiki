@@ -30,6 +30,7 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Mechanical Lead (2)
   - Tristan Gauntley
   - Ishu
+  - Jason Wang [Book a meeting](https://calendar.app.google/vwNDDQHFr2SZZF9d7)
 * Mechanical Team Members - Michelle, Jinali, Jemima, Nam, Amogh, Lisa, Marjan
 * Electrical Lead
   - Zheng Chen
@@ -39,12 +40,11 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 * Robot Software Lead
   - Jonathan Spraggett [Book a meeting](https://calendar.google.com/calendar/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
-  - Jason Wang [Book a meeting](https://calendar.app.google/vwNDDQHFr2SZZF9d7)
   - Nam Nguyen [Book a meeting](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
+  - Sunny Yuan
 * Strategy Lead
   - Daniel Chen
   - Kate
-  - Sunny Yuan
 * Controls Lead
   - Edward Li
 * Localization Lead
