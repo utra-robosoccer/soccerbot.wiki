@@ -33,3 +33,9 @@ Robot Software is quite CPU/GPU heavy and you need a lot of system resources to 
 - Check that nvidia drivers are installed using ```nvidia-smi```, 
 - If you haven't installed it, go to Software & Updates >> Additional Drivers and install the recommended NVIDIA driver
 - Additional instructions here if that doesn't work https://linuxconfig.org/how-to-install-the-nvidia-drivers-on-ubuntu-20-04-focal-fossa-linux
+
+
+### WSL
+- Enable virtualization for CPU in bios
+- wsl --install -d Ubuntu-20.04
+- Reboot
