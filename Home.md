@@ -29,7 +29,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 ##### Hardware/Robot Team
 * Mechanical Lead (2)
   - Tristan Gauntley
-  - Ishu
   - Intern: Jason Wang [Book a meeting](https://calendar.app.google/vwNDDQHFr2SZZF9d7)
 * Mechanical Team Members - Michelle, Jinali, Jemima, Nam, Amogh, Lisa, Marjan
 * Electrical Lead
@@ -55,3 +54,6 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 * Embedded Lead
   - Aaron Lio
 * TBA (Elorie, Isaiah)
+
+Alumni
+- Ishu
