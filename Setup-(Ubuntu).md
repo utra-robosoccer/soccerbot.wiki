@@ -38,4 +38,6 @@ Robot Software is quite CPU/GPU heavy and you need a lot of system resources to 
 ### WSL
 - Enable virtualization for CPU in bios
 - wsl --install -d Ubuntu-20.04
+- wsl --set-default Ubuntu-20.04
+- https://unix.stackexchange.com/questions/604670/bashrc-syntax-error-near-unexpected-token
 - Reboot
