@@ -118,6 +118,14 @@ Please doing the tutorials and readings in the following suggested order, in the
 - https://cad.onshape.com/documents/41654e89e61a392d020b728c/w/d555ceec170d351622b789de/e/4c9a04a707c36ac7ad2ca0f8
 - https://github.com/citbrains/SUSTAINA-OP
 
+## Electrical/Embedded Onboarding
+**Videos for getting started**
+- (Electrical) PCB Design: https://youtu.be/aVUqaB0IMh4?si=79jVTChR1QIFOPH0, this video will walk you through all the steps to design PCB and get it manufactured
+- (Embedded) Getting Started with STM32: https://youtu.be/dnfuNT1dPiM?si=dR9yZAzIus8Q6j74
+**Documentation**
+- Elec/Embedded Design Doc: https://docs.google.com/document/d/1OaDtFmGwTs78EjMmhFbBwc2YWBd2PL8v2DGxp1yrRf0/edit
+- Embedded Guide: https://docs.google.com/document/d/1-Lx11kOfISMMCdLiMk1QhmruZnyk7oJTaH6psrwaGK8/edit
+
 ## Leadership Onboarding
 - Read through and go through the list of issues in the tasks and make sure you understand them completely or ask someone who knows about the issues (etc past leads) - https://github.com/utra-robosoccer/soccerbot/projects
   - Issues in the projects are linked to issues on the issue page in github (https://github.com/utra-robosoccer/soccerbot/issues)
