@@ -121,7 +121,8 @@ Please doing the tutorials and readings in the following suggested order, in the
 ## Electrical/Embedded Onboarding
 **Videos for getting started**
 - (Electrical) PCB Design: https://youtu.be/aVUqaB0IMh4?si=79jVTChR1QIFOPH0, this video will walk you through all the steps to design PCB and get it manufactured
-- (Embedded) Getting Started with STM32: https://youtu.be/dnfuNT1dPiM?si=dR9yZAzIus8Q6j74
+- (Embedded) Getting Started with STM32, you will need an stm32 dev board to follow along: https://youtu.be/dnfuNT1dPiM?si=dR9yZAzIus8Q6j74
+
 **Documentation**
 - Elec/Embedded Design Doc: https://docs.google.com/document/d/1OaDtFmGwTs78EjMmhFbBwc2YWBd2PL8v2DGxp1yrRf0/edit
 - Embedded Guide: https://docs.google.com/document/d/1-Lx11kOfISMMCdLiMk1QhmruZnyk7oJTaH6psrwaGK8/edit
