@@ -123,6 +123,11 @@ Please doing the tutorials and readings in the following suggested order, in the
 - (Electrical) PCB Design: https://youtu.be/aVUqaB0IMh4?si=79jVTChR1QIFOPH0, this video will walk you through all the steps to design PCB and get it manufactured
 - (Embedded) Getting Started with STM32, you will need an stm32 dev board to follow along: https://youtu.be/dnfuNT1dPiM?si=dR9yZAzIus8Q6j74
 
+**Install Tools**
+Preferably in Ubuntu, but Windows works too
+- STM32CubeIde version 1.12.1
+- Kicad 7.0 for current PCB (Kicad 6.0 for last year's PCB)
+
 **Documentation**
 - Elec/Embedded Design Doc: https://docs.google.com/document/d/1OaDtFmGwTs78EjMmhFbBwc2YWBd2PL8v2DGxp1yrRf0/edit
 - Embedded Guide: https://docs.google.com/document/d/1-Lx11kOfISMMCdLiMk1QhmruZnyk7oJTaH6psrwaGK8/edit
