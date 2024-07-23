@@ -18,7 +18,7 @@ We are always accepting people to join our team from any field and any disciplin
 https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 ## Current People
-[Detailed Team Member List](https://docs.google.com/spreadsheets/d/1G8NfZtlObvJ95pt9xNTpRNiM2Nlu8lepTCf7Jh9sGIY/edit?usp=sharing)
+
 
 ##### Administrative Team
 * Executive Director - Amy Loh, Alicia
@@ -28,32 +28,24 @@ https://github.com/utra-robosoccer/soccerbot/wiki/Recruitment
 
 ##### Hardware/Robot Team
 * Mechanical Lead (2)
-  - Tristan Gauntley
-  - Intern: Jason Wang [Book a meeting](https://calendar.app.google/vwNDDQHFr2SZZF9d7)
-* Mechanical Team Members - Michelle, Alicia, Jinali, Jemima, Nam, Amogh, Lisa, Marjan
+  - Michelle Xu
+* Mechanical Team Members - Alicia, Jinali, Jemima, Amogh, Lisa, Marjan
 * Electrical Lead
-  - Zheng Chen
-* Electrical Team Members - (Recruiting)
+  - Nam
+* Electrical Team Members - Chae, Joanne, idk
 
 ##### Software Team
 
 * Robot Software Lead
-  - Jonathan Spraggett [Book a meeting](https://calendar.google.com/calendar/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
-  - Nam Nguyen [Book a meeting](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtTcGhyVjBUakZ4fGRlZmF1bHR8NzY2OTUyMGMwMTE1MTE0ZmY2YmM0NmY1MzgwZjQxMDQ)
+  - Jonathan Spraggett
   - Sunny Yuan
 * Strategy Lead
-  - Daniel Chen
-  - Kate
 * Controls Lead
-  - Edward Li
 * Localization Lead
-  - John Wolf
 * Computer Vision Lead
-  - Joanne
 * Simulation/CI Lead
 * Embedded Lead
-  - Aaron Lio
-* TBA (Elorie, Isaiah)
+
 
 ##### Alumni
-- Ishu
+- Jason Wang

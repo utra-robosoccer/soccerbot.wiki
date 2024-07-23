@@ -40,3 +40,9 @@ sudo apt-get install wireshark
 sudo wireshark
 # In the wireshark command do a filter such as udp.port=<port_id> to get packets
 ```
+### Nvidia driver problems
+```bash
+sudo apt-get --purge remove nvidia-*
+sudo ubuntu-drivers autoinstall
+```
+Switch to nvidia driver metapackage

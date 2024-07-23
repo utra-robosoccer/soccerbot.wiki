@@ -4,6 +4,14 @@ The docker setup is only available for people with NVIDIA-capable GPUs. TO verif
 #### Make sure you have cloned the source Code
 https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Local)
 
+#### Install necessary packages
+
+```bash
+sudo apt-get install -y apt-utils python3-pip
+pip3 install --upgrade setuptools
+sudo apt-get install -y curl
+```
+
 #### Install docker (https://docs.docker.com/engine/install/ubuntu/)
 ```bash
 curl -sSL https://get.docker.com/ | sh

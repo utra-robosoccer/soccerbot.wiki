@@ -1,6 +1,6 @@
 ### Prerequisites
-- Install useful development tools
-```
+#### 1. Install useful development tools
+``` bash
 # Optional installation (to save setup time)
 sudo snap install discord spotify chromium 
 
@@ -9,9 +9,8 @@ sudo apt-get install -y python3-pip vim git git-lfs
 pip3 install pre-commit
 echo "export PATH=/home/$USER/.local/bin:$PATH" >> ~/.bashrc && source ~/.bashrc
 ```
-- Install CUDA, CUDNN (If your computer has an Nvidia GPU, otherwise it is highly recommended to get a computer with an Nvidia GPU)
-  - CUDA Ref: https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=20.04&target_type=deb_network
-  - CUDNN Ref: https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#installlinux
+#### 2. Install CUDA, CUDNN
+- (If your computer has an Nvidia GPU, otherwise it is highly recommended to get a computer with an Nvidia GPU)
 ```bash
 export OS=ubuntu2004
 export ARCHITECTURE=x86_64 # sbsa for ARM
@@ -22,21 +21,28 @@ sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/
 sudo apt-get update
 sudo apt-get -y install cuda libcudnn8 libcudnn8-dev libnccl2 libnccl-dev
 ```
+- References: DONT INSTALL THROUGH THIS
+- CUDA Ref: https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=20.04&target_type=deb_network
+- CUDNN Ref: https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#installlinux
 
-- Install ROS Noetic ( http://wiki.ros.org/noetic/Installation/Ubuntu )
-```
+#### 3. Install ROS Noetic ( http://wiki.ros.org/noetic/Installation/Ubuntu )
+- Part 1
+``` bash
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 sudo apt install curl # if you haven't already installed curl
 curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
 sudo apt update
 sudo apt install ros-noetic-desktop-full -y
+```
+- Part 2
+``` bash
 echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential -y
 sudo rosdep init
 rosdep update
 ```
-- Install catkin-tools https://catkin-tools.readthedocs.io/en/latest/installing.html
+- Install catkin-tools
 ```bash
 sudo sh \
     -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" \
@@ -46,16 +52,18 @@ sudo apt-get update
 sudo apt-get install -y python3-catkin-tools
 ```
 
-### Setting up source code
+- Reference: http://wiki.ros.org/noetic/Installation/Ubuntu 
+- Reference: https://catkin-tools.readthedocs.io/en/latest/installing.html
 
-Setup your ssh-keys
+### Setting up source code
+#### 4. Setup your ssh-keys
 ```bash
 ssh-keygen # Then keep pressing the enter button, don't set a password
 cd ~/.ssh &&  cat id_rsa.pub # Get contents of public key
 # on github > Settings > SSH and GPG Keys > New SSH Key, paste the key
 ```
 
-Create a catkin workspace, download the meta repo and its submodules:
+#### 5. Create a catkin workspace, download the meta repo and its submodules:
 ```
 mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
 catkin init
@@ -64,7 +72,7 @@ cd src
 git clone --recurse-submodules git@github.com:utra-robosoccer/soccerbot.git
 ```
 
-To update and sync the submodules to the latest version of the branch, run this inside the soccerbot folder
+#### 6. To update and sync the submodules to the latest version of the branch, run this inside the soccerbot folder
 ```bash
 git pull
 git checkout <desired_branch>
@@ -75,7 +83,7 @@ git submodule foreach git-lfs pull
 ```
 
 ### Installation
-Installing dependencies
+#### 7. Installing dependencies
 ```bash
 # Pip dependencies and precommit
 cd ~/catkin_ws/src/soccerbot/
@@ -90,7 +98,7 @@ cd ~/catkin_ws/src/soccerbot/
 rosdep install --from-paths . --ignore-src -r -y 
 ```
 
-Building Webots and Game Controller
+#### 8. Building Webots and Game Controller
 ```
 # Building webots
 cd ~/catkin_ws/src/soccerbot/external/webots
@@ -141,4 +149,21 @@ Running the software locally (for docker see https://github.com/utra-robosoccer/
 ```bash
 source ~/.bashrc
 roslaunch soccerbot soccerbot_multi.launch
+```
+
+### Other Instructions
+
+- Sometimes you need to `source ~/.bashrc` in a terminal to get it to work
+- To exit gazebo quicker run
+
+```bash
+# For noetic
+sudo gedit /opt/ros/noetic/lib/python3/dist-packages/roslaunch/nodeprocess.py
+```
+
+change these 2 lines
+
+```bash
+_TIMEOUT_SIGINT  = 1.0 #seconds
+_TIMEOUT_SIGTERM = 1.0 #seconds
 ```

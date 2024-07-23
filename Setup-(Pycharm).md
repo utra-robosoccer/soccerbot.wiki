@@ -73,3 +73,19 @@
 >     setup['protocol'] = ''
 > ```
 >   - Run > Attach to Process > Select the Process you want to attach to, you might want to rosnode info <node> to identify it's PID. Add a breakpoint
+##### Pytest
+Add this to Environmental Variables `LD_LIBRARY_PATH=/usr/local/lib:/opt/ros/noetic/lib:/usr/local/bin/python3`
+Add -s to additional argumement
+
+## CLION Version
+##### Pytest
+Add this to Environmental Variables `LD_LIBRARY_PATH=/usr/local/lib:/opt/ros/noetic/lib:/usr/local/bin/python3`
+`LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/ros/noetic/lib:/home/jonathan/catkin_ws/devel/lib`
+Add -s to additional arguments to print out stdout while pytest is running
+
+
+#### CMAKE
+add this to CMake options
+```Bash
+-DCATKIN_DEVEL_PREFIX:PATH=/home/jonathan/catkin_ws/devel -DPYTHON_VERSION:STRING=3.8 -DCMAKE_PREFIX_PATH:PATH=/home/jonathan/catkin_ws/devel;/opt/ros/noetic
+```
