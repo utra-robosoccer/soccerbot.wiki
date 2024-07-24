@@ -53,3 +53,13 @@ git status # You should now see yourself be on the new-branch
 - Click on new pull request
 - Select the branch you want to merge with, (ideally you merge from custom branch to master branch)
 - Add the users reviewing the merge and update all of the fields on the left
+
+### MISC
+remove submodule
+https://gist.github.com/myusuf3/7f645819ded92bda6677 
+
+Setup private repo from a public,   look at second answer 
+https://stackoverflow.com/questions/10065526/github-how-to-make-a-fork-of-public-repository-private
+
+Adding submodule
+https://git-scm.com/book/en/v2/Git-Tools-Submodules
