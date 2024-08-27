@@ -1,6 +1,6 @@
-
-```bash
 # Helpful commands
+```bash
+
 sudo chmod 777 /dev/ttyACM0
 
 catkin build soccerbot
