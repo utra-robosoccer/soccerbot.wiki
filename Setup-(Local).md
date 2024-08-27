@@ -5,7 +5,7 @@
 sudo snap install discord spotify chromium 
 
 # Code dependencies
-sudo apt-get install -y python3-pip vim git git-lfs
+sudo apt-get install -y python3-pip vim git git-lfs python-is-python3
 pip3 install pre-commit
 echo "export PATH=/home/$USER/.local/bin:$PATH" >> ~/.bashrc && source ~/.bashrc
 ```
@@ -19,7 +19,7 @@ sudo mv cuda-$OS.pin /etc/apt/preferences.d/cuda-repository-pin-600
 sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/${OS}/$ARCHITECTURE/3bf863cc.pub
 sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/${OS}/$ARCHITECTURE/ /"
 sudo apt-get update
-sudo apt-get -y install cuda libcudnn8 libcudnn8-dev libnccl2 libnccl-dev
+sudo apt-get -y install cuda libcudnn9-cuda-12 libcudnn9-dev-cuda-12 libnccl2 libnccl-dev
 ```
 - References: DONT INSTALL THROUGH THIS
 - CUDA Ref: https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=20.04&target_type=deb_network
@@ -88,7 +88,7 @@ git submodule foreach git-lfs pull
 # Pip dependencies and precommit
 cd ~/catkin_ws/src/soccerbot/
 pip3 install --upgrade pip
-pip3 install -r requirements.txt -f https://download.pytorch.org/whl/torch_stable.html
+pip3 install -r requirements.txt -f https://download.pytorch.org/whl/torch/ -f https://download.pytorch.org/whl/torchvision/
 pre-commit install # Will setup your pre-commit, will format and check all files on commit
 
 # Rosdep dependencies
@@ -110,7 +110,7 @@ sudo scripts/install/linux_compilation_dependencies.sh
 git clean -xfd
 make clean
 export WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots
-make -jX # Where X is the number of cores (etc -j12), don't use all cores, use htop to determine number of cores
+make -j$(nproc)
 
 # try ./webots to test if the installation is done correctly
 

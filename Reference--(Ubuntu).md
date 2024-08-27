@@ -1,6 +1,8 @@
 **Ubuntu Package issues**
 
 ```
+pkill -f 'PATTERN' #kill all with pattern
+
 # Force remove package
 sudo dpkg --remove --force-remove-reinstreq <package name>
 
