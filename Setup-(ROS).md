@@ -70,6 +70,7 @@ git submodule foreach git-lfs pull
 # Pip dependencies and precommit
 cd ~/catkin_ws/src/soccerbot/
 pip3 install --upgrade pip
+pip3 install -U setuptools[core]
 pip3 install -r requirements.txt -f https://download.pytorch.org/whl/torch/ -f https://download.pytorch.org/whl/torchvision/
 pre-commit install # Will setup your pre-commit, will format and check all files on commit
 
