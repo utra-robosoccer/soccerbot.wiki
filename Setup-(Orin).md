@@ -18,91 +18,8 @@ cd /usr/bin
 sudo ./tegrastats
 ```
 
-Install useful development tools
-
-```
-# Code dependencies
-sudo apt-get install -y python3-pip vim git git-lfs
-pip3 install pre-commit
-echo "export PATH=/home/$USER/.local/bin:$PATH" >> ~/.bashrc && source ~/.bashrc
-```
-
-Install ROS Noetic ( http://wiki.ros.org/noetic/Installation/Ubuntu )
-
-```
-sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
-sudo apt install curl # if you haven't already installed curl
-curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
-sudo apt update
-sudo apt install ros-noetic-desktop-full -y
-echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
-source ~/.bashrc
-sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential -y
-sudo rosdep init
-rosdep update
-```
-
-Install catkin-tools https://catkin-tools.readthedocs.io/en/latest/installing.html
-
-```bash
-sudo sh \
-    -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" \
-        > /etc/apt/sources.list.d/ros-latest.list'
-wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
-sudo apt-get update
-sudo apt-get install -y python3-catkin-tools
-```
-
-
-### Setting up source code
- Setup your ssh-keys
-
-```bash
-ssh-keygen # Then keep entering, don't set a password
-cd ~/.ssh &&  cat id_rsa.pub # Get contents of public key
-# on github > Settings > SSH and GPG Keys > New SSH Key, paste the key
-```
-
-Create a catkin workspace, download the meta repo and its submodules:
-
-```
-mkdir -p ~/catkin_ws/src && cd ~/catkin_ws
-catkin init
-catkin config --cmake-args -DCMAKE_BUILD_TYPE=Debug # For Debug builds
-cd src
-git clone --recurse-submodules git@github.com:utra-robosoccer/soccerbot.git
-```
-
-To update and sync the submodules to the latest version of the branch, run this inside the evtol_software folder
-
-```bash
-git pull
-git checkout <desired_branch>
-git submodule sync
-git submodule update --init --recursive
-git-lfs pull
-git submodule foreach git-lfs pull
-```
-
-### Installation
-
-Installing package dependencies
-
-```bash
-# Pip dependencies and precommit
-cd ~/catkin_ws/src/soccerbot/
-pip3 install --upgrade pip
-sudo pip3 install -U jetson-stats
-pip3 install -r requirements.txt
-pre-commit install # Will setup your pre-commit, will format and check all files on commit
-
-# Rosdep dependencies
-sudo rosdep init # Only need to do this once
-rosdep update
-cd ~/catkin_ws/src/soccerbot/
-rosdep install --from-paths . --ignore-src -r -y
-```
-
+### Install ROS and related Software
+Look at [Setup (ROS)](./Setup-(ROS))
 
 ### Running Instructions
 #### Launching Natively
@@ -188,29 +105,25 @@ docker compose -f compose.yaml up evtol_arm64
 - https://askubuntu.com/questions/22835/how-to-network-two-ubuntu-computers-using-ethernet-without-a-router
 - Open eth0 connection settins
 - Then click the ipv4 settings tab. set method to manual.
-- click add to add IP address on both RPI and Jetson
+- click add to add IP address on both pc and Jetson
 
 #### Ground Station
 
 ```bash
-address  | netmask       | gateway
-10.0.0.1 | 255.255.255.0 | 192.168.1.1
+address  | netmask       | gateway    |       DNS       |
+10.0.0.1 | 255.255.255.0 | 192.168.1.1| 8.8.8.8,8.8.4.4 |
 ```
 
 #### Orin
 
 ```bash
-address  | netmask       | gateway
-10.0.0.2 | 255.255.255.0 | 192.168.1.1
+address  | netmask       | gateway    |       DNS       |
+10.0.0.2 | 255.255.255.0 | 192.168.1.1| 8.8.8.8,8.8.4.4 |
 ```
 
 #### Px4 6x
 
-```bash
-address  | netmask       | gateway
-10.0.0.3 | 255.255.255.0 | 192.168.1.1
-```
-- Verify that Orin, Ground station and Px4 can communicate on the network.
+- Verify that Orin and Ground station  can communicate on the network.
 - Use `ping 10.0.0.2` on RPI and `ping 10.0.0.1` on Jetson
 - 
 ### Other Instructions
@@ -244,5 +157,4 @@ docker compose -f compose.yaml build evtol_arm64
 ```
 
 # TODO  need to do for ftp server
-# TODO  need to do for https://www.xrdp.org/
 
