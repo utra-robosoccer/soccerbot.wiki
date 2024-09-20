@@ -1,7 +1,8 @@
 ### Get Ubuntu (a Linux Distribution)
-You will need **Ubuntu 20.04**. You can either either
-- Dual Boot your PC to Ubuntu (Possible)
-- Remember to have a USB stick of at least 8-16 GB
+You will need **Ubuntu 20.04**. You can either either 
+1. Dual Boot your PC to Ubuntu (RECOMENDED)
+   - Remember to have a USB stick of at least 8-16 GB
+2. Use a VM (GOOD to START)
 
 Robot Software is quite CPU/GPU heavy and you need a lot of system resources to run them. If you are using dual boot, ensure your computer meets the following requirements
 - **MACS ARE NOT SUPPORTED. Only PC with Nvidia GPU are supported**
@@ -17,13 +18,19 @@ Robot Software is quite CPU/GPU heavy and you need a lot of system resources to 
 - External Nvidia GPU for Mac https://support.apple.com/en-us/HT208544 
 - Ubuntu image to download https://releases.ubuntu.com/20.04/
 
-### WSL
+### Windows: WSL
 - https://learn.microsoft.com/en-us/windows/wsl/install
 - Enable virtualization for CPU in bios
 - wsl --install -d Ubuntu-20.04
 - wsl --set-default Ubuntu-20.04
 - For setting up your .bashrc https://unix.stackexchange.com/questions/604670/bashrc-syntax-error-near-unexpected-token
 - Reboot
+- Should be able to go to Look at [Setup (Pycharm)](./Setup-(Pycharm)) and select interpreter as WSL
+
+### Mac OS Docker Compose env
+- Go to https://docs.docker.com/desktop/install/mac-install/ and install docker
+- Go to [Setup (Pycharm)](./Setup-(Pycharm)) and after installing choose the docker compose interpreter and select service `soccerbot_no_cuda` or `soccerbot` depending if you have a nvidia gpu
+- Could also trying to install manually, but has not been done since you could install most of the ubuntu arm64 stuff.
 
 #### Verify that your system will work
 - Check that nvidia drivers are installed using ```nvidia-smi```, 

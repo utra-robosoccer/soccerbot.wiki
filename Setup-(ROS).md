@@ -80,3 +80,6 @@ rosdep update
 cd ~/catkin_ws/src/soccerbot/
 rosdep install --from-paths . --ignore-src -r -y 
 ```
+
+# Go Back
+Look at [Setup (Local)](./Setup-(Local))

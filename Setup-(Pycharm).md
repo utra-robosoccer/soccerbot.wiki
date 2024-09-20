@@ -24,19 +24,9 @@
 >   - Go to File > Setting > Project:xxxx > Project Interpreter > (Click on the Gear) > Add > Docker Compose
 >     - choose the docker-compose.yaml file
 >     - choose service as friendly
->     - choose python interpreter path as ```/usr/bin/python3.8```
+>     - choose python interpreter path as ```/usr/bin/python3```
 >   - Click on the gear > show all > Select python 3.8 > Show paths for the selected interpreter (5th button from the left) > Add the Intepreter Paths
->     ```bash
->     /usr/lib/python3.8
->     /usr/local/lib/python3.8/dist-packages
->     /usr/lib/python3/dist-packages
->     /opt/ros/noetic/lib/python3/dist-packages
->     /root/catkin_ws/devel/lib/python3/dist-packages
->     ```
->   - Under path mappings, add the path mapping
->     ```
->     /home/$USER/catkin_ws -> /root/catkin_ws
->     ```
+
 
 ##### Other settings (suggested)
   - Install the *.launch file plugins. Look up duckietown/hatchery from the third party repositories in Preferences/Plugins
