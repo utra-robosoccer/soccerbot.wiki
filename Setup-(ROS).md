@@ -71,7 +71,10 @@ git submodule foreach git-lfs pull
 cd ~/catkin_ws/src/soccerbot/
 pip3 install --upgrade pip
 pip3 install -U setuptools[core]
-pip3 install -r requirements.txt -f https://download.pytorch.org/whl/torch/ -f https://download.pytorch.org/whl/torchvision/
+pip3 install -r tools/setup/requirements.txt -f https://download.pytorch.org/whl/torch/ -f https://download.pytorch.org/whl/torchvision/
+
+### if you have a gpu
+pip3 install -r tools/setup/requirements-gpu.txt
 pre-commit install # Will setup your pre-commit, will format and check all files on commit
 
 # Rosdep dependencies
