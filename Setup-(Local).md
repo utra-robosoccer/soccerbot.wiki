@@ -1,57 +1,36 @@
-### Install ROS and related Software
-Look at [Setup (ROS)](./Setup-(ROS))
 
-#### Install CUDA, CUDNN
-- (If your computer has an Nvidia GPU, otherwise it is highly recommended to get a computer with an Nvidia GPU)
+## Prerequisites
+- Ubuntu 20 Installed
+
+### Main setup
+#### Setup your ssh-keys
+Run in terminal
 ```bash
-export OS=ubuntu2004
-export ARCHITECTURE=x86_64 # sbsa for ARM
-wget https://developer.download.nvidia.com/compute/cuda/repos/$OS/$ARCHITECTURE/cuda-$OS.pin
-sudo mv cuda-$OS.pin /etc/apt/preferences.d/cuda-repository-pin-600
-sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/${OS}/$ARCHITECTURE/3bf863cc.pub
-sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/${OS}/$ARCHITECTURE/ /"
-sudo apt-get update
-sudo apt-get -y install cuda libcudnn9-cuda-12 libcudnn9-dev-cuda-12 libnccl2 libnccl-dev
+ssh-keygen # Then keep pressing the enter button, don't set a password
+cd ~/.ssh &&  cat id_rsa.pub # Get contents of public key
 ```
-- References: DONT INSTALL THROUGH THIS
-- CUDA Ref: https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=20.04&target_type=deb_network
-- CUDNN Ref: https://docs.nvidia.com/deeplearning/cudnn/install-guide/index.html#installlinux
+on github > Settings > SSH and GPG Keys > New SSH Key, paste the key
 
+Verify ssh key with `ssh -T git@github.com`
 
-#### Building Webots and Game Controller
+#### Run setup
+Run the command below in terminal.
+
+Answer the prompt to what you want to install
+
 ```bash
-# Building webots
-cd ~/catkin_ws/src/soccerbot/external/webots
-git submodule sync
-git submodule update --init --recursive
-git-lfs pull
-git submodule foreach git-lfs pull
-sudo scripts/install/linux_compilation_dependencies.sh
-git clean -xfd
-make clean
-export WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots
-make -j$(nproc)
-
-# try ./webots to test if the installation is done correctly
-
-# Building the controllers
-cd ~/catkin_ws/src/soccerbot/external/hlvs_webots
-pip3 install -r controllers/referee/requirements.txt
-sudo apt-get install protobuf-compiler libprotobuf-dev
-export WEBOTS_HOME=$HOME/catkin_ws/src/soccerbot/external/webots
-make
-
-# Building GameController
-sudo apt-get install ant
-cd ~/catkin_ws/src/soccerbot/external/GameController
-ant
+sudo apt install -y curl
+curl -fsSL https://raw.githubusercontent.com/utra-robosoccer/soccerbot/refs/heads/master/tools/setup/setup.sh > /tmp/setup.sh
+bash /tmp/setup.sh
 ```
 
-Fixing ros logging in pytests
-```bash
-mkdir -p /home/$USER/.ros/config && cd /home/$USER/.ros/config
-ln -s /opt/ros/noetic/etc/ros/python_logging.conf
-```
+If you run it multiple times, maybe open it up and continue from where it stopped.
+
+### Setup Docker (Optional)
+Look at [Setup (Docker)](./Setup-(Docker))
+
+### Setup Pycharm
+Look at [Setup (Pycharm)](./Setup-(Pycharm))
 
 ### Building and Running
 
@@ -60,16 +39,14 @@ ln -s /opt/ros/noetic/etc/ros/python_logging.conf
 catkin build soccerbot
 ```
 
-Setting the correct environmental variables
-```
-echo "source /home/$USER/catkin_ws/devel/setup.bash" >> ~/.bashrc
-```
+Running the software locally (for docker look at [Setup (Docker)](./Setup-(Docker)))
 
-Running the software locally (for docker see https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Docker))
 ```bash
 source ~/.bashrc
 roslaunch soccerbot soccerbot_multi.launch
 ```
+
+
 
 ### Other Instructions
 

@@ -38,12 +38,6 @@ sudo apt-get install -y python3-catkin-tools
 - Reference: https://catkin-tools.readthedocs.io/en/latest/installing.html
 
 ### Setting up source code
-#### Setup your ssh-keys
-```bash
-ssh-keygen # Then keep pressing the enter button, don't set a password
-cd ~/.ssh &&  cat id_rsa.pub # Get contents of public key
-# on github > Settings > SSH and GPG Keys > New SSH Key, paste the key
-```
 
 #### Create a catkin workspace, download the meta repo and its submodules:
 ```bash
