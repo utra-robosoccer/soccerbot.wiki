@@ -32,3 +32,12 @@ Step 4:
 Step 5:
 - Verify that the STL selected fits the visuals of the urdf
 - Run `main.py` in the scripts folder to run all of the automation scripts
+
+# Setup Blender
+
+- 1. `sudo snap install blender --channel=3.3lts/stable --classic`
+- 2. download `https://github.com/dfki-ric/phobos/releases`
+- 3. https://github.com/dfki-ric/phobos/wiki/Installation follow to install addons for section 2
+- 4. add `"pkg_resources": "setuptools",`     to line 47 in `~/.config/blender/3.3/scripts/addons/phobos/__init__.py`    
+- https://github.com/dfki-ric/phobos/commit/757d7b58b41240ea4aa54e20ddd1665072e6da21#diff-7bc1bbb54dd9fdd183b2fa8fb6b3e7c6634ab992a88e5ff671cf6074fef92933R47
+- 5. set your models folder to `/home/manx52/catkin_ws/src/soccerbot/soccer_description/`

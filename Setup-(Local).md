@@ -64,3 +64,8 @@ change these 2 lines
 _TIMEOUT_SIGINT  = 1.0 #seconds
 _TIMEOUT_SIGTERM = 1.0 #seconds
 ```
+
+
+# MAC
+Install pycharm,
+install homebrew: /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
