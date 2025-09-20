@@ -7,7 +7,7 @@
   * Robocup discord https://discord.gg/ymGbhwXWEw
     * Change your nickname to Actual Name [UTRA]
   * Webots discord (for webots questions) https://discord.gg/Vf8JrBYcN9
-* Click here to book a meeting with Jason to introduce yourself (https://calendar.app.google/sNj6gNuEVXdHZQnj7)
+* Once in the discord ask where our next meeting will be and go to the meeting. Meetings are every Saturday.
 * Read our team history on our website https://utra-robosoccer.github.io/soccerbot/
 * Star our main GitHub repository https://github.com/utra-robosoccer/soccerbot (you cannot join the team if you don't!)
 * Install mobile apps to communicate with the team
