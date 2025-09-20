@@ -15,17 +15,6 @@
   * Github mobile app (software only) (so that you can see PRs and respond to github review requests)
 
 ## Software Onboarding
-**Getting a computer and the right accounts**
-
-- [Setup your Computer for development](https://github.com/utra-robosoccer/soccerbot/wiki/Setup-(Ubuntu))
-  - Setup AnyDesk (Access each other and UTRA Computer)(Reference: http://deb.anydesk.com/howto.html)
-  ```bash
-  sudo wget -qO - https://keys.anydesk.com/repos/DEB-GPG-KEY | sudo apt-key add -
-  echo "deb http://deb.anydesk.com/ all main" | sudo tee /etc/apt/sources.list.d/anydesk-stable.list
-  sudo apt update
-  sudo apt install anydesk
-  ```
-For Access to the UTRA Computer, Obtain credentials from https://docs.google.com/document/d/1eJVmYDuQD8JyMIl4DCIleO53GXAQwRqBPCAXFO6W6mQ/edit#
 
 - You need a github account, if not create one, and after that ask your mentor to add you to the utra organization (https://github.com/orgs/utra-robosoccer/teams/utra)
 - You need a discord account, after downloading the discord app, log in with that account and keep discord on so we can contact you through discord
